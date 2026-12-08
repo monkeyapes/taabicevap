@@ -1,0 +1,517 @@
+{
+ "bookId": 476,
+ "done": false,
+ "pages": {
+  "3": [
+   {
+    "q": "Bu sayfada yanıtlanacak soru veya etkinlik var mı?",
+    "a": "Hayır; sayfa metni yalnızca Mehmet Âkif Ersoy’un İstiklal Marşı’dır, soru ya da etkinlik içermiyor."
+   }
+  ],
+  "10": [
+   {
+    "q": "Bu sayfada yanıtlanacak soru veya etkinlik var mı?",
+    "a": "Hayır; sayfa yalnızca kaynakça, sözlük ve bölüm tanıtımlarından oluşuyor, soru/etkinlik içermiyor."
+   }
+  ],
+  "14": [
+   {
+    "q": "Su yüzeyine yapılan bu sanat neden ebru olarak isimlendirilmiş olabilir? Yorumlarınızı arkadaşlarınızla paylaşınız.",
+    "a": "Farsça “ebr” (bulut) kelimesinden geldiği ve su üzerindeki bulutsu desenleri çağrıştırdığı düşünülebilir."
+   },
+   {
+    "q": "Ebru sanatında suyun yüzeyine yapılan desenler kâğıda nasıl tutunuyor olabilir? Düşüncelerinizi paylaşınız.",
+    "a": "Kitreyle kıvamı artırılan suya serpilen boyalar, üzerine kapatılan kâğıt tarafından emilerek kâğıda geçer."
+   },
+   {
+    "q": "Yukarıdaki metinden hareketle ebru sanatında olduğu gibi usta-çırak ilişkisine dayanan farklı sanat dalları veya eğitim süreçleri neler olabilir? Düşüncelerinizi arkadaşlarınızla paylaşınız.",
+    "a": "Hat, tezhip, minyatür, çini, musiki, marangozluk, demircilik gibi geleneksel sanat ve zanaatlar örnek verilebilir."
+   },
+   {
+    "q": "Gelenekli sanatlarda iyi öğrenim görebilmek için ustanın tecrübesinden yararlanmanın etkileriyle ilgili görüşleriniz nelerdir?",
+    "a": "Usta, incelikleri ve malzeme bilgisini aktarır; öğrenci hatalarını daha hızlı düzeltir, zaman kazanır ve gelenek sürer."
+   },
+   {
+    "q": "Bir ustadan öğrenmenin kendi başına deneme yanılma yoluyla öğrenmekten daha hızlı ve etkili olduğunu düşündüğünüz bir anınızı sınıf arkadaşlarınızla paylaşınız.",
+    "a": "Örnek: Yemek yapmayı ustadan öğrenirken püf noktalarını hemen kavradım; tek başıma denemelerimde daha çok hata yapmıştım."
+   }
+  ],
+  "19": [
+   {
+    "q": "Ebru kelimesinin anlamıyla ilgili öğrendiğiniz üç önemli bilgi nedir?",
+    "a": "Farsça \"ebr\" (bulut) kökünden gelir; \"bulut gibi/su üzerinde bulut deseni\" anlamındadır; Türkçeye yerleşmiş köklü bir sanat adıdır."
+   },
+   {
+    "q": "Ebrunun tarihsel gelişimiyle ilgili dikkatinizi çeken iki önemli detay nedir?",
+    "a": "Kökeninin Orta Asya'ya dayanması ve 16. yüzyılda İstanbul'da gelişmesi; Batı'da \"Türk kâğıdı/marbling\" adıyla tanınması."
+   },
+   {
+    "q": "Ebru sanatı ve tarihsel gelişimiyle ilgili merak ettiğiniz bir soru nedir?",
+    "a": "Ebru sanatı ilk kez hangi amaçla ve kimler tarafından yapılmıştır?"
+   },
+   {
+    "q": "Ebru Kelimesi",
+    "a": "Farsça \"ebr\" (bulut) ve \"âb\" (su) kelimelerinden gelir; \"bulut suyu/bulut gibi desen\" anlamındadır."
+   },
+   {
+    "q": "Ebru Sanatının Tarihsel Süreci",
+    "a": "Orta Asya'da doğdu, İran üzerinden Osmanlı'ya geldi; 16. yüzyılda İstanbul'da gelişti, 20. yüzyılda Batı'ya yayıldı."
+   },
+   {
+    "q": "Ebru Sanatı",
+    "a": "Kitreli su üzerine boya ile desen yapıp kâğıda aktarma sanatıdır."
+   },
+   {
+    "q": "İlk ebru örneklerinin dikkatinizi çeken özellikleri",
+    "a": "Sade, tek renkli ve desensiz \"battal ebru\" tarzında olmaları; çiçek motiflerinin sonradan eklenmesi."
+   },
+   {
+    "q": "Ebru sanatının kullanım alanlarına örnekler",
+    "a": "Kitap ciltleri, hat levhaları, kırtasiye, dekorasyon, tekstil, takı ve hediyelik eşya."
+   },
+   {
+    "q": "Günümüz ebru örneğinin dikkatinizi çeken özellikleri",
+    "a": "Canlı renkler, modern malzemeler ve soyut/figüratif özgün tasarımlar."
+   },
+   {
+    "q": "Ebru örneklerinin tarihsel süreçteki değişimine dair düşünceleriniz",
+    "a": "Geleneksel battal ebrudan çiçekli ve modern tasarımlara evrilmiş; özünü koruyarak malzeme ve renk çeşitliliği artmıştır."
+   }
+  ],
+  "20": [
+   {
+    "q": "Ebru ne tür bir sanattır?",
+    "a": "Su üzerine boya serpilerek yapılan geleneksel Türk kağıt süsleme (marbling) sanatıdır."
+   },
+   {
+    "q": "Ebru sanatını icra eden sanatçılara ne ad verilir?",
+    "a": "Ebrucu veya ebruzen denir."
+   },
+   {
+    "q": "Ebrunun tarihsel süreci dikkate alındığında bu sanat, teknik açıdan nasıl bir değişim göstermiştir? Açıklayınız.",
+    "a": "Başlangıçta sade battal ebru teknikleriyle yapılırken zamanla geliştirilmiş; şal, hatip, çiçekli gibi çeşitli ebru türleri ve daha ince teknikler ortaya çıkmıştır."
+   },
+   {
+    "q": "Ebrunun kullanım alanlarına iki örnek yazınız.",
+    "a": "Kitap ciltleri ve hat/tezhip süslemeleri; dekoratif tablolar ile kumaş ve seramik süslemeleri."
+   }
+  ],
+  "21": [
+   {
+    "q": "Usta-çırak ilişkisinin ebru sanatının gelişimine etkisi ne olabilir?",
+    "a": "Bilgi ve tekniklerin ustadan çırağa aktarılmasını sağlar; böylece ebru geleneği sürer, yeni motif ve yöntemlerle gelişir."
+   }
+  ],
+  "26": [
+   {
+    "q": "a) Bu ebrucuların ebru sanatına katkılarındaki benzerlikler nelerdir?",
+    "a": "Hepsi Türk ebrusuna yeni tür/teknik veya motif kazandırmış, ebruyu unutulmaktan korumuş ve usta-çırak yoluyla sonraki kuşaklara aktarmıştır."
+   },
+   {
+    "q": "b) Bu ebrucuların ebru sanatına katkılarındaki farklılıklar nelerdir?",
+    "a": "Hatip Mehmed Efendi hatip ebrusunu ve yıldız/çarkıfelek motiflerini geliştirmiş; İbrahim Edhem Efendi Edhem battalını geliştirip ebruyu canlandırmış; Necmeddin Okyay yarı üsluplaştırılmış çiçekli ebruyu ve yazılı akkâseyi kazandırmış; Mustafa Düzgünman Düzgünman battalını, papatya/kasımpatı/leylak gibi çiçek formlarını geliştirmiştir."
+   }
+  ],
+  "27": [
+   {
+    "q": "Hangileri bu ebrucuların ebru sanatına katkılarıyla ilgili benzerliklerdendir?",
+    "a": "C, Ç"
+   },
+   {
+    "q": "Hangileri Necmeddin Okyay’ın ebru sanatına kazandırdığı yeniliklerdendir?",
+    "a": "A, F"
+   },
+   {
+    "q": "Hangileri Hatip Mehmed Efendi’nin ebru sanatına kazandırdığı yeniliklerdendir?",
+    "a": "E"
+   },
+   {
+    "q": "Hangileri Mustafa Düzgünman’ın ebru sanatına kazandırdığı yeniliklerdendir?",
+    "a": "B, D, G"
+   }
+  ],
+  "28": [
+   {
+    "q": "Estetik kavramının zihinde çağrıştırdığı kelime/kavramlar nelerdir?",
+    "a": "Güzellik, sanat, uyum, denge, simetri, zevk, özgünlük."
+   },
+   {
+    "q": "Bu kavramlarla \"estetik\" kelimesini birlikte kullanarak cümleler yazınız.",
+    "a": "Sanatta güzellik, uyum ve denge estetik değerin temelini oluşturur. Bir eserin özgünlüğü ve simetrisi estetik yargıyı etkiler."
+   },
+   {
+    "q": "\"Güzellik, sanat, uyum, simetri, özgünlük, zevk, denge, eleştiri\" kavramlarının estetik ile ilişkisi nedir?",
+    "a": "Estetik güzelliği, sanatı ve zevki inceler; uyum, simetri ve denge eserin biçimsel nitelikleri, özgünlük ve eleştiri ise estetik değerlendirmenin ölçütleridir."
+   },
+   {
+    "q": "Sergideki ebru eserlerini inceleyerek estetik açıdan değerlendiriniz.",
+    "a": "İbrahim Edhem Efendi, Necmeddin Okyay, Mustafa Düzgünman ve Alparslan Babaoğlu'na ait hatip ebrularında renk uyumu, denge, simetri ve özgünlük belirgindir; eserler estetik bir bütünlük sunar."
+   }
+  ],
+  "29": [
+   {
+    "q": "Görseldeki eserleri estetik açıdan (güzellik, sanat, uyum, simetri, özgünlük, zevk, denge) yorumlayınız.",
+    "a": "Yeşilin tonlarıyla oluşturulan zemin dengeli; yürek motifleri düzenli, simetrik ve renk uyumu güçlü olduğundan eserlerde uyum, ritim ve estetik denge öne çıkar."
+   },
+   {
+    "q": "Eserleri oluşturan sanatçılar arasında usta ve çırağı belirleyiniz.",
+    "a": "Metinde sanatçı adları verilmediğinden kesin belirlenemez; gelenekte daha deneyimli sanatçı usta, ondan öğrenen sanatçı çıraktır (görsel Uğur Taşatan koleksiyonu)."
+   },
+   {
+    "q": "Ebru sanatının bu iki nesil arasında gösterdiği estetik ve teknik gelişimi değerlendiriniz.",
+    "a": "Çırak ustanın tekniğini öğrenip geliştirir; kuşaklar arasında kompozisyon, renk uyumu ve simetri giderek daha düzenli ve özgün hâle gelir."
+   },
+   {
+    "q": "Eserlerin kompozisyon, renk uyumu ve kullanılan teknikler açısından farklılıklarını belirtiniz.",
+    "a": "Usta eserlerinde geleneksel düzen ve teknik ağır basarken çırak eserlerinde daha serbest kompozisyon, dengeli renk geçişleri ve gelişmiş teknik görülür."
+   },
+   {
+    "q": "Estetik ile ilgili bu etkinlikten önce bildiklerim nelerdir?",
+    "a": "Ebrunun su üzerine boya serpilerek yapıldığını ve motiflerin rastgele değil düzenli oluşturulduğunu biliyordum."
+   },
+   {
+    "q": "Bu etkinlikte öğrendiklerim nelerdir?",
+    "a": "Ebruda simetri, renk uyumu ve dengenin estetik açıdan önemli olduğunu; usta-çırak geleneğinin teknik ve estetik gelişimi sürdürdüğünü öğrendim."
+   },
+   {
+    "q": "Öğrenmek istediklerim nelerdir?",
+    "a": "Farklı ebru motiflerinin nasıl yapıldığını ve usta-çırak ilişkisinin günümüzde nasıl sürdüğünü öğrenmek isterim."
+   }
+  ],
+  "30": [
+   {
+    "q": "Bu röportaja göre Alparslan Babaoğlu ebru sanatıyla ilgili nasıl bir rol üstlenmiştir?",
+    "a": "Ebruyu öğrenip öğreten, geleneği yaşatan ve gelecek nesillere aktaran bir usta rolü üstlenmiştir."
+   },
+   {
+    "q": "Ebru sanatının gelecek nesillere aktarılmasında etkili olan faktörler nelerdir?",
+    "a": "Usta-çırak eğitimi, sevgi ve sabır, tanıtım, kurslar ve geleneğin yaşatılması etkilidir."
+   }
+  ],
+  "31": [
+   {
+    "q": "1. Necmeddin Okyay ebru yapmayı Edhem Efendi'den öğrenmiştir.",
+    "a": "D"
+   },
+   {
+    "q": "2. Mustafa Düzgünman yarı üsluplaştırılmış çiçek şekillerini geliştirerek bunlara papatya ebrusunu eklemiştir.",
+    "a": "D"
+   },
+   {
+    "q": "3. Çiçekli ebruları ve akkâse ebrusunu Türk ebrusuna kazandıran La'li Mehmed Fenayî Efendi'dir.",
+    "a": "Y — Doğrusu: Çiçekli ebruları ve akkâse ebruyu Türk ebrusuna kazandıran Necmeddin Okyay'dır."
+   },
+   {
+    "q": "4. Hatip ebrusu adı verilen ebru türü Hatip Mehmed Efendi tarafından geliştirilerek Türk ebrusuna kazandırılmıştır.",
+    "a": "D"
+   },
+   {
+    "q": "5. Yarı üsluplaştırılmış olarak yapılan çiçek ebruları Düzgünman ebrusu olarak isimlendirilmiştir.",
+    "a": "Y — Doğrusu: Bu çiçek ebruları Necmeddin ebrusu olarak isimlendirilmiştir."
+   }
+  ],
+  "32": [
+   {
+    "q": "Performans görevinin amacı nedir?",
+    "a": "Ebru sanatını ve tarihî gelişimini yorumlamak, meşhur ebrucuların katkılarını karşılaştırmaktır."
+   },
+   {
+    "q": "Görevin ürünü ve süresi nedir?",
+    "a": "Ürün bilgi görselidir; hazırlık 1 hafta, sınıf içi performans 40 dakikadır."
+   },
+   {
+    "q": "Ebru nedir?",
+    "a": "Su üzerine serpilen boyalarla oluşturulan desenin kâğıda aktarılmasıyla yapılan geleneksel Türk kâğıt süsleme sanatıdır."
+   },
+   {
+    "q": "\"Ebru\" kelimesinin kökeni nedir?",
+    "a": "Farsça \"ebr\" (bulut) kelimesinden gelir; \"bulut gibi, buluta benzeyen\" anlamındadır."
+   },
+   {
+    "q": "Ebru sanatının tarihsel gelişimi örneklerle nasıl açıklanır?",
+    "a": "Orta Asya'da doğmuş, 15-16. yüzyılda İran üzerinden Osmanlı'ya gelmiş, 17. yüzyılda İstanbul'da gelişip Avrupa'ya yayılmıştır."
+   },
+   {
+    "q": "Ebru sanatının sanat tarihi açısından önemi nedir?",
+    "a": "Geleneksel Türk süsleme sanatlarının önemli bir dalıdır; hat, cilt ve kâğıt süslemede kullanılan kültürel mirastır."
+   },
+   {
+    "q": "Seçilen iki meşhur ebrucunun Türk ebrusuna katkılarının benzer ve farklı yönleri nelerdir?",
+    "a": "Örn. Hatip Mehmed Efendi \"hatip ebrusu\"nu geliştirmiş, Necmeddin Okyay çiçekli ebruyu (lale, sümbül, karanfil) kazandırmıştır; ikisi de yenilik getirmiş, farklı desen türlerine öncülük etmiştir."
+   },
+   {
+    "q": "Hazırlık aşamasında hangi adımlar izlenir?",
+    "a": "Ölçütleri inceleme, bilgi toplama, tasarım ve malzeme planlama, iki ebrucu seçip eser kopyaları alma, bilgileri not etme."
+   },
+   {
+    "q": "İçerik açısından nelere dikkat edilir?",
+    "a": "Ebrunun tanımı, kökeni ve tarihi; tarihsel gelişimi örneklerle; sanat tarihi açısından önemi; ebrucuların katkılarının benzer ve farklı yönleri verilmelidir."
+   },
+   {
+    "q": "Tasarım açısından nelere dikkat edilir?",
+    "a": "Görsel açıdan zengin, dikkat çekici ve özenli düzenlenmeli; tamamlanınca sınıf panosuna asılmalıdır."
+   },
+   {
+    "q": "Değerlendirmede hangi ölçütler kullanılır?",
+    "a": "İçerik, yorumlama, karşılaştırma ve tasarım."
+   }
+  ],
+  "33": [
+   {
+    "q": "Ebru kelimesinin kökeni hakkındaki görüşleri belirterek tercih edilen kelime anlamını yazınız.",
+    "a": "Farsça \"ebr\" (bulut) ve Çağatayca \"ebre\" (hareli, dalgalı) görüşleri vardır; tercih edilen anlam \"bulut gibi\"dir."
+   },
+   {
+    "q": "Ebru sanatının tanımını yapınız.",
+    "a": "Kitreyle koyulaştırılmış su üzerine boyaların serpilip desenlendirilmesi ve kâğıda aktarılmasıyla yapılan süsleme sanatıdır."
+   },
+   {
+    "q": "Ebru sanatının kullanım yerlerini belirtiniz.",
+    "a": "Kitap cilt ve sayfa süslemeleri, hat levhaları, yazı kâğıtları, tezhip, kartpostal, davetiye ve dekoratif tablolarda kullanılır."
+   },
+   {
+    "q": "Bu metinden çıkarılacak mesajlar nelerdir? Yorumlayınız.",
+    "a": "Ebru özünü bozmadan gelişmeli; modernleşme adına karakterinden uzaklaşmamalı, ecdat yadigârına saygı gösterilmelidir."
+   },
+   {
+    "q": "Bu metne uygun olacağını düşündüğünüz bir başlık yazınız.",
+    "a": "\"Ebruda Gelenek ve Yenilik\""
+   },
+   {
+    "q": "Aşağıdakilerden hangisi ebru tarihi ile ilgili verilen yanlış bir bilgidir?",
+    "a": "E"
+   }
+  ],
+  "34": [
+   {
+    "q": "7. Kavramların doğru sıralaması hangisidir?",
+    "a": "B) Hezarfen – Ebrucu – Meşk etmek"
+   },
+   {
+    "q": "8. Hatip Mehmed Efendi ile ilgili doğru ifadeler hangileridir?",
+    "a": "E) I, III ve V"
+   },
+   {
+    "q": "9. Ebru sanatı ile ilgili hangisi söylenemez?",
+    "a": "E) Ustaya ihtiyaç duyulmadan tek başına icra edilebilir."
+   }
+  ],
+  "35": [],
+  "36": [],
+  "40": [
+   {
+    "q": "Ebru nasıl yapılıyor olabilir?",
+    "a": "Kıvamı arttırılmış su yüzeyine serpilen boyaların biz ve tarakla şekillendirilip kâğıda aktarılmasıyla yapılır."
+   },
+   {
+    "q": "Ebru sanatında kullanılan malzemelerden hangilerini biliyorsunuz?",
+    "a": "Kitre, ayva çekirdeği, boy tohumu (çemen otu), salep, denizkadayıfı, boya, biz, tarak, su ve kâğıt."
+   },
+   {
+    "q": "Gül dalı ile ebru arasındaki ilişki ne olabilir?",
+    "a": "Ebruda şekillendirme aracı olan biz çubuğunun gül dalından yapılması."
+   },
+   {
+    "q": "Paragraftan hareketle ebru sanatını icra edebilmek için gerekenlerle ilgili neler söyleyebilirsiniz?",
+    "a": "Kaliteli malzemeler gereklidir ve sanatkârın bu malzemeleri tanıyıp doğru kullanması gerekir."
+   },
+   {
+    "q": "\"Kem alatla kemalat olmaz.\" sözünün ebruyla ilişkisi ne olabilir? Düşüncelerinizi paylaşınız.",
+    "a": "Kalitesiz malzemeyle güzel ebru yapılamaz; kaliteli malzeme ve doğru kullanım şarttır."
+   }
+  ],
+  "42": [
+   {
+    "q": "Denizkadayıfı hazırlama etkinliği (Uygulayalım-1) nasıl yapılır?",
+    "a": "Suyu kovaya koyup çırpıcıyla karıştırırken azar azar denizkadayıfı ekleyin; topaklanma giderilene kadar karıştırın, homojen karışınca bakteri önleyici ekleyip serin yerde dinlendirin."
+   },
+   {
+    "q": "Hazırlanan denizkadayıfının uygun kıvamda olup olmadığı nasıl değerlendirilir?",
+    "a": "Öğretmen rehberliğinde kıvamı kontrol edilir; topaklanma olmamalı, homojen ve istenen yoğunlukta olmalıdır."
+   }
+  ],
+  "45": [
+   {
+    "q": "Etkinlikteki gözlemlerinizden yola çıkarak ödün ebrudaki işlevini kısaca açıklayınız.",
+    "a": "Öd, boyanın yüzey gerilimini azaltarak su üzerinde yayılmasını sağlar; boyaların birbirine karışmasını ve tekneye batmasını önler."
+   },
+   {
+    "q": "Öd miktarı 20 damladan 40 damlaya çıkarıldığında boyada ne gibi bir değişim gözlenir?",
+    "a": "Boya daha geniş yayılır; öd miktarı boyanın dağılımını ve yayılma alanını etkiler."
+   }
+  ],
+  "47": [
+   {
+    "q": "Fırçaların benzerlik ve farklılıklarını bir karşılaştırma tablosu oluşturarak yazınız.",
+    "a": "Benzerlik: gül dalı sap ve at kılından yapılır; farklılık: kıl kalınlığı, uzunluğu, sıklığı ve kullanım amacı."
+   },
+   {
+    "q": "Fırçaların hangi işlemlerde kullanılabileceğine dair düşüncelerinizi yazınız.",
+    "a": "Battal fırça geniş yüzey boyamada, serpme fırçası benek/desen yapmada, karıştırma fırçası desen vermede kullanılır."
+   },
+   {
+    "q": "Sardığınız fırçaların uygunluğunu değerlendiriniz.",
+    "a": "Kıllar sap çevresine sıkı, düzgün ve eşit sarılmışsa fırça uygundur."
+   }
+  ],
+  "49": [
+   {
+    "q": "Sayfada soru var mı?",
+    "a": "Hayır."
+   },
+   {
+    "q": "Sayfada etkinlik var mı?",
+    "a": "Hayır."
+   }
+  ],
+  "52": [
+   {
+    "q": "Kıvam artırıcılar nedir, ne işe yarar?",
+    "a": "Suyun yoğunluğunu artırarak boyaların yüzeyde batmadan kalmasını sağlayan doğal maddelerdir (kitre, salep, denizkadayıfı gibi)."
+   },
+   {
+    "q": "Denizkadayıfı nedir ve ebru sanatında nasıl kullanılır?",
+    "a": "Deniz yosunundan elde edilen doğal kıvam artırıcıdır; suda bekletilip kaynatılarak hazırlanır ve ebru teknesinin suyuna kıvam verir."
+   },
+   {
+    "q": "Ebru boyalarının özellikleri nelerdir?",
+    "a": "Doğal toprak pigmentlerinden elde edilen, suda çözünmeyen, öd ile ezilerek kullanılan su bazlı boyalardır."
+   },
+   {
+    "q": "Öd nedir ve ebru sanatındaki işlevi nedir?",
+    "a": "Hayvan safra kesesinden elde edilen doğal maddedir; boyanın su yüzeyinde yayılmasını ve tutunmasını sağlar."
+   }
+  ],
+  "54": [],
+  "56": [
+   {
+    "q": "Bir ebrucunun sahip olması gereken tutumlar nelerdir?",
+    "a": "Sabırlı, dikkatli, titiz ve temiz olmalı; malzemesini özenle kullanıp ortamı düzenli bırakmalı, hatalarından ders çıkarmalı ve paylaşımcı olmalıdır."
+   },
+   {
+    "q": "Ebru sanatında neden doğal boyalar tercih edilmektedir?",
+    "a": "Kalıcı ve canlı renk verir; suda erimez, güneşte solmaz, kâğıda zarar veren asit ve kazein içermez."
+   },
+   {
+    "q": "Ebru sanatının tarihsel sürecinde kıvam arttırıcı olarak hangi malzemeler kullanılmıştır?",
+    "a": "Kitre, ayva çekirdeği, boy tohumu (çemen otu), salep ve denizkadayıfı."
+   },
+   {
+    "q": "Ebru sanatında çoğunlukla tercih edilen tekne ebatı nedir?",
+    "a": "35×50 cm kâğıt için 35,5×50,5 cm ölçüsünde, 5–6 cm derinliğinde tekne."
+   },
+   {
+    "q": "Kutucuktaki ifadelerden hangileri ebru yapımında kullanılan boyaların taşıması gereken özelliklerdendir?",
+    "a": "c, ç, g, ğ (suda çözülmemeli, kum-taş içermemeli, güneşte solmamalı, asit ve kazein içermemeli)."
+   },
+   {
+    "q": "Kutucuktaki ifadelerden hangileri öd ile ilgilidir?",
+    "a": "b, d, e (kaynatılarak kullanılır, boyaların su yüzeyinde açılmasını sağlar, serin yerde saklanmalıdır)."
+   },
+   {
+    "q": "Kutucuktaki ifadelerden hangileri ebru fırçaları ile ilgilidir?",
+    "a": "a, f (yaşlı atın kuyruk kılları tercih edilmeli, gül dalına sarılması bir gelenektir)."
+   }
+  ],
+  "57": [
+   {
+    "q": "Performans görevinin amacı nedir?",
+    "a": "Ebru sanatında kullanılan malzemeleri işlevlerine göre sınıflandırabilmek."
+   },
+   {
+    "q": "Görev nedir?",
+    "a": "Ebru malzemelerini tanıtan ve nasıl kullanılacağını anlatan kısa video (imkân yoksa tanıtım broşürü) hazırlamak."
+   },
+   {
+    "q": "Hangi beceri geliştirilir?",
+    "a": "Sınıflandırma."
+   },
+   {
+    "q": "Süre ne kadar?",
+    "a": "Ön hazırlık 1 hafta."
+   },
+   {
+    "q": "Ürün ne olacak?",
+    "a": "Video veya tanıtım broşürü."
+   },
+   {
+    "q": "Değerlendirme ölçütleri nelerdir?",
+    "a": "İçerik, sınıflandırma, anlatım ve zenginlik."
+   },
+   {
+    "q": "İçerik ölçütü nedir?",
+    "a": "Malzemelerle ilgili bilgilerin eksiksiz ve doğru olması."
+   },
+   {
+    "q": "Sınıflandırma ölçütü nedir?",
+    "a": "Malzemelerin işlevlerine göre ayrıştırılıp gruplandırılması ve grupların uygun adlandırılması."
+   },
+   {
+    "q": "Anlatım ölçütü nedir?",
+    "a": "Sözlü veya yazılı anlatımın açık ve net olması, Türkçenin doğru ve güzel kullanımı."
+   },
+   {
+    "q": "Zenginlik ölçütü nedir?",
+    "a": "Videoda doğru malzemelerle, broşürde doğru görsellerle desteklenmesi."
+   },
+   {
+    "q": "Video kaç dakika olmalıdır?",
+    "a": "En az 5, en fazla 10 dakika."
+   },
+   {
+    "q": "Video için ilk adım nedir?",
+    "a": "Kullanılacak ebru malzemelerini temin etmek."
+   },
+   {
+    "q": "Video hazırlığında ikinci adım nedir?",
+    "a": "Malzemelerin özelliklerini listeleyip video için planlama yapmak."
+   },
+   {
+    "q": "Video nasıl sunulur?",
+    "a": "Etkileşimli tahtadan sınıfla paylaşılır ve öz değerlendirme formu doldurulur."
+   },
+   {
+    "q": "Broşür görselleri nasıl hazırlanır?",
+    "a": "Malzemelere ait görseller bulunur veya fotoğraf çekilip çıktısı alınır."
+   },
+   {
+    "q": "Broşür öncesi ne yapılır?",
+    "a": "Farklı tasarım örnekleri incelenip kendi tasarımı için planlama yapılır."
+   },
+   {
+    "q": "Broşürde neler hazırlanır?",
+    "a": "İçerik, görseller ve tasarım için gereken malzemeler."
+   },
+   {
+    "q": "Broşür nasıl sergilenir?",
+    "a": "Sınıf panosunda sergilenir ve öz değerlendirme formu doldurulur."
+   },
+   {
+    "q": "Sınıf içi performans aşaması kaç dakikadır?",
+    "a": "40 dakika."
+   },
+   {
+    "q": "Değerlendirme neyle yapılır?",
+    "a": "Analitik dereceli puanlama anahtarı ve grup değerlendirme formu."
+   }
+  ],
+  "58": [],
+  "59": [],
+  "60": [],
+  "64": [],
+  "69": [],
+  "70": [],
+  "71": [],
+  "72": [],
+  "73": [],
+  "74": [],
+  "79": [],
+  "80": [],
+  "81": [],
+  "82": [],
+  "83": [],
+  "84": [],
+  "88": [],
+  "89": []
+ }
+}

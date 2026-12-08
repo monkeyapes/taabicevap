@@ -1,6 +1,6 @@
 {
  "bookId": 474,
- "done": false,
+ "done": true,
  "pages": {
   "3": [
    {
@@ -724,6 +724,434 @@
   "90": [],
   "91": [],
   "92": [],
-  "93": []
+  "93": [],
+  "94": [
+   {
+    "q": "İZLE – \"Ahenk\" belgeselinin 14. bölümünü izleyiniz.",
+    "a": "Bilişim araçlarıyla Klasik Kemençe'nin yapımı ve çalınışını anlatan bu bölüm izlenmelidir."
+   },
+   {
+    "q": "ARAŞTIR – Sayfada araştırma konusu belirtilmemiştir.",
+    "a": "Metinde bu bölüm için verilmiş bir araştırma sorusu veya konusu yoktur."
+   }
+  ],
+  "95": [
+   {
+    "q": "Tambur – Yapım Malzemesi",
+    "a": "Ahşap gövde (dut, ardıç, ladin gibi ağaçlar), hayvan bağırsağı veya naylon teller ve mızrap."
+   },
+   {
+    "q": "Tambur – Ses Üretme Şekli",
+    "a": "Tellerin mızrap (veya parmak) ile çekilip titretilmesiyle."
+   },
+   {
+    "q": "Tambur – Kullanım Alanı",
+    "a": "Türk sanat müziği, fasıl ve dinî musiki (özellikle Mevlevi ayinleri)."
+   },
+   {
+    "q": "Klasik kemençe – Yapım Malzemesi",
+    "a": "Armut biçimli ahşap gövde (dut, ceviz, maun gibi ağaçlar), teller ve yay."
+   },
+   {
+    "q": "Klasik kemençe – Ses Üretme Şekli",
+    "a": "Tellerin yay sürtülerek titreştirilmesiyle."
+   },
+   {
+    "q": "Klasik kemençe – Kullanım Alanı",
+    "a": "Türk sanat müziği, tekke ve Mevlevi musikisi, ilahi icraları."
+   },
+   {
+    "q": "Bu iki çalgının dinî musikide kullanılma sebebi sizce ne olabilir?",
+    "a": "Yumuşak, derin ve hüzünlü tınıları dinî musikinin sakin, manevi ve huşu dolu atmosferine uygun olduğu; ilahi ve ayinlere eşlik ederek manevi bir ortam oluşturduğu için."
+   }
+  ],
+  "96": [
+   {
+    "q": "Telli çalgıdır.",
+    "a": "Her ikisi de (x)"
+   },
+   {
+    "q": "Ahşap malzemeden yapılmıştır.",
+    "a": "Her ikisi de (x)"
+   },
+   {
+    "q": "Yay yardımıyla ses çıkarır.",
+    "a": "Klasik kemençe"
+   },
+   {
+    "q": "İki farklı şekilde ses üreten, çalınan formu vardır.",
+    "a": "Tambur"
+   },
+   {
+    "q": "Dinî musiki dışında kullanılmaz.",
+    "a": "Hiçbiri (boş bırakılır)"
+   },
+   {
+    "q": "Perdeli çalgıdır.",
+    "a": "Tambur"
+   }
+  ],
+  "97": [
+   {
+    "q": "Tambur ve klasik kemençenin farklılıklarını listeleyiniz.",
+    "a": "Tambur uzun saplı, perdeli ve mızrapla çalınır; klasik kemençe armut biçimli, perdesiz, üç telli ve yayla çalınır."
+   },
+   {
+    "q": "Tambur ve klasik kemençenin farklılıklarını ve yapım tekniklerini anlatan bir e-posta yazınız.",
+    "a": "Sevgili öğrencim, tambur dilimli gövde ve kapaktan yapılan, uzun saplı, perdeli, mızraplı bir çalgıdır; klasik kemençe ise tek parça oyulan armut biçimli gövdesi, üç teli ve perdesiz sapıyla yayla çalınır. Tını ve çalma biçimleri bu yapım farklarından doğar; farklılıklar zenginliğimizdir."
+   },
+   {
+    "q": "Sizce iki çalgının en önemli farkı ve bu farklılığın çalgı üzerindeki etkisi nedir?",
+    "a": "En önemli fark, tamburun mızrapla, kemençenin yayla çalınmasıdır; bu durum sesin sürekliliğini, vurgusunu ve tınısını belirler."
+   }
+  ],
+  "98": [
+   {
+    "q": "Sizce ritmin müzik üzerindeki etkileri nelerdir?",
+    "a": "Ritim müziğin temposunu ve hareketini belirler; esere düzen, canlılık ve duygu katar."
+   },
+   {
+    "q": "Karekod aracılığıyla sunulan sofyan usulü etkinlik videosunu izleyiniz.",
+    "a": "Video izlenerek sofyan usulünün darpları ve el kullanımı gözlemlendi."
+   },
+   {
+    "q": "Usulün yapısı olan hareketleri, vuruşları (darpları) ve sağ-sol el kullanımını belirleyiniz.",
+    "a": "Sofyan usulü 4 zamanlıdır; dü-üm ve te sağ el, ke sol el ile uygulanır."
+   },
+   {
+    "q": "Usulün hareketlerini sağ elinizle \"dü-üm\", \"te\", sol elinizle \"ke\" sözlerini söyleyerek yapınız.",
+    "a": "Dü-üm ve te sağ elle, ke sol elle söylenerek uygulandı."
+   },
+   {
+    "q": "Sofyan usulü hakkında öğrendiklerinizi yazınız.",
+    "a": "Sofyan usulü 4 zamanlı bir Türk musikisi usulüdür; dü-üm, te ve ke darplarıyla sağ ve sol el kullanılarak icra edilir."
+   }
+  ],
+  "99": [
+   {
+    "q": "Sofyan usulünün vuruşlarını yaparken karşılaştığınız zorlukları yazınız.",
+    "a": "Vuruşları eşit tempoda sürdürme, sağ-sol el koordinasyonu ve dü-üm-te-ke hecelerini vuruşlarla eşleştirmede zorlandım."
+   },
+   {
+    "q": "Sofyan usulü ile alakalı bir etkinlik yapsanız nasıl bir yöntem uygulardınız? Yazınız.",
+    "a": "Önce usulü dinletip darpları gösterir, dü-üm-te-ke heceleriyle sağ-sol vuruşlarını yaptırır, sonra ritmik oyun ve tekrarla pekiştirirdim."
+   },
+   {
+    "q": "Etkinlik-2 – Usulden Esere (Mevlam Sana Ersem Diye)",
+    "a": "Eser dinlenir; Sofyan usulünün darpları sağ-sol el ile belirlenip eserin usulüne uygun ve sürekli şekilde uygulanır."
+   },
+   {
+    "q": "Etkinlik-3 – Usulden Sözlere (Ey Rahmeti Bol Padişah)",
+    "a": "Eser sağ-sol el vuruşları ve dü-üm-te-ke heceleriyle takip edilir; ardından sözler usulle birlikte icra edilir."
+   }
+  ],
+  "100": [
+   {
+    "q": "Bu eseri tek başınıza vuruşları (darpları) ile seslendirebilir misiniz?",
+    "a": "Evet, eseri öğrendikten sonra darplarıyla tek başıma seslendirebilirim."
+   },
+   {
+    "q": "Eserleri usulleri ile birlikte icra ederken nerelerde zorlandınız? Yazınız.",
+    "a": "Darp ile sözleri aynı anda uyum içinde söylemede ve tempoyu korumada zorlandım."
+   },
+   {
+    "q": "Sofyan usulü ile grup performansı etkinliği nasıl yapılır?",
+    "a": "İkili veya üçlü grup olunur, sofyan usulünde bir eser seçilir ve usul uygulamasıyla birlikte sunulur."
+   },
+   {
+    "q": "Sahne Sizin etkinliğinde gruplar ne yapar?",
+    "a": "Bir grup eserin sözlerini, diğer grup darplarını icra eder; sonra gruplar görev değiştirir."
+   }
+  ],
+  "101": [
+   {
+    "q": "Türk musikisi makamsal bir yapıdadır. Sizce bu durum müziğimize ne tür zenginlikler katmaktadır?",
+    "a": "Her makamın kendine özgü dizi, seyir ve duygusu vardır; bu da müziğe renk, çeşitlilik ve anlatım zenginliği katar."
+   },
+   {
+    "q": "Hicaz makamını oluşturan temel bileşenler hakkında öğrendiklerinizi yazınız.",
+    "a": "Dügah'ta hicaz dörtlüsü ile Neva'da Rast beşlisinden oluşur."
+   },
+   {
+    "q": "Hicaz makamının karar sesi (durağı) nedir?",
+    "a": "Dügah (La)."
+   },
+   {
+    "q": "Hicaz makamının güçlüsü nedir?",
+    "a": "Neva (Re)."
+   },
+   {
+    "q": "Hicaz makamının yedeni nedir?",
+    "a": "Rast (Sol)."
+   },
+   {
+    "q": "Hicaz makamının donanımı nedir?",
+    "a": "Si için bakiye bemol; Do ve Fa için bakiye diyez."
+   },
+   {
+    "q": "Hicaz makamının dizisi nasıl oluşur?",
+    "a": "Yerinde (Dügah) hicaz dörtlüsüne Neva'da Rast beşlisi eklenerek."
+   },
+   {
+    "q": "Hicaz makamını diğer makamlardan ayıran en önemli özellikler nelerdir?",
+    "a": "Dügah'taki hicaz dörtlüsünün artık ikili aralığı, Neva'da Rast beşlisi, yedenin Rast olması ve çıkıcı-inici seyri."
+   }
+  ],
+  "102": [
+   {
+    "q": "\"Ah Nice Bir Uyursun\" isimli eseri inceleyiniz.",
+    "a": "Güftesi Yunus Emre'ye, bestesi meçhul (anonim) olan; hicaz makamında ve Sofyan usulünde bir ilahidir."
+   },
+   {
+    "q": "Hicaz makamının özelliklerini (durak, güçlü, seyir) nota üzerinde işaretleyiniz.",
+    "a": "Durak La (Dügah), güçlü Re (Neva), seyir inici-çıkıcı; yeden Sol (Rast) perdesidir."
+   },
+   {
+    "q": "Bu özellikleri açıklayan bir rapor oluşturunuz.",
+    "a": "Eser hicaz makamındadır; dizi yerinde hicaz dörtlüsüne Neva'da rast beşlisinin eklenmesiyle oluşur, Dügah'ta karar eder, güçlü Neva'da yarım karar yapar ve inici-çıkıcı seyir gösterir."
+   },
+   {
+    "q": "Raporlarınızı öğretmen rehberliğinde arkadaşlarınızla değerlendiriniz.",
+    "a": "Raporlar öğretmen rehberliğinde karşılaştırılıp durak, güçlü ve seyir bilgilerine göre değerlendirilir."
+   },
+   {
+    "q": "Etkinliğin adı nedir?",
+    "a": "Nota Üzerinde Hicaz Makamını Analiz Etme."
+   },
+   {
+    "q": "Etkinliğin amacı nedir?",
+    "a": "Hicaz makamının bileşenlerini açıklayabilme."
+   },
+   {
+    "q": "Uygulama yaparken zorlandığınız veya kolay bulduğunuz noktaları yazınız.",
+    "a": "Notayı okuyup perdeleri belirlemek zor; durak ile güçlüyü bulmak ve seyri izlemek kolaydır."
+   }
+  ],
+  "103": [
+   {
+    "q": "Dinlediğiniz, seslendirdiğiniz eserler hakkında kısa bir müzikal yorum yazıp arkadaşlarınızla paylaşınız.",
+    "a": "Hicaz makamındaki eser, inici seyri ve ağır temposuyla hüzünlü ve manevi bir huzur bırakır; yorum sınıfta paylaşılır."
+   },
+   {
+    "q": "Eserin makamsal yapısı (hicaz makamının durak, güçlü, seyir gibi özellikleri) nasıl hissedildi?",
+    "a": "Durak La (Dügah), güçlü Mi (Hüseyni) perdesinde hissedildi; inici seyir ve hicaz dörtlüsü belirgindi."
+   },
+   {
+    "q": "Eserin temposu, ritmi nasıldı?",
+    "a": "Ağır ve serbest tempolu, ritmi esnek ve uzun cümleliydi."
+   },
+   {
+    "q": "Eser size hangi duyguları (huzur, coşku, dinginlik, heyecan vb.) hissettirdi?",
+    "a": "Huzur, dinginlik, mahzunluk ve manevi bir coşku hissettirdi."
+   },
+   {
+    "q": "Eserin söz (varsa) ve müzik uyumu nasıldı?",
+    "a": "Sözlerin anlamı ile ağır makam seyri uyumluydu; heceler ezgiye doğal oturuyordu."
+   },
+   {
+    "q": "Eserin genel atmosferi (dinî bir atmosfer, tarihsel bir hava vb.) nasıldı?",
+    "a": "Dinî ve manevi bir atmosfer ile tarihsel bir derinlik vardı."
+   },
+   {
+    "q": "Eseri dinlerken aklınıza gelen düşünceler veya çağrışımlar nelerdi?",
+    "a": "Cami, ezan sesi, huşu ve geçmişe dair manevi hatıralar çağrıştı."
+   },
+   {
+    "q": "Eseri beğendiniz mi? Neden? Eserin hangi bölümleri sizi etkiledi?",
+    "a": "Beğendim; giriş cümlesi ve güçlü perdedeki yükselişler etkileyiciydi."
+   },
+   {
+    "q": "Eserin hicaz makamına uygunluğu hakkında ne düşünüyorsunuz?",
+    "a": "Uygundu; hicaz dörtlüsü ve inici seyir makamın karakterini doğru yansıtıyordu."
+   },
+   {
+    "q": "Dinleme: Eseri dikkatlice dinleyiniz ve notlar alınız.",
+    "a": "Eser ağır tempoda ve serbest ritimle dinlendi; makam geçişleri not edildi."
+   },
+   {
+    "q": "Analiz: Eserin müzikal ve duygusal özelliklerini belirleyiniz.",
+    "a": "Müzikal olarak hicaz makamı, inici seyir ve ağır tempo; duygusal olarak hüzün, huzur ve huşu belirlendi."
+   },
+   {
+    "q": "Yazma: Yukarıdaki örneklerde olduğu gibi eser hakkında kısa ve öz bir yorum yazınız.",
+    "a": "Eser, hicaz makamının hüzünlü ve manevi dokusunu ağır temposuyla yansıtan etkileyici bir eserdir."
+   },
+   {
+    "q": "Paylaşma: Yorumlarınızı sınıf içinde paylaşın ve arkadaşlarınızın yorumlarını okuyunuz.",
+    "a": "Yorum sınıfta paylaşıldı; arkadaşların görüşleri okunup karşılaştırıldı."
+   },
+   {
+    "q": "Bilişim araçlarını kullanarak öğretmen rehberliğinde hicaz makamında seslendirilmiş kamet ve ezan örneklerini dinleyiniz.",
+    "a": "Öğretmen rehberliğinde hicaz kamet ve ezan örnekleri dinlendi; makam özellikleri gözlendi."
+   },
+   {
+    "q": "Hicaz makamının özelliklerine uygun bir şekilde ezan ya da kameti seslendiriniz.",
+    "a": "Ezan/kamet, hicaz makamının durak, güçlü ve inici seyir özelliklerine uygun seslendirildi."
+   }
+  ],
+  "104": [
+   {
+    "q": "Akran değerlendirme formunu doldurunuz.",
+    "a": "Gözlem maddelerini 1-4 arasında puanlayıp açıklama alanlarını doldurunuz."
+   },
+   {
+    "q": "Arkadaşınızın en başarılı olduğu yön nedir?",
+    "a": "Örnek: Makam ve usul bilgisini doğru uygulaması."
+   },
+   {
+    "q": "Arkadaşınızın geliştirmesi gereken yön nedir?",
+    "a": "Örnek: Müzik terimlerini ve toplu performansı geliştirmesi."
+   },
+   {
+    "q": "Makam bilgisini doğru kullandı mı?",
+    "a": "Gözleme göre 1-4 arası puanlanır."
+   },
+   {
+    "q": "Usul vuruşlarını doğru yaptı mı?",
+    "a": "Gözleme göre 1-4 arası puanlanır."
+   },
+   {
+    "q": "Grup çalışmasına katkıda bulundu mu?",
+    "a": "Gözleme göre 1-4 arası puanlanır."
+   },
+   {
+    "q": "Performansı iyi miydi?",
+    "a": "Gözleme göre 1-4 arası puanlanır."
+   },
+   {
+    "q": "Müzik terimlerini doğru kullandı mı?",
+    "a": "Gözleme göre 1-4 arası puanlanır."
+   },
+   {
+    "q": "Kendinize notlarınız nelerdir?",
+    "a": "Örnek: Usul vuruşlarında daha düzenli olmalıyım."
+   },
+   {
+    "q": "Öğretmen rehberliğinde gruplara ayrılınız.",
+    "a": "Sınıf, öğretmen rehberliğinde gruplara bölünür."
+   },
+   {
+    "q": "Akıllı tahtadan hicaz makamında yazılmış \"Ah Nice Bir Uyursun\" adlı eseri açınız ve gruplar hâlinde seslendiriniz.",
+    "a": "Eser açılır ve gruplar hâlinde hicaz makamında seslendirilir."
+   },
+   {
+    "q": "Sahne Sizin etkinliğinde ne yapılır?",
+    "a": "40 dakikada eser birlikte söylenir."
+   },
+   {
+    "q": "İZLE ve ARAŞTIR ile ne yapılır?",
+    "a": "İlgili video izlenir ve hicaz makamı araştırılır."
+   }
+  ],
+  "105": [
+   {
+    "q": "1. Hicaz makamının karar sesi ......................... perdesidir.",
+    "a": "Dügâh"
+   },
+   {
+    "q": "2. Sofyan usulü, ......................... zamanlıdır.",
+    "a": "Dört"
+   },
+   {
+    "q": "3. Tambur hem ......................... hem de ......................... çalınan bir çalgıdır.",
+    "a": "Mızraplı ve yaylı"
+   },
+   {
+    "q": "4. ......................... hicaz makamının 5’lisidir.",
+    "a": "Rast beşli"
+   },
+   {
+    "q": "5. Dede Efendi en önemli bestelerini ......................... döneminde yapmıştır.",
+    "a": "II. Mahmut"
+   },
+   {
+    "q": "6. Hüseyni perdesi, hicaz makamının güçlü perdesidir. Doğru ( ) Yanlış ( )",
+    "a": "Yanlış — Hicaz makamının güçlü perdesi Neva’dır."
+   },
+   {
+    "q": "7. Tambur ve kanun çalgıları aynı ses üretim biçimine sahiptir. Doğru ( ) Yanlış ( )",
+    "a": "Doğru — İkisi de telli ve mızraplı çalgıdır; ses tellerin titreşmesiyle oluşur."
+   },
+   {
+    "q": "8. Kamet, sadece ramazan ayında okunur. Doğru ( ) Yanlış ( )",
+    "a": "Yanlış — Kamet her farz namazdan önce okunur."
+   },
+   {
+    "q": "9. İhrama giren kişilerin tekrar ettiği sözlere “mevlit” denir. Doğru ( ) Yanlış ( )",
+    "a": "Yanlış — Bu sözlere telbiye denir; mevlit farklıdır."
+   }
+  ],
+  "106": [
+   {
+    "q": "Namaza çağrısı",
+    "a": "Ezan"
+   },
+   {
+    "q": "Mevlitin yazarı",
+    "a": "Süleyman Çelebi"
+   },
+   {
+    "q": "\"Lebbeyk Allahümme lebbeyk...\" sözleriyle okunan dinî form",
+    "a": "Telbiye"
+   },
+   {
+    "q": "Dinî musikide kullanılan dört zamanlı usul",
+    "a": "Sofyan"
+   },
+   {
+    "q": "Segâh makamında bestelenmiş, Buhûrîzâde Mustafa Itrî'ye ait form",
+    "a": "Salât"
+   },
+   {
+    "q": "Türk musikisinde yayla çalınan, armudi gövdeli, üç telli çalgı",
+    "a": "Kemençe"
+   },
+   {
+    "q": "İsmail Dede Efendi'nin mahlası",
+    "a": "Dede"
+   },
+   {
+    "q": "Hicaz makamının durağı",
+    "a": "La (Dügâh)"
+   },
+   {
+    "q": "Dede Efendi'nin kabrinin bulunduğu şehir",
+    "a": "Mekke"
+   },
+   {
+    "q": "Namazın başladığını bildiren form",
+    "a": "Kâmet"
+   }
+  ],
+  "107": [
+   {
+    "q": "20. Türk din musikisinde kullanılan formlar nelerdir?",
+    "a": "Kur’an-ı Kerim tilaveti, ezan, kamet, ilahi, mevlit, tekbir, sela, tesbihat ve telbiye."
+   },
+   {
+    "q": "21. Tambur ve klasik kemençe hakkında bildiklerinizi yazınız.",
+    "a": "Tambur mızraplı, uzun saplı, perdeli ve yedi telli; klasik kemençe yaylı, armut biçimli, üç telli ve perdesizdir. İkisi de ahşaptan yapılır ve dinî musikide kullanılır."
+   },
+   {
+    "q": "22. İsmail Dede Efendi’nin dinî musiki alanında yaptığı çalışmalar hakkında bildiklerinizi yazınız.",
+    "a": "Yenikapı Mevlevihanesi’nde yetişti; II. Mahmud döneminde müezzinbaşı oldu. 1824-1839 arasında yedi Mevlevî âyini besteledi; ilahi, durak, tevşih ve savt gibi dinî formlarda eserler verdi."
+   },
+   {
+    "q": "23. Aşağıdaki seçeneklerden hangisinde sofyan usulünün darpları doğru verilmiştir?",
+    "a": "D) Dü-üm, te, ke"
+   },
+   {
+    "q": "24. Aşağıdakilerden hangisi dinî musikiye en son katılan formdur?",
+    "a": "A) Mevlit"
+   },
+   {
+    "q": "25. Klasik kemençe çalgısı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "a": "C) Parmakla tellere basılarak ses üretilir."
+   },
+   {
+    "q": "E. Öz Değerlendirme",
+    "a": "Kişisel formdur; her ifade kendi durumuna göre 1-4 arasında işaretlenir."
+   }
+  ]
  }
 }
