@@ -1,6 +1,6 @@
 {
  "bookId": 479,
- "done": false,
+ "done": true,
  "pages": {
   "3": [
    {
@@ -532,6 +532,279 @@
   "114": [],
   "115": [],
   "123": [],
-  "124": []
+  "124": [],
+  "125": [
+   {
+    "q": "Yukarıdaki metinde Hz. Peygamber'in hangi özelliğinden bahsedilmektedir?",
+    "a": "E) Tevazuundan"
+   },
+   {
+    "q": "Parçada bahsedilen ahlaki özellik aşağıdakilerden hangisidir?",
+    "a": "D) Rıfk"
+   }
+  ],
+  "126": [
+   {
+    "q": "1. Hadis ilminde ravilerin kusurları hakkında konuşup onları tenkit etmek gıybet olarak değerlendirilir.",
+    "a": "Y"
+   },
+   {
+    "q": "2. Haset, kardeşlik ve sosyal barış için büyük bir tehlike; gıybet, iftira, cinayet gibi pek çok günahın da sebebidir.",
+    "a": "D"
+   },
+   {
+    "q": "3. Edep, iyi ve güzel ahlakı esas almak; söz, fiil ve davranış bakımından övgüye değer özellikleri hayata geçirmek demektir.",
+    "a": "D"
+   },
+   {
+    "q": "4. Ahlaki gelişimlerini sağlamak için çocuklara sert davranmak gerekir.",
+    "a": "Y"
+   },
+   {
+    "q": "5. Bir hadis rivayetinde müminde korkaklık, yalancılık gibi kötü özellikler bulunsa da asla cimri olamayacağı belirtilmiştir.",
+    "a": "D"
+   },
+   {
+    "q": "6. Enes bin Malik, Hz. Peygamber'in hizmetinde bulunurken küçük yaşta olmasına rağmen hiç hata yapmamıştır.",
+    "a": "Y"
+   },
+   {
+    "q": "7. Bir hadiste öfkelenen kişinin -karşısındakini istediği gibi cezalandıracak konumdayken- öfkesini yenip sabretmesi gücün asıl göstergesi olarak belirtilmiştir.",
+    "a": "D"
+   }
+  ],
+  "127": [
+   {
+    "q": "Aile bireylerinin birbirleri üzerindeki hak ve sorumlulukları nelerdir?",
+    "a": "Anne-babaya saygı ve iyilik; eşler arasında sevgi, sadakat ve yardımlaşma; çocuklara sevgi, eğitim ve adil davranma; büyüklere hürmet, küçüklere şefkat; aile geçimini sağlama ve karşılıklı sırları koruma."
+   },
+   {
+    "q": "Doğruluk ve dürüst davranışın insan ilişkilerindeki olumlu etkilerini yorumlayınız.",
+    "a": "Güveni artırır, ilişkileri güçlendirir, saygınlık kazandırır; yalan ve aldatma ise güveni sarsar, ilişkileri zedeler."
+   },
+   {
+    "q": "Akrabalarla ilişkilerde karşılıklı ziyaretlerin önemi nedir?",
+    "a": "Ziyaretler akrabalık bağlarını güçlendirir, sevgi ve dayanışmayı artırır, küskünlükleri giderir ve yardımlaşmayı sağlar."
+   },
+   {
+    "q": "Hz. Peygamberin Veda Hutbesi hakkında hatırladıklarınızı kısa notlar hâlinde hazırlayınız.",
+    "a": "Can, mal ve namusun korunması; kan davalarının kaldırılması; kadınların haklarına uyulması; faizin ve haksız kazancın yasaklanması; Müslümanların kardeşliği ve eşitliği; emanetlerin korunması; Kur'an ve Sünnet'e uyulması."
+   }
+  ],
+  "130": [
+   {
+    "q": "Yukarıdaki sözü büyüklerin küçüklerle olan ilişkisi açısından değerlendiriniz.",
+    "a": "Büyüklerin çocuklara selam vermesi, onları şeriatın adabına alıştırır; büyükler kibir ve gururu bırakıp şefkat ve tevazu örneği olmalıdır. Böylece küçükler sevgi, saygı ve doğru davranışları öğrenir."
+   },
+   {
+    "q": "Aile fertlerinin birbirine sevgi ve nezaketle yaklaşmasının insan davranışları üzerindeki olumlu etkileri konusunda fikirlerinizi arkadaşlarınızla paylaşınız.",
+    "a": "Ailede sevgi ve nezaket güveni, aidiyet duygusunu ve huzuru artırır; bireylere saygı, empati, sabır ve sağlıklı iletişim kazandırır, çatışmaları azaltır ve olumlu davranışları pekiştirir."
+   }
+  ],
+  "131": [
+   {
+    "q": "İnsanlar arası ilişkilerle ilgili “Kusursuz güzel olmaz.” ve “Kusursuz dost arayan dostsuz kalır.” sözlerine benzer sözler bularak verilen boşluklara yazınız.",
+    "a": "Dikensiz gül olmaz. / İnsan beşer, kuldur şaşar. / Dost kusuru örter. / Dost acı söyler. / Dost kara günde belli olur. / Dostun kusuruna bakılmaz."
+   }
+  ],
+  "132": [
+   {
+    "q": "Selamlaşmanın önemi nedir?",
+    "a": "Selam, müminlerin cennette selamla karşılanmasına vesiledir; eve girerken selam verilmelidir."
+   },
+   {
+    "q": "Evde kimse yokken eve nasıl girilir?",
+    "a": "\"Esselâmu aleynâ ve alâ ibâdillâhissâlihîn\" duasıyla selam verilerek girilir."
+   },
+   {
+    "q": "İzin isteme adabı nedir?",
+    "a": "Üç defa izin istenir; izin verilirse girilir, verilmezse geri dönülür."
+   },
+   {
+    "q": "Eşler birbirleriyle nasıl geçinmelidir?",
+    "a": "Kusurları büyütmemeli, iyi yönlerini görmeli, empati kurmalı ve sabırlı olmalıdır."
+   },
+   {
+    "q": "Boşanmaya ne zaman başvurulur?",
+    "a": "Sabır ve çabaya rağmen sevgi ve saygı bağları kopmuşsa son çare olarak; Allah boşanmayı sevmez."
+   },
+   {
+    "q": "Alışverişte aldatmanın hükmü nedir?",
+    "a": "Aldatan bizden değildir; malın kusuru gizlenmemelidir."
+   }
+  ],
+  "133": [
+   {
+    "q": "Piyasaya sürülen mal ve eşyayı abartılı bir şekilde, olduğundan farklı gösteren reklamları değerlendiriniz.",
+    "a": "Bu reklamlar bir çeşit aldatmadır; çünkü malın niteliğini abartarak tanıtmak, tüketiciyi yanıltıp akde razı etmek demek olan yalan ve hiledir. İslam dini ticarette aldatmayı (ğışş) yasaklamıştır."
+   }
+  ],
+  "135": [
+   {
+    "q": "Resulullah'ın (sav) çarşı ve pazarı denetlemesini arkadaşlarınızla değerlendiriniz.",
+    "a": "Peygamberimiz (sav) bu denetimlerle halkın aldatılmasını önlemiş, dürüst ticaretin esas olduğunu göstermiş ve sonraki yöneticilere pazar denetimi konusunda örnek olmuştur."
+   }
+  ],
+  "136": [
+   {
+    "q": "Sayfada yanıtlanacak soru veya etkinlik var mı?",
+    "a": "Hayır; sayfada yalnızca üç hadis, Türkçe çevirileri ve bir görsel açıklaması yer alıyor."
+   }
+  ],
+  "137": [
+   {
+    "q": "Namazın şartlarından olan setriavret konusunu hatırlayarak kıyafetlerimizde bulunması gereken özellikleri değerlendiriniz.",
+    "a": "Setriavret, namazda ve namaz dışında bedenin örtülmesi gereken yerlerinin örtülmesidir. Erkekte göbek ile diz kapağı arası, kadında yüz ve eller dışındaki tüm beden örtülmelidir. Kıyafetler temiz, sade, gösterişsiz, vücut hatlarını belli etmeyen, israf ve kibirden uzak, helal ve örfe uygun olmalıdır."
+   }
+  ],
+  "143": [
+   {
+    "q": "OKUYALIM etkinliğindeki Nahl suresi 90. ayet neyi öğretir?",
+    "a": "Allah'ın adaleti, ihsanı ve akrabaya karşı cömertliği emrettiğini, hayâsızlık, kötülük ve zorbalığı yasakladığını; akrabaya ilginin bir tavsiye değil, Allah'ın açık emri olduğunu öğretir."
+   },
+   {
+    "q": "Ev ziyaretlerinde nelere dikkat edilmelidir? Yazınız.",
+    "a": "Önceden haber verip izin almalı, uygun saatte gitmeli, temiz ve düzgün giyinmeli, selam verip kapıdan izinle girmeli, ev sahibinin mahremiyetine ve düzenine saygı göstermeli, ikrama teşekkür etmeli, ziyareti uzatmamalı (en fazla üç gün), hediyeyle gitmeli ve nazik davranmalıdır."
+   }
+  ],
+  "144": [
+   {
+    "q": "Yukarıdaki hadisleri hasta ziyaretinde dikkat edilmesi gereken hususlar açısından değerlendiriniz.",
+    "a": "Hasta ziyaretinde hastayı uzun ömürlü olacağı konusunda ümitlendirip kederini dağıtmalı ve gönlünü hoş tutmalı; hastaya veya cenaze yakınlarına hayır söylemeli, onları teselli edici sözler söylemeliyiz."
+   }
+  ],
+  "145": [
+   {
+    "q": "(Bu sayfa metninde soru veya etkinlik bulunmamaktadır)",
+    "a": "(Yanıtlanacak soru/etkinlik yok; sayfa yalnızca hasta ziyareti hakkında bilgi metnidir.)"
+   }
+  ],
+  "147": [
+   {
+    "q": "DEĞERLENDİRELİM etkinliği: “Cebrail bana komşu hakkında o kadar çok tavsiyede bulundu ki ben, Allah Teala komşuyu komşuya mirasçı kılacak zannettim.” hadisini değerlendiriniz.",
+    "a": "Komşu hakkı çok önemlidir; hadis, komşuluğa mirasçılık derecesinde özen gösterilmesi gerektiğini vurgular."
+   }
+  ],
+  "151": [],
+  "152": [
+   {
+    "q": "Emanete riayet etmenin önemi bağlamında \"Sır Tutmak\" konusunu arkadaşlarınızla değerlendiriniz.",
+    "a": "Sır tutmak emanete riayettir; sırrı ifşa etmek güveni sarsar, insanlar arası ilişkileri bozar ve kul hakkına girer."
+   },
+   {
+    "q": "Veda Hutbesi'ne göre insanlar arası ilişkilerde dikkat edilmesi gereken ilke 1 nedir?",
+    "a": "Her hak sahibine hakkını vermek."
+   },
+   {
+    "q": "Veda Hutbesi'ne göre insanlar arası ilişkilerde dikkat edilmesi gereken ilke 2 nedir?",
+    "a": "Emanete riayet etmek, sırları korumak."
+   },
+   {
+    "q": "Veda Hutbesi'ne göre insanlar arası ilişkilerde dikkat edilmesi gereken ilke 3 nedir?",
+    "a": "Nesep konusunda doğru olmak, başkasının soyuna iftira etmemek."
+   },
+   {
+    "q": "Veda Hutbesi'ne göre insanlar arası ilişkilerde dikkat edilmesi gereken ilke 4 nedir?",
+    "a": "Zinadan uzak durmak, iffet ve namusu korumak."
+   },
+   {
+    "q": "Veda Hutbesi'ne göre insanlar arası ilişkilerde dikkat edilmesi gereken ilke 5 nedir?",
+    "a": "Adaletli olmak, şahitlikte ve sözde doğruluktan ayrılmamak."
+   },
+   {
+    "q": "Veda Hutbesi'ne göre insanlar arası ilişkilerde dikkat edilmesi gereken ilke 6 nedir?",
+    "a": "Can, mal ve namus güvenliğini korumak."
+   },
+   {
+    "q": "Veda Hutbesi'ne göre insanlar arası ilişkilerde dikkat edilmesi gereken ilke 7 nedir?",
+    "a": "Samimi tövbe etmek ve verilen öğütlere uymak."
+   }
+  ],
+  "155": [
+   {
+    "q": "Selamlaşmak nedir? (Boşluk 1)",
+    "a": "selamlaşmak"
+   },
+   {
+    "q": "Aişe'ye (ra) iftira atılması olayı hangi hadise olarak bilinir? (Boşluk 2)",
+    "a": "ifk"
+   },
+   {
+    "q": "Savurganlık, sınırı aşma ve dengesiz harcama nedir? (Boşluk 3)",
+    "a": "israf"
+   },
+   {
+    "q": "Hz. Peygamber (sav), Hz. Aişe'ye hangi adla da hitap etmiştir? (Boşluk 4)",
+    "a": "Hümeyra"
+   },
+   {
+    "q": "İnsanların dikkat çekmek, kibirlenmek ve çalım satmak için giydiği elbise nedir? (Boşluk 5)",
+    "a": "şöhret elbisesi"
+   },
+   {
+    "q": "Aile ilişkilerinde dikkat edilmesi gereken kurallar nelerdir?",
+    "a": "Karşılıklı sevgi, saygı, hoşgörü, sabır, sadakat, merhamet, adalet, güzel iletişim, sırların korunması, sıla-i rahim ve emanete riayet."
+   },
+   {
+    "q": "Ticaretle uğraşanların helal kazanç için nelere dikkat etmesi gerekir?",
+    "a": "Ölçü ve tartıda dürüstlük, aldatmamak, kusuru gizlememek, yalan söylememek, faiz ve karaborsadan kaçınmak, haksız kazanç elde etmemek."
+   },
+   {
+    "q": "Hasta ziyaretinde nelere dikkat etmek gerekir?",
+    "a": "Uygun saatte ve kısa süreli ziyaret, izin almak, hastayı üzmemek, moral vermek, dua etmek, hijyene dikkat etmek, sevgi ve şefkat göstermek."
+   }
+  ],
+  "156": [
+   {
+    "q": "İlk vahiy sonrası Hz. Hatice’nin teselli sözlerindeki altı çizili cümlenin İslami literatürdeki özel ismi nedir?",
+    "a": "D) Sılayırahim"
+   },
+   {
+    "q": "Aşağıdakilerden hangisi İslam’ın giyim kuşamla ilgili temel ölçütleri arasında yer almaz?",
+    "a": "E) Beyaz olmayan kıyafetlerden kaçınmak"
+   },
+   {
+    "q": "Hz. Peygamber’in “Doğru sözlü, dürüst ve güvenilir tacir...” hadisindeki müjdeye zıt davranış hangisidir?",
+    "a": "A) İri ve güzel meyveleri öne dizip ezik ve küçük olanları arkaya saklayan manav"
+   }
+  ],
+  "157": [
+   {
+    "q": "5. Metinde yer alan boşluk aşağıdakilerden hangisi ile doldurulmalıdır?",
+    "a": "A) Hz. Aişe"
+   },
+   {
+    "q": "4. Vefat eden mümine karşı görevlerimiz arasında hangisi yer almaz?",
+    "a": "D) Namaz borçlarını ödemek"
+   },
+   {
+    "q": "D.1. Hz. Aişe, Peygamber Efendimiz’den çok sayıda hadis rivayet ettiği için müksirundan sayılmıştır.",
+    "a": "D"
+   },
+   {
+    "q": "D.2. Peygamberimizin (sav) eşlerine “ümmülmüminin” sıfatını Allah (cc) vermiştir.",
+    "a": "D"
+   },
+   {
+    "q": "D.3. Müslüman olmayanlar, hasta da olsalar ziyaret edilmezler.",
+    "a": "Y"
+   },
+   {
+    "q": "D.4. Sılayırahim, akraba ziyareti demektir.",
+    "a": "D"
+   },
+   {
+    "q": "D.5. Vefat eden mümine karşı yerine getirilmesi gereken sorumluluklardan birisi de tutamadığı oruçlarını tutmaktır.",
+    "a": "Y"
+   },
+   {
+    "q": "D.6. İslam dininde boşanmaya hiç bir şekilde izin verilmemiştir.",
+    "a": "Y"
+   },
+   {
+    "q": "D.7. Hz. Peygamber’in veda hutbesinde değindiği konulardan biri de müminlerin kardeş olduğu gerçeğidir.",
+    "a": "D"
+   }
+  ]
  }
 }

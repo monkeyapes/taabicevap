@@ -1,0 +1,463 @@
+{
+ "bookId": 482,
+ "done": false,
+ "pages": {
+  "3": [],
+  "13": [
+   {
+    "q": "Hat sanatını icra edenler; cami, çeşme, mezar taşı gibi yapılara sanat eserlerini uygularken hangi manevi, kültürel veya estetik amaçlar taşımış olabilirler?",
+    "a": "İbadet mekânlarına manevi atmosfer kazandırmak, kutsal mesajları geleceğe taşımak, hayırseverliği ve suyun kutsallığını vurgulamak, vefat edenlerin anısını yaşatmak, zarafet ve estetik güzellik sunmak, geçmişle günümüz arasında kültürel bir köprü kurmak."
+   }
+  ],
+  "14": [
+   {
+    "q": "1. Hüsnühat denildiğinde zihninizde hangi görseller canlanıyor?",
+    "a": "Sülüs, nesih, talik gibi aklam-ı sitte yazılarıyla yazılmış levhalar, mushaf sayfaları, cami ve medrese kitabeleri, hat levhaları ve tezhipli yazılar canlanıyor."
+   },
+   {
+    "q": "2. Hüsnühat nasıl ortaya çıkmış olabilir? Tahminlerinizi söyleyiniz.",
+    "a": "Kur'an-ı Kerim'in güzel ve doğru yazılması ihtiyacından doğmuş; zamanla estetik kaygıyla gelişerek İslam sanatı hâline gelmiş olabilir."
+   },
+   {
+    "q": "3. Hüsnühatla İlgili Bildiklerim",
+    "a": "Güzel yazı sanatı olduğunu, Kur'an yazımıyla geliştiğini ve İslam medeniyetinin önemli sanatlarından biri olduğunu biliyorum."
+   },
+   {
+    "q": "3. Hüsnühatla İlgili Merak Ettiklerim",
+    "a": "Hangi yazı çeşitleri vardır, hat sanatı nasıl öğrenilir ve günümüzde nasıl yaşatılmaktadır?"
+   },
+   {
+    "q": "3. Hüsnühattın Tanımı",
+    "a": "Arap harfleriyle güzel, estetik ve kurallı biçimde yazı yazma sanatıdır."
+   },
+   {
+    "q": "3. Hüsnühattın Gayesi",
+    "a": "Yazıyı estetik ve okunaklı kılmak, özellikle Kur'an ve dini metinleri en güzel şekilde yazıp aktarmaktır."
+   },
+   {
+    "q": "Etkinlik-1: Hüsnühattın tanımı ve gayesi hakkında bilgi haritası",
+    "a": "Merkezde \"Hüsnühat\" başlığı; tanım dalında \"Arap harfleriyle kurallı ve güzel yazma sanatı\", gaye dalında \"Kur'an ve dini metinleri estetik biçimde yazma, güzel yazı geleneğini yaşatma\", kaynak dalında \"TDV İslam Ansiklopedisi, sanat tarihi kitapları, güvenilir web siteleri\" yer alır."
+   }
+  ],
+  "17": [
+   {
+    "q": "Hüsnühat hangi alanlarda kullanılıyor olabilir?",
+    "a": "Kitap, levha, cami, mezar taşı, mimari süsleme, tezhip, cilt ve davetiye gibi alanlarda kullanılır."
+   },
+   {
+    "q": "Hattat çalışma masasına ait görselden hareketle masa üzerinde görülen malzemelerin isimleri neler olabilir?",
+    "a": "Kamış kalem, kalemtıraş, makta, hokka, mürekkep, aharlı kâğıt, mıstar, mühre, yazı altlığı, el altlığı ve kubur olabilir."
+   },
+   {
+    "q": "Masada yer alan malzemeler ne amaçla kullanılıyor olabilir?",
+    "a": "Kalem yazmak, kalemtıraş uç açmak, makta ucu kesmek, hokka mürekkebi tutmak, lika mürekkebi kıvamlandırmak, mıstar satır çizmek, mühre kâğıdı cilalamak, altlıklar düz zemin sağlamak, kubur kalemi korumak için kullanılır."
+   }
+  ],
+  "20": [
+   {
+    "q": "Etkinlik-2 “Hokka Hazırlama” etkinliğinin amacı nedir?",
+    "a": "Hüsnühat için hokka hazırlayabilmek."
+   },
+   {
+    "q": "Etkinlikte hangi malzemeler kullanılır?",
+    "a": "Lika, kireçsiz su, hokka, mürekkep, kirpi oku, damlalık veya enjektör."
+   },
+   {
+    "q": "Hokka hazırlama adımları nelerdir?",
+    "a": "Likayı didikleyip kabartın; kireçsiz suyla ıslatıp hokkaya yerleştirin; miktarı kontrol edin; mürekkebi çalkalayın; likaya döküp kirpi okuyla karıştırın; hokkayı eğerek miktarı kontrol edin, gerekiyorsa ekleyin veya azaltın."
+   },
+   {
+    "q": "Etkinliğin değerlendirmesi nasıl yapılır?",
+    "a": "Hazırlanan hokka öğretmenle birlikte değerlendirilir ve dönütler not edilir."
+   }
+  ],
+  "24": [
+   {
+    "q": "Kamış Kalem ne için kullanılır?",
+    "a": "Yazı yazmak için."
+   },
+   {
+    "q": "Mürekkep ne için kullanılır?",
+    "a": "Yazı yazmak için."
+   },
+   {
+    "q": "Hokka ne için kullanılır?",
+    "a": "Mürekkebi içinde saklamak için."
+   },
+   {
+    "q": "Kalemtraş ne için kullanılır?",
+    "a": "Kamış kalemi yontmak için."
+   },
+   {
+    "q": "Makta ne için kullanılır?",
+    "a": "Kalemin ucunu eğik kesmek için."
+   },
+   {
+    "q": "Lika ne için kullanılır?",
+    "a": "Mürekkebi emip kaleme vermek için."
+   },
+   {
+    "q": "Ahar ne için kullanılır?",
+    "a": "Kâğıdı pürüzsüzleştirmek için."
+   },
+   {
+    "q": "Mühre ne için kullanılır?",
+    "a": "Kâğıdı parlatmak için."
+   },
+   {
+    "q": "Cetvel ne için kullanılır?",
+    "a": "Yazı satırlarını çizmek için."
+   },
+   {
+    "q": "Pergel ne için kullanılır?",
+    "a": "Ölçü almak için."
+   },
+   {
+    "q": "Kâğıt ne için kullanılır?",
+    "a": "Yazı yazmak için."
+   },
+   {
+    "q": "Kalemdan ne için kullanılır?",
+    "a": "Kalemleri saklamak için."
+   },
+   {
+    "q": "Divit ne için kullanılır?",
+    "a": "Kalem ve mürekkebi taşımak için."
+   },
+   {
+    "q": "Makas ne için kullanılır?",
+    "a": "Kâğıt kesmek için."
+   }
+  ],
+  "25": [
+   {
+    "q": "a) İs mürekkebi ile lika arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "dağılımını düzenler"
+   },
+   {
+    "q": "b) İs mürekkebi ile hokka arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "içine konulur"
+   },
+   {
+    "q": "c) İs mürekkebi ile hüsnühat arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "gerekir"
+   },
+   {
+    "q": "ç) Aharlı kâğıt ile hüsnühat arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "üzerine uygulanır"
+   },
+   {
+    "q": "d) Aharlı kâğıt ile mıstar arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "satır düzenini sağlar"
+   },
+   {
+    "q": "e) Hüsnühat ile meşk murakkası arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "örnek yazı albümüdür"
+   },
+   {
+    "q": "f) Kamış kalem ile hüsnühat arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "gerekir"
+   },
+   {
+    "q": "g) Kamış kalem ile makta arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "üzerinde kesilir"
+   },
+   {
+    "q": "h) Kalemtıraş ile kamış kalem arasındaki ilişki hangi ifadeyle tamamlanır?",
+    "a": "ucunu keser"
+   }
+  ],
+  "26": [
+   {
+    "q": "Hat sanatında kullanılan malzemeler ve bunların birbiriyle ilişkilerinin yazının estetik görünümü ve teknik kalitesi üzerindeki etkileri nelerdir?",
+    "a": "Kaliteli kâğıt, kalem, mürekkep ve mühre uyumlu olursa yazı hem estetik hem teknik açıdan kusursuz olur; malzeme kalitesizliği ve uyumsuzluğu ise güzel eser çıkmasını engeller."
+   },
+   {
+    "q": "3. Hat sanatında kullanılan malzemelerin israfını önlemek için neler yapabilirsiniz?",
+    "a": "Kâğıt ve kalemi ölçülü kullanmalı, artan malzemeleri taslak çalışmalarında değerlendirmeli, mürekkebi vs. ihtiyaç kadar hazırlamalı, malzemeleri doğru saklayıp korumalı ve israfın manevi değerlere aykırı olduğunu gözetmeliyiz."
+   },
+   {
+    "q": "Konuya Başlarken 1. Günlük hayatta yapılan işlerde malzeme kalitesinin sonucu nasıl etkilediğini düşünüyorsunuz? Örnek veriniz.",
+    "a": "Kaliteli malzeme işi kolaylaştırır ve sonucu güzelleştirir; örneğin düşük kaliteli boya çabuk dökülür, iyi kalemle yapılan çizim ise düzgün olur."
+   },
+   {
+    "q": "2. Hat sanatında kullanılan malzemenin kalitesi ortaya çıkarılan ürünü sizce nasıl etkiler?",
+    "a": "Kaliteli malzeme yazının estetiğini ve kalıcılığını artırır; kalitesiz malzeme güzel yazının bile bozulmasına ve emeğin zayi olmasına yol açar."
+   },
+   {
+    "q": "1.3. Etkinlik – Bu etkinlikte öğrendiğim üç şey:",
+    "a": "Malzeme kalitesinin sanat eserini doğrudan etkilediği; hat malzemelerinin teknik ve estetik önem taşıdığı; malzeme israfının manevi değerlere aykırı olduğu."
+   },
+   {
+    "q": "Merak edip araştırmak istediğim iki şey:",
+    "a": "Hat sanatında kullanılan malzemelerin yapımı; kaliteli kâğıt ve mürekkebin nasıl hazırlandığı."
+   },
+   {
+    "q": "İlginç gelen bir şey:",
+    "a": "“Kem âlât ile kemâlât olmaz.” sözü."
+   }
+  ],
+  "28": [
+   {
+    "q": "Nitelikli bir hat eseri oluşturmak için kullanılan malzemelerin sahip olması gereken temel özellikleri nelerdir? Kısa bir paragraf yazınız.",
+    "a": "Kalem sağlam, düzgün uçlu ve kıvraklığa uygun; kâğıt pürüzsüz, aharlı ve mürekkebi iyi emen; mürekkep ise koyu, akıcı, çabuk kurumayan ve solmayan nitelikte olmalıdır. Malzemelerin kalitesi eserin estetiğini ve kalıcılığını doğrudan etkiler."
+   },
+   {
+    "q": "Kullanılan kalem, kâğıt ve mürekkebin kalitesi oluşan ürünün niteliğini etkiledi mi? Tartışınız.",
+    "a": "Evet, etkiledi. Kaliteli malzemeler düzgün çizgi, temiz yazı ve kalıcılık sağlarken kalitesiz malzemeler dağılma, akma ve bozulmaya yol açar."
+   },
+   {
+    "q": "Tartışma sonucu ulaştığınız çıkarımları tahtaya yazınız.",
+    "a": "Malzeme kalitesi ürün kalitesini belirler; doğru malzeme seçimi hat sanatında başarının ön koşuludur."
+   },
+   {
+    "q": "Ulaştığınız çıkarımları öğretmen rehberliğinde sınıfça değerlendiriniz.",
+    "a": "Çıkarımlar sınıfça karşılaştırıldı; kalem, kâğıt ve mürekkebin uyumunun eser kalitesini belirlediği sonucuna varıldı."
+   },
+   {
+    "q": "Gözlem Formu 1: Kalitesiz kamış kalem, dolma kalem mürekkebi, fotokopi kâğıdı ile ilgili gözlemleriniz nelerdir?",
+    "a": "Çizgiler düzensiz ve dağınık; mürekkep kâğıda yayılıp akıyor, yazı okunaksız ve soluk oluyor."
+   },
+   {
+    "q": "Gözlem Formu 2: Kaliteli kamış kalem, dolma kalem mürekkebi, fotokopi kâğıdı ile ilgili gözlemleriniz nelerdir?",
+    "a": "Çizgiler düzgün ve belirgin; ancak fotokopi kâğıdı mürekkebi tam emmediği için hafif yayılma görülüyor."
+   },
+   {
+    "q": "Gözlem Formu 3: Kalitesiz kamış kalem, is mürekkebi, fotokopi kâğıdı ile ilgili gözlemleriniz nelerdir?",
+    "a": "Kalem uçları düzensiz çizgi bırakıyor; is mürekkebi kâğıtta lekelenme ve dağılma yapıyor, sonuç kirli görünüyor."
+   },
+   {
+    "q": "Gözlem Formu 4: Kaliteli kamış kalem, is mürekkebi, aharlı kâğıt ile ilgili gözlemleriniz nelerdir?",
+    "a": "Çizgiler net, düzgün ve estetik; mürekkep kâğıda düzgün oturuyor, dağılmıyor ve kalıcı bir görünüm oluşuyor."
+   }
+  ],
+  "29": [
+   {
+    "q": "1. Giriş Bölümü: Hüsnühatta malzeme kalitesinin önemini anlatınız.",
+    "a": "Kaliteli kâğıt, mürekkep ve kalem yazının düzgün, kalıcı ve estetik olmasını sağlar; kalitesiz malzeme yazıyı bozar."
+   },
+   {
+    "q": "2. Düşünceler ve Gözlemler: Malzemelerin özelliklerini ve ortaya çıkan ürünün niteliğine etkilerini açıklayınız.",
+    "a": "Kâğıdın dokusu, mürekkebin akıcılığı ve kalem ucunun uyumu çizgi kalitesini, netliği ve dayanıklılığı doğrudan etkiler."
+   },
+   {
+    "q": "3. Kendi Deneyimleriniz: Malzeme kalitesine dair kendi tecrübelerinizi paylaşınız.",
+    "a": "Kaliteli kâğıt ve uygun uçla yazınca çizgilerin daha düzgün ve temiz çıktığını, kalitesiz malzemede dağılma olduğunu gözlemledim."
+   },
+   {
+    "q": "4. Çıkarımlar ve Öneriler: Malzeme seçiminin ve uyumunun güzel yazıya katkılarını tartışınız.",
+    "a": "Doğru ve uyumlu malzeme seçimi harflerin ölçüsünü, akıcılığını ve estetiğini artırır; uyumsuz malzeme hataları çoğaltır."
+   },
+   {
+    "q": "5. Sonuç ve Hedefleriniz: Malzeme kalitesine dair farkındalığınızı ve gelecekteki planlarınızı anlatınız.",
+    "a": "Malzeme kalitesinin yazıya etkisini artık biliyorum; gelecekte kaliteli ve uyumlu malzemeler seçip düzenli pratik yapacağım."
+   },
+   {
+    "q": "Kontrol Noktası: Bu ünitede öğrendiğiniz bilgileri bu alana not edebilirsiniz.",
+    "a": "Hüsnühatta kâğıt, kalem ve mürekkebin kalitesi ile uyumu yazının güzelliğini belirler; doğru malzeme seçimi önemlidir."
+   }
+  ],
+  "30": [
+   {
+    "q": "Performans görevinin amacı nedir?",
+    "a": "Hüsnühat malzemelerini ve kullanım alanlarını çözümleyip malzeme kalitesinin önemini yansıtmak."
+   },
+   {
+    "q": "Görevin ürünü nedir?",
+    "a": "Hüsnühat malzemelerine ait bilgi görseli."
+   },
+   {
+    "q": "Puanlama yöntemi nedir?",
+    "a": "Dereceli puanlama anahtarı."
+   },
+   {
+    "q": "Hazırlık 1: Neyi incelemeliyiz?",
+    "a": "Değerlendirme ölçütlerini ve dereceli puanlama anahtarını."
+   },
+   {
+    "q": "Hazırlık 2: Ne yapmalıyız?",
+    "a": "Hüsnühat malzemelerinin görsellerini bulup çıktı almalıyız."
+   },
+   {
+    "q": "Hazırlık 3: Notlarımızda ne bulunmalı?",
+    "a": "Malzemeleri tanıtan, aralarındaki ilişkiyi ve kalite önemini vurgulayan bilgiler."
+   },
+   {
+    "q": "Hazırlık 4: Ne yapmalıyız?",
+    "a": "Tasarım örneklerini inceleyip uygun tasarımı ve gerekli malzemeleri belirlemeliyiz."
+   },
+   {
+    "q": "Sınıf içi 1: Ne oluşturacağız?",
+    "a": "Malzemeleri, aralarındaki ilişkileri ve kalite etkisini açıklayan bilgi görseli."
+   },
+   {
+    "q": "Sınıf içi 2: Ne yapmalıyız?",
+    "a": "Görseli sıra arkadaşımızla değiştirip görüş ve öneri almalıyız."
+   },
+   {
+    "q": "Sınıf içi 3: Ne yapmalıyız?",
+    "a": "Görüş ve önerileri değerlendirip görseli son hâline getirmeliyiz."
+   },
+   {
+    "q": "Sınıf içi 4: Ne yapmalıyız?",
+    "a": "Tamamlanan bilgi görsellerini sınıf panosunda sergilemeliyiz."
+   },
+   {
+    "q": "Ürün hangi ölçütlerle değerlendirilir?",
+    "a": "İçerik, çözümleme, yansıtma ve tasarım."
+   },
+   {
+    "q": "Ürün tamamlandıktan sonra ne yapılmalıdır?",
+    "a": "Karekoddaki öz değerlendirme formu doldurulmalıdır."
+   }
+  ],
+  "31": [
+   {
+    "q": "Hüsnühattın tanımlarında vurgulanan ortak hususlar nelerdir? Açıklayınız.",
+    "a": "Estetik ölçü ve kurallara bağlı kalarak yazıyı okunaklı ve güzel bir sanat eserine dönüştürmek; sabır, ustalık ve sanatçının ruhunu yansıtması ortak hususlardır."
+   },
+   {
+    "q": "Hat sanatı hangi gaye ile ortaya çıkmıştır? Açıklayınız.",
+    "a": "Kur'an-ı Kerim'i ve İslami metinleri en güzel şekilde yazmak, yazıya estetik değer kazandırmak gayesiyle ortaya çıkmıştır."
+   },
+   {
+    "q": "Hat sanatında kullanılan malzemenin niteliği oluşan ürünü nasıl etkiler? Örnek vererek açıklayınız.",
+    "a": "Malzemenin kalitesi ürünün estetiğini ve kalıcılığını doğrudan etkiler. Örneğin iyi bir kamış kalem ve kaliteli mürekkeple net, dağılmayan çizgiler elde edilir; kalitesiz kâğıt ise mürekkebi emerek yazıyı bozar."
+   }
+  ],
+  "32": [
+   {
+    "q": "4. Kalemle ilgili malzemeler hangileridir?",
+    "a": "Kamış kalem, kalemtıraş, makta ve kubur."
+   },
+   {
+    "q": "5. Mürekkeple ilgili malzemeler hangileridir?",
+    "a": "Mürekkep, hokka ve lika."
+   },
+   {
+    "q": "6. Kâğıtla ilgili malzemeler hangileridir?",
+    "a": "Kâğıt, mühre, mıstar, yazı altlığı ve el altlığı."
+   },
+   {
+    "q": "7. ( ) Kalemtıraş bıçağını çok dikkatli kullanmalı, herhangi bir yaralanmaya karşı korunmalıdır.",
+    "a": "D"
+   },
+   {
+    "q": "8. ( ) Hüsnühatta hat mürekkebi yerine herhangi bir siyah mürekkep de kullanılabilir.",
+    "a": "Y — Hat mürekkebi kullanılmalıdır; herhangi bir siyah mürekkep uygun değildir."
+   },
+   {
+    "q": "9. ( ) Meşk çalışmalarının tamamının aharlı kâğıtlara yapılması öncelikle tasarruf açısından gereklidir.",
+    "a": "Y — Meşk çalışmaları aharsız/müsvedde kâğıtlara yapılmalıdır."
+   },
+   {
+    "q": "10. ( ) Mıstar gerektirmeyen basit satır çizgilerini çizmek için normal bir cetvel kullanılabilir.",
+    "a": "D"
+   }
+  ],
+  "33": [
+   {
+    "q": "11. Bir hattat her çeşit ve farklı kalitedeki malzemelerle nitelikli bir hat eseri ortaya koyabilir.",
+    "a": "Yanlış — Nitelikli hat eseri için kaliteli kâğıt, kalem ve mürekkep gerekir."
+   },
+   {
+    "q": "12. Nitelikli bir hat eserinde kullanılan kâğıt türünün önemi yoktur.",
+    "a": "Yanlış — Kâğıdın türü, aharı ve yüzeyi eserin niteliğini etkiler."
+   },
+   {
+    "q": "13. Mühre, kâğıdı yazı yazmaya uygun hâle getirir.",
+    "a": "Doğru — Mühreleme kâğıdı düzleştirip parlatır ve yazıya hazırlar."
+   },
+   {
+    "q": "14. Hüsnühatta ........................ alfabesi, kaligrafide ise ........................ alfabesi kullanılır.",
+    "a": "Arap — Latin"
+   },
+   {
+    "q": "15. Geleneksel usulde eğitimini tamamlayıp icazet alarak hat sanatını icra eden sanatkârlara ........................ denir.",
+    "a": "hattat"
+   },
+   {
+    "q": "16. Kâğıt, yazmaya uygun hâle getirmek için sırasıyla ........................ , ........................ ve ........................ işlemlerinden geçirilir.",
+    "a": "boyama — aharlama — mühreleme"
+   },
+   {
+    "q": "17. Rika öğretiminde örnek almak için genellikle Hattat ..................................... ’nin Rika Meşk Murakkaı kullanılmaktadır.",
+    "a": "Şevki Efendi"
+   }
+  ],
+  "34": [
+   {
+    "q": "18. Aşağıdakilerden hangisi hat sanatında kullanılan kalem çeşitlerinden değildir?",
+    "a": "C) Divit"
+   },
+   {
+    "q": "19. Numaralandırılmış ifadelerden hangileri hokkanın içine ipek lika konulmasının sebeplerindendir?",
+    "a": "C) II ve III"
+   },
+   {
+    "q": "20. Bu metinde aşağıdakilerden hangisine değinilmemiştir?",
+    "a": "B) Hattatın sabırlı olmasına"
+   }
+  ],
+  "37": [
+   {
+    "q": "Başarılı bir hattat yetiştirme sürecinde yöntem olarak usta-çırak ilişkisinin benimsenmesinin nedeni ne olabilir? Düşüncelerinizi paylaşınız.",
+    "a": "Hat sanatının incelikleri ancak ustanın gözetiminde uygulama yapılarak ve tecrübe kazanılarak öğrenilebilir; bu nedenle usta-çırak ilişkisi tercih edilir."
+   },
+   {
+    "q": "Bir öğretim programını başarıyla tamamlayan kişilere diploma, sertifika gibi belgeler verilmektedir. Buna göre hattatlık eğitimini başarıyla tamamlayan kişilere hangi belge veriliyor olabilir? Tahminlerinizi paylaşınız.",
+    "a": "Hattatlık eğitimini tamamlayanlara ustanın yetkinliğini onayladığı icazetname (icazet) verilir."
+   }
+  ],
+  "38": [
+   {
+    "q": "Kişi kendi kendine çalışarak hattat olabilir mi?",
+    "a": "Geleneksel olarak hayır; hat sanatı usta-çırak ilişkisi ve meşk usulüyle öğrenilir. Kendi kendine çalışma yardımcı olabilir ancak üstat eğitimi ve icazet gerekir."
+   },
+   {
+    "q": "İcazet sözcüğünün anlamı ne olabilir?",
+    "a": "İzin, ruhsat; hat sanatında hocanın öğrencisine sanatını icra edebilmesi için verdiği diploma niteliğindeki belge."
+   },
+   {
+    "q": "Aşağıdaki görselle ilgili görüşlerinizi paylaşınız. (Bir icazet örneği – Mehmet Besim Efendi)",
+    "a": "Geleneksel bir icazet belgesidir; hat eğitimini tamamlayan öğrenciye verilen sanat icazetini gösterir. Yazı, tezhip, imza ve tarih gibi unsurlarıyla usta-çırak geleneğini ve sanatın devamlılığını simgeler."
+   }
+  ],
+  "43": [
+   {
+    "q": "Bir talebenin hüsnühat eğitimine başlamasından itibaren sülüs ve nesih yazılarından icazet almasına kadar yaklaşık kaç yıl meşk etmesi gerekir?",
+    "a": "Yaklaşık 6-7 yıl."
+   },
+   {
+    "q": "İcazet (icazetname) nedir?",
+    "a": "İlimde ve sanatta gerekli eğitim ve öğretimini tamamlayanlara verilen izin belgesidir."
+   },
+   {
+    "q": "Hattat nedir?",
+    "a": "Sülüs, nesih, nestalik gibi İslam yazılarını güzel yazan ve öğreten sanatkardır."
+   }
+  ],
+  "45": [],
+  "46": [],
+  "47": [],
+  "48": [],
+  "49": [],
+  "50": [],
+  "51": [],
+  "52": [],
+  "53": [],
+  "54": [],
+  "56": [],
+  "58": [],
+  "59": [],
+  "60": [],
+  "61": [],
+  "62": [],
+  "66": [],
+  "67": [],
+  "68": [],
+  "70": [],
+  "72": [],
+  "73": []
+ }
+}
