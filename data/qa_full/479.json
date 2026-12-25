@@ -1,0 +1,537 @@
+{
+ "bookId": 479,
+ "done": false,
+ "pages": {
+  "3": [
+   {
+    "q": "(Sayfada soru veya etkinlik yok)",
+    "a": "Verilen metin yalnızca İstiklâl Marşı'nın dizelerinden oluşuyor; soru ya da etkinlik içermiyor."
+   }
+  ],
+  "9": [
+   {
+    "q": "Aşağıdaki hadiste vurgulanan noktaları arkadaşlarınızla tartışınız: \"En hayırlı söz, Allah'ın kitabıdır. En hayırlı yol, Muhammed'in (sav) yoludur.\"",
+    "a": "En hayırlı söz Kur'an, en hayırlı yol Hz. Peygamber'in yoludur; söz ve uygulamada esas Kur'an ve sünnettir, ikisine de uymak gerekir."
+   },
+   {
+    "q": "Hz. Peygamber'in (sav) hadis ve uygulamalarını öğrenmek bize ne gibi faydalar sağlar? Açıklayınız.",
+    "a": "Kur'an'ı doğru anlamayı sağlar, Hz. Peygamber'i örnek almayı kolaylaştırır, dini doğru yaşamaya ve ahiret mutluluğuna vesile olur."
+   },
+   {
+    "q": "Bir olayın sebebinin bilinmesi o olayı yorumlamaya nasıl bir etkide bulunabilir? Açıklayınız.",
+    "a": "Olayın sebebini bilmek bağlamını ve amacını anlamayı sağlar; böylece yorum isabetli olur ve yanlış anlamalar önlenir."
+   },
+   {
+    "q": "Temel hadis kaynakları hakkında ne biliyorsunuz? Arkadaşlarınızla paylaşınız.",
+    "a": "Kütüb-i Sitte (Buhârî, Müslim, Ebu Davud, Tirmizî, Nesâî, İbn Mâce) ile Muvatta ve Müsned gibi eserler temel hadis kaynaklarıdır."
+   },
+   {
+    "q": "Ebu Hüreyre'nin (ra) hadis ilmindeki yerini araştırınız.",
+    "a": "En çok hadis rivayet eden sahabidir (müksirûn); yaklaşık 5374 hadis rivayet etmiştir."
+   },
+   {
+    "q": "Hadislerin söylenmesine neden olan olay veya durumla, söylendiği zaman ve yerle ilgili bilgilere ................ sebebi denir.",
+    "a": "vürud"
+   },
+   {
+    "q": "Hz. Peygamber'in (sav) vahyi insanlara ulaştırması ................ , sözlü ve uygulamalı açıklaması ise ................ kavramı ile ifade edilir.",
+    "a": "tebliğ, tebyin"
+   },
+   {
+    "q": "Kur'an'da bulunmayan bir konuda Hz. Peygamber'in (sav) hüküm koyması ................ terimi ile ifade edilir.",
+    "a": "teşri"
+   },
+   {
+    "q": "................ hadis ilminde binden fazla hadis rivayet eden sahabiler için kullanılan bir kavramdır.",
+    "a": "müksirun"
+   },
+   {
+    "q": "Kütübitisa'yı oluşturan kaynaklardan İmam Malik'e ait olan eser ................'dir/dır.",
+    "a": "Muvatta'"
+   },
+   {
+    "q": "Hadis ilminin konusu ve amacı nedir? Açıklayınız.",
+    "a": "Konusu Hz. Peygamber'in söz, fiil ve takrirleridir; amacı bunların doğru tespit edilip sonraki nesillere aktarılmasıdır."
+   },
+   {
+    "q": "Hz. Peygamber'e (sav) itaat etmek ve onu örnek almak neden önemlidir? Yazınız.",
+    "a": "Allah'a ve Resulüne itaat emredilmiştir; O, yaşayan Kur'an ve en güzel örnektir. Ona uymak Kur'an'ı doğru anlamayı ve dini doğru yaşamayı sağlar."
+   },
+   {
+    "q": "Hadislerin doğru anlaşılması ve yorumlanmasındaki temel ilkelerden olan konu bütünlüğü hakkında bilgi veriniz.",
+    "a": "Bir hadisin doğru anlaşılması için aynı konudaki diğer hadislerle ve ilgili Kur'an ayetleriyle birlikte değerlendirilmesi gerekir."
+   }
+  ],
+  "11": [
+   {
+    "q": "Hz. Peygamber’in (sav) hadis ve uygulamalarını öğrenmek bize ne gibi faydalar sağlar? Açıklayınız.",
+    "a": "Kur’an’ı doğru anlamayı, ibadet ve ahlakı onun örneğine göre yaşamayı sağlar; sünneti öğrenip dinî hükümleri doğru uygulamaya yardımcı olur."
+   },
+   {
+    "q": "Bir olayın sebebinin bilinmesi o olayı yorumlamaya nasıl bir etkide bulunabilir? Açıklayınız.",
+    "a": "Olayın bağlamını ve amacını anlamayı sağlar; böylece yorumun isabetli olmasına, hükmün genelleştirilmemesine yardımcı olur."
+   },
+   {
+    "q": "Temel hadis kaynakları hakkında ne biliyorsunuz? Arkadaşlarınızla paylaşınız.",
+    "a": "Kütüb-i Sitte (Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî, İbn Mâce) başta olmak üzere Muvatta ve Müsned gibi eserler temel hadis kaynaklarıdır."
+   },
+   {
+    "q": "Ebu Hüreyre’nin (ra) hadis ilmindeki yerini araştırınız.",
+    "a": "En çok hadis rivayet eden sahabidir; yaklaşık 5.374 rivayetiyle hadis ilminin en önemli kaynaklarından biridir."
+   }
+  ],
+  "12": [
+   {
+    "q": "\"En hayırlı söz, Allah'ın kitabıdır. En hayırlı yol, Muhammed'in (sav) yoludur.\" hadisinde vurgulanan noktaları arkadaşlarınızla tartışınız.",
+    "a": "En hayırlı söz Kur'an, en hayırlı yol Hz. Peygamber'in sünnetidir. Müslüman Kur'an'a ve sünnete birlikte uymalı; hadis ve sünnet, Kur'an'ın doğru anlaşılıp yaşanmasını sağlar."
+   }
+  ],
+  "14": [
+   {
+    "q": "Ey Muaz, önüne bir dava geldiğinde nasıl hüküm verirsin, vereceksin?",
+    "a": "Allah'ın kitabı ile hüküm veririm."
+   },
+   {
+    "q": "Peki, Allah'ın kitabında bulamazsan?",
+    "a": "Resulullah'ın sünnetiyle."
+   },
+   {
+    "q": "Peki, Allah'ın kitabında da Resulullah'ın sünnetinde de bulamazsan?",
+    "a": "O zaman reyimle içtihad ederim ve bundan geri durmam."
+   }
+  ],
+  "18": [
+   {
+    "q": "\"Hangi amel Allah'a daha sevimlidir?\" sorusuna Hz. Peygamber'in farklı cevaplar vermesinin sebepleri neler olabilir?",
+    "a": "Soran kişilerin durumu, ihtiyacı ve kabiliyeti farklı olduğu; sorunun sorulduğu zaman ve şartlar değiştiği; ayrıca herkese kendi durumuna en uygun ve faydalı ameli teşvik etmek istediği için farklı cevaplar vermiştir (namazı vaktinde kılmak, anne babaya iyilik, Allah yolunda cihad gibi)."
+   }
+  ],
+  "23": [
+   {
+    "q": "A1. Hadislerin söylenmesine neden olan olay veya durumla, söylendiği zaman ve yerle ilgili bilgilere ... sebebi denir.",
+    "a": "vürud"
+   },
+   {
+    "q": "A2. Hz. Peygamber’in vahyi insanlara ulaştırması ..., sözlü ve uygulamalı açıklaması ise ... kavramıyla ifade edilir.",
+    "a": "tebliğ – tebyin"
+   },
+   {
+    "q": "A3. Kur’an’da bulunmayan bir konuda Hz. Peygamber’in hüküm koyması ... terimiyle ifade edilir.",
+    "a": "teşri"
+   },
+   {
+    "q": "A4. ... hadis ilminde binden fazla hadis rivayet eden sahabiler için kullanılan kavramdır.",
+    "a": "müksirun"
+   },
+   {
+    "q": "A5. Kütübitisa’yı oluşturan kaynaklardan İmam Malik’e ait olan eser ...’dir.",
+    "a": "Muvatta’"
+   },
+   {
+    "q": "B1. Hadis ilminin konusu ve amacı nedir? Açıklayınız.",
+    "a": "Konusu Hz. Peygamber’in söz, fiil, takrir ve sıfatlarıdır; amacı bunları doğru tespit edip anlamak, sahih olanı aktarmak ve hayata uygulamaktır."
+   },
+   {
+    "q": "B2. Hz. Peygamber’e (sav) itaat etmek ve onu örnek almak neden önemlidir? Yazınız.",
+    "a": "Allah’ın emri olduğu, Kur’an’ı açıkladığı ve en güzel örnek olduğu için; itaat Allah’ın sevgisini ve kurtuluşu getirir."
+   },
+   {
+    "q": "B3. Hadislerin doğru anlaşılması ve yorumlanmasındaki temel ilkelerden olan konu bütünlüğü hakkında bilgi veriniz.",
+    "a": "Hadisin doğru anlaşılması için aynı konudaki diğer hadislerle ve ilgili ayetlerle birlikte değerlendirilmesi, bütünden kopuk yorum yapılmamasıdır."
+   }
+  ],
+  "24": [
+   {
+    "q": "1. Aşağıdaki ayetlerin hangisinde Hz. Peygamber’in tebyin görevine vurgu vardır?",
+    "a": "C) Nahl suresi 44. ayet"
+   },
+   {
+    "q": "2. Bu metinden aşağıdaki yargılardan hangisine ulaşılamaz?",
+    "a": "D) Bazı konularda sadece Kur'an-ı Kerim'in lafzi manası ile yetinmek gerekir."
+   }
+  ],
+  "25": [
+   {
+    "q": "3. Yukarıda hadisi anlama ve yorumlama ilkelerinden sırasıyla hangilerine yer verilmiştir?",
+    "a": "E) Rivayet-Dirayet bütünlüğü – Hadislerde konu bütünlüğü – Hadislerin söylendiği şartlar"
+   },
+   {
+    "q": "4. Tablodaki hatalı kavram-tanım eşleştirmesinin düzeltilmesi için hangi kavramların yeri değiştirilmelidir?",
+    "a": "B) I – III"
+   }
+  ],
+  "26": [
+   {
+    "q": "5. Ebu Hüreyre (ra) hakkında verilen bilgilerden hangisi/hangileri yanlıştır?",
+    "a": "D) III - V"
+   },
+   {
+    "q": "D.1. Hadis ilmi ile meşgul olan kişilere müfessir denilmektedir.",
+    "a": "Y"
+   },
+   {
+    "q": "D.2. Hadis âlimlerine göre hadis ve sünnetin birden fazla işlevi vardır.",
+    "a": "D"
+   },
+   {
+    "q": "D.3. Sahabeden Hz. Fatıma, müksirun sahabiler arasında yer almaktadır.",
+    "a": "Y"
+   },
+   {
+    "q": "D.4. Kütüb-i Tis'a'dan başka temel hadis kitapları da vardır.",
+    "a": "D"
+   },
+   {
+    "q": "D.5. Kütüb-i Sitte içinde en fazla hadis Buhârî'nin el-Câmiü's-Sahîh'indedir.",
+    "a": "D"
+   },
+   {
+    "q": "D.6. el-Mu'cemü'l-Müfehres li Elfâzı'l-Hadîsi'n-Nebevî, Kütüb-i Tis'a üzerine yapılmış bir çalışmadır.",
+    "a": "D"
+   },
+   {
+    "q": "D.7. Ebu Hüreyre (ra), en çok hadis rivayet eden sahabidir ancak Ashab-ı Suffe'den değildir.",
+    "a": "Y"
+   }
+  ],
+  "27": [
+   {
+    "q": "İmanın temel esasları ile ilgili ayet ve hadisleri araştırınız.",
+    "a": "Ayet: \"İman edenler ancak, Allah’a ve Resulü’ne iman eden, sonra şüpheye düşmeyenlerdir.\" (Hucurât 15). Hadis: Cibril hadisinde iman; Allah’a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve kadere inanmaktır."
+   },
+   {
+    "q": "İman, niyet ve amel arasında nasıl bir ilişki vardır? Araştırınız.",
+    "a": "İman kalbin tasdikidir; niyet amele değer kazandırır; amel ise imanın göstergesi ve meyvesidir."
+   },
+   {
+    "q": "\"Müminin temel özellikleri\" sizce neler olmalıdır? Yazınız.",
+    "a": "Allah’a ve ahirete inanmak, namaz kılmak, infak etmek, doğru ve güvenilir olmak, sabırlı ve güzel ahlaklı olmak."
+   },
+   {
+    "q": "Abdullah bin Mesud’un (ra) hayatını araştırınız.",
+    "a": "İlk Müslümanlardan, Hz. Peygamber’in hizmetinde bulunmuş, Kûfe’de ilim ve fetva vermiş, hadis rivayetleriyle tanınan büyük sahabidir."
+   }
+  ],
+  "28": [
+   {
+    "q": "İNCELEYELİM – Yukarıdaki hadisin senedini (isnat örneğini) inceleyiniz.",
+    "a": "Sened zinciri: Müsedded → İsmail b. İbrahim → Ebu Hayyan et-Teymî → Ebu Zür'a → Ebu Hüreyre (ra) → Hz. Peygamber (sav). Bu sıralama, hadisi rivayet eden ravileri nakil sırasına göre zikredip ilk söyleyene ulaştıran isnadı oluşturur."
+   }
+  ],
+  "29": [
+   {
+    "q": "Cibril hadisi ile yukarıdaki ayet arasındaki ilişkinin, sünnetin hangi işlevine işaret ettiğini yorumlayınız.",
+    "a": "Sünnetin tebyin (açıklama) ve te'kîd-te'yid (pekiştirme/destekleme) işlevine işaret eder; Cibril hadisi, Bakara 285. ayette sayılan iman esaslarını (Allah, melekler, kitaplar, peygamberler) açıklar ve doğrular."
+   }
+  ],
+  "30": [],
+  "31": [],
+  "33": [
+   {
+    "q": "Hicretle ilgili verilen bu hadisleri göz önünde bulundurarak siz de hicrete dair bir cümle yazınız.",
+    "a": "Gerçek hicret, Allah'ın yasakladığı şeyleri terk etmek ve her işi yalnızca Allah'ın rızası için yapmaktır."
+   }
+  ],
+  "35": [
+   {
+    "q": "Hadislerde geçen “Müminin niyeti amelinden hayırlıdır. Münafığın ise ameli niyetinden hayırlıdır.” ifadesini tartışınız.",
+    "a": "Mümin samimi niyetle amel eder; niyeti doğruysa az ameli bile değer kazanır. Münafık ise gösteriş için amel eder; niyeti bozuk olduğundan ameli onu kurtarmaz, aksine zarar verir."
+   }
+  ],
+  "36": [
+   {
+    "q": "İnsanın, Rabb'ine karşı görevi nedir? (Hicr suresi 98-99. ayetlerini dikkate alarak yorumlayınız.)",
+    "a": "İnsanın Rabb'ine karşı görevi; O'nu hamd ile anmak, secde edenlerden olmak ve ölünceye kadar O'na kulluk etmektir. Yani hayatın her anını Allah'ın rızasına uygun, ibadet ve itaat bilinci içinde geçirmektir."
+   }
+  ],
+  "38": [
+   {
+    "q": "İman ve güzel ahlak arasında nasıl bir ilişki vardır? Açıklayınız.",
+    "a": "İman, amelî-ahlaki hasletlerle dışa vurarak olgunlaşır; güzel ahlak imanın dalları ve meyvesidir. Hayâ ve iffet gibi erdemler imanın bir şubesi olup imanı güçlendirir, iman da güzel ahlakın temelini oluşturur."
+   }
+  ],
+  "40": [
+   {
+    "q": "Müminun suresi 1-5. ayetlerine göre kâmil bir müminin özellikleri nelerdir?",
+    "a": "Namazlarını huşu içinde kılar, boş ve yararsız şeylerden yüz çevirir, zekâtı verir, iffetini korur."
+   },
+   {
+    "q": "Ayetlerde ve hadiste zikredilen kardeşlik, inananların hangi vasıflara sahip olmasını istemektedir?",
+    "a": "Kin ve düşmanlık beslememek, haset etmemek, birbirine sırt çevirmemek, iyilik ve takvada yardımlaşmak, zulmetmemek ve haksızlık yapmamak."
+   }
+  ],
+  "42": [
+   {
+    "q": "Tablodaki 1. boşluğa yazılması gereken sahabi kimdir?",
+    "a": "Hz. Zübeyr bin Avvam (ra)"
+   },
+   {
+    "q": "Tablodaki 2. boşluğa yazılması gereken sahabi kimdir?",
+    "a": "Hz. Sa'd bin Ebi Vakkas (ra)"
+   },
+   {
+    "q": "Tablodaki 3. boşluğa yazılması gereken sahabi kimdir?",
+    "a": "Hz. Said bin Zeyd (ra)"
+   },
+   {
+    "q": "Tablodaki 4. boşluğa yazılması gereken sahabi kimdir?",
+    "a": "Hz. Ebu Ubeyde bin Cerrah (ra)"
+   }
+  ],
+  "43": [],
+  "45": [
+   {
+    "q": "A-1. Bilerek ve görerek öğrenmenin yanında bizzat yaşayarak elde edilen bilgi türüdür.",
+    "a": "hakkalyakin"
+   },
+   {
+    "q": "A-2. Bir hadis metnini nakleden ravileri rivayet sırasına göre zikredip onu ilk söyleyenine ulaştırmaya verilen isimdir.",
+    "a": "isnat"
+   },
+   {
+    "q": "A-3. Bireyin çirkin şeylerden kaçınmasını sağlayan ve hak sahibinin hakkı konusunda her türlü hukuk ihlalini engelleyen ahlaki tavırdır.",
+    "a": "hayâ"
+   },
+   {
+    "q": "A-4. Allah’tan başkasının hoşnutluğunu kazanma düşüncesiyle amelde ihlası terk etmektir.",
+    "a": "riya"
+   },
+   {
+    "q": "A-5. Hz. Hatice ve Hz. Ali’den sonra üçüncü Müslüman olduğu da söylenen sahabi-ravidir.",
+    "a": "Abdullah bin Mesud"
+   },
+   {
+    "q": "B-1. İman ve İslam terimlerinin benzer ve farklı yönleri nelerdir?",
+    "a": "Benzer yönleri ikisinin de tasdik ve teslimiyeti içermesidir; farkı imanın kalpteki inanç, İslam’ın ise bunun amele ve teslimiyete yansıması olmasıdır."
+   },
+   {
+    "q": "B-2. İman ve hayâ arasında nasıl bir ilişki vardır? Örneklerle açıklayınız.",
+    "a": "Hayâ imanın meyvesidir ve imanı güçlendirir; iman eden Allah’tan utanıp kötülükten kaçınır. Örneğin yalan söylemez, hırsızlık yapmaz."
+   },
+   {
+    "q": "B-3. Amelde niyet neden önemlidir? Açıklayınız.",
+    "a": "Ameller niyetlere göre değer kazanır; niyet, aynı işi ibadet veya riya haline getirebilir ve ihlası sağlar."
+   }
+  ],
+  "46": [
+   {
+    "q": "1. Enes bin Malik’ten rivayet edilen hadisten hareketle aşağıdaki yargılardan hangisine ulaşılamaz?",
+    "a": "E) Enes bin Malik tarafından rivayet edilen bu hadise göre sadece iman yeterlidir."
+   },
+   {
+    "q": "2. \"Üç şey öleni takip eder...\" hadisini konusu itibarıyla destekleyen ayet hangisidir?",
+    "a": "C) \"Mallar ve çocuklar dünya hayatının süsüdür. Ama kalıcı salih işler...\" (Kehf suresi 46. ayet)"
+   }
+  ],
+  "47": [
+   {
+    "q": "3. Niyet-amel ilişkisi ile ilgili verilen ifadelerden hangisine ulaşılamaz?",
+    "a": "A) İbadette önemli olan bütün şartları eksiksiz bir şekilde yerine getirmektir."
+   },
+   {
+    "q": "4. Ayet mealine göre yukarıdaki yargılardan hangisine/hangilerine ulaşılamaz?",
+    "a": "B) I-II"
+   }
+  ],
+  "48": [
+   {
+    "q": "5. Bazı özellikleri verilen sahabi aşağıdakilerden hangisidir? (Ebu Abdurrahman adı, hafız, Medine'ye ilk hicret edenlerden, aşere-i mübeşşereden, özel izinle hizmetinde bulunmuş)",
+    "a": "D) Abdullah İbni Mesud (ra)"
+   },
+   {
+    "q": "D1. Fıkıh ilminde Rey ekolünün temeli Kufe'de Abdullah bin Mesud (ra) tarafından atılmıştır.",
+    "a": "D"
+   },
+   {
+    "q": "D2. Allah'tan başkasının hoşnutluğunu kazanmak için amelde ihlası kaybetmeye yakin denir.",
+    "a": "Y"
+   },
+   {
+    "q": "D3. Hayâ, her türlü aşırılık ve dengesizlikten uzak durmak, her konuda helal-haram titizliği göstermektir.",
+    "a": "Y"
+   },
+   {
+    "q": "D4. Selamlaşmak, müminler arasındaki sevgi ve saygı bağlarını güçlendiren önemli bir vasıtadır.",
+    "a": "D"
+   },
+   {
+    "q": "D5. Kâbe'de müşriklerden korkmadan yüksek sesle Kur'an okuyan ve İslam'ı açıktan tebliğ eden ilk kişi Abdullah bin Mesud'dur (ra).",
+    "a": "D"
+   },
+   {
+    "q": "D6. Kâmil iman sahibi olan kişi mü'min kardeşine saygı gösterir ve hakkına riayet eder.",
+    "a": "D"
+   },
+   {
+    "q": "D7. Kalben niyet edilmeyen sadece söz olarak dile getirilen ameller de Allah nezdinde makbuldür.",
+    "a": "Y"
+   }
+  ],
+  "49": [
+   {
+    "q": "\"Bilmemek ayıp değil, öğrenmemek (sormamak) ayıp\" atasözünden ne anlıyorsunuz?",
+    "a": "Bilmemek utanılacak bir şey değildir; asıl ayıp, bilmediğini sormayıp öğrenmemektir. İnsan eksikliğini sorup öğrenerek giderir."
+   },
+   {
+    "q": "Sahabe içinde ilmi ile öne çıkan önemli isimlerden hangilerini biliyorsunuz?",
+    "a": "Hz. Aişe, Abdullah b. Abbas, Abdullah b. Mesud, Hz. Ömer, Hz. Ali, Zeyd b. Sabit, Ubey b. Ka'b, Muaz b. Cebel ve Ebu Hureyre gibi isimler."
+   },
+   {
+    "q": "Yunus Emre'nin dizelerinde geçen \"ilim bilmek\" ve \"kendini bilmek\" arasında nasıl bir bağ olabilir?",
+    "a": "Gerçek ilim, insanın kendini tanımasına ve haddini bilmesine yol açar; ilmin amacı insanı olgunlaştırıp kendini bilmeye ulaştırmaktır."
+   },
+   {
+    "q": "Prof. Dr. Fuat Sezgin'in bilimsel araştırmaları ve ilmi şahsiyeti hakkında neler biliyorsunuz?",
+    "a": "İslam bilim tarihi alanında önde gelen Türk bilim insanıdır; Arap-İslam Bilim Tarihi Enstitüsü'nü kurmuş, İslam bilim mirasını \"Geschichte des arabischen Schrifttums\" eseriyle gün yüzüne çıkarmış, Frankfurt'ta bilim tarihi müzesi kurmuştur."
+   }
+  ],
+  "51": [
+   {
+    "q": "Keşfü’z-zunûn adlı metni okuduktan sonra Kâtib Çelebi’nin ilimlerle ilgili yaptığı çalışmalar hakkında araştırma yaparak sınıfta arkadaşlarınızla paylaşınız.",
+    "a": "Kâtib Çelebi, yaklaşık 15.000 eseri ve ilim dalını tanıtan Arapça bibliyografya-ansiklopedi Keşfü’z-zunûn’u yirmi yılda tamamlamış; ayrıca Cihannümâ (coğrafya), Târîh-i Kostantiniyye ve Mizânü’l-hak gibi eserlerle Osmanlı bilim ve düşünce hayatına katkı sunmuştur."
+   },
+   {
+    "q": "“Hiç bilenlerle bilmeyenler bir olur mu?” (Zümer suresi 9. ayet) ayetini İslam’ın ilim öğrenmeye verdiği değer açısından arkadaşlarınızla yorumlayınız.",
+    "a": "Ayet, Allah katında bilenle bilmeyenin eşit olmadığını bildirir; İslam ilim öğrenmeyi üstün bir değer sayar ve bilenleri yüceltir."
+   }
+  ],
+  "56": [
+   {
+    "q": "İki çocuğu ölen de öyle mi?",
+    "a": "Evet, iki çocuğu ölen de öyledir."
+   },
+   {
+    "q": "Kur'an-ı Kerim'deki tefekkür, tezekkür ve tedebbür kavramlarının geçtiği ayetleri araştırarak arkadaşlarınızla paylaşınız.",
+    "a": "Tefekkür: Âl-i İmrân 190-191, Nahl 44, Rûm 8; tezekkür: Nahl 17, Zümer 9, A'râf 201; tedebbür: Nisâ 82, Muhammed 24, Sâd 29."
+   }
+  ],
+  "59": [
+   {
+    "q": "Bu sayfadaki sorular ve etkinlikler nelerdir? C: Bu sayfada soru veya etkinlik bulunmamaktadır; yalnızca okuma metni ve iki bilgi kutusu yer almaktadır.",
+    "a": ""
+   }
+  ],
+  "62": [
+   {
+    "q": "\"İnsanlar, bilmedikleri şeyin düşmanıdır.\" sözünü ilim öğrenmenin önemini düşünerek açıklayınız.",
+    "a": "İnsan bilmediğine düşmanlık eder; öğrenince onu tanır ve düşmanlığı kalkar. Bu yüzden ilim öğrenmek gerekir."
+   },
+   {
+    "q": "\"Âlimlere 'Niçin öğretmediniz?' sorusu sorulmadan cahillere 'Niçin öğrenmediniz?' sorusu sorulmayacaktır.\" sözünü açıklayınız.",
+    "a": "Önce âlimin öğretme sorumluluğunu yerine getirmesi gerekir; bilgiyi öğretmeyen âlim, cahili sorumlu tutamaz."
+   },
+   {
+    "q": "\"Eğrinin gölgesi de eğri olur.\" sözünü dürüstlük açısından açıklayınız.",
+    "a": "Kendisi doğru olmayan kişinin yetiştirdiği ve etkilediği kişiler de doğru olmaz; dürüstlük örnek olmakla yayılır."
+   },
+   {
+    "q": "\"Cahil ile sakın şakalaşma. Dili zehirli olduğundan kalbini kırar.\" sözünü açıklayınız.",
+    "a": "Bilgisiz kişi sözünün sonucunu düşünmez, şakası bile kırıcı olabilir; onunla ilişkide dikkatli olmak gerekir."
+   },
+   {
+    "q": "\"Size en büyük âlimin kim olduğunu haber vereyim mi?...\" hadisindeki boşluğu tamamlayınız.",
+    "a": "\"...O'nun rahmetinden ümit kesilmesine sebep olmayan kimsedir.\""
+   }
+  ],
+  "63": [
+   {
+    "q": "A.1. \"Allah'tan faydalı ... isteyin, fayda vermeyecek bilgiden Allah'a sığının!\" boşluğa uygun ifade nedir?",
+    "a": "ilim"
+   },
+   {
+    "q": "A.2. \"İnsanların hayırlısı, insanlara ... olandır.\" boşluğa uygun ifade nedir?",
+    "a": "faydalı"
+   },
+   {
+    "q": "A.3. \"İlim talep etmek her ... farzdır.\" boşluğa uygun ifade nedir?",
+    "a": "Müslüman'a"
+   },
+   {
+    "q": "A.4. \"Sizin en hayırlınız, Kur'an'ı ... ve onu öğretendir.\" boşluğa uygun ifade nedir?",
+    "a": "öğrenen"
+   },
+   {
+    "q": "A.5. \"... peygamberlerin varisleridir.\" boşluğa uygun ifade nedir?",
+    "a": "Âlimler"
+   },
+   {
+    "q": "B.1. \"Hikmet müminin yitiğidir...\" hadisindeki hikmet kavramını tanımlayınız.",
+    "a": "Hikmet; eşyanın hakikatini kavrayan, faydalı ilim ile doğru ameli birleştiren derin anlayış ve isabetli karar verme yetisidir."
+   },
+   {
+    "q": "B.2. Bilgiye ulaşmanın hızlandığı günümüzde doğru bilgiyi edinmede takip edilecek yollar nelerdir?",
+    "a": "Kaynağın güvenilirliğini kontrol etmek, ana kaynaklara (Kur'an, sünnet, güvenilir ilmi eserler) ulaşıp doğru okumak, bilgiyi sorgulamak, karşılaştırmak ve uzmanlara danışmak."
+   },
+   {
+    "q": "B.3. \"Bana bir harf öğretenin kırk yıl kölesi olurum.\" sözünü Hz. Ali'nin öğretmene ve ilim öğrenmeye verdiği değer açısından yorumlayınız.",
+    "a": "Hz. Ali öğretmenin emeğini ve ilmin insanı yükselten değerini çok büyük görmüş, öğretmene vefa ve hürmeti ifade etmiştir."
+   }
+  ],
+  "64": [
+   {
+    "q": "1. Yukarıdaki hadiste ilim öğrenmenin hangi faziletlerinden bahsedilmemiştir?",
+    "a": "D) Ahlaki sorumluluk yüklediğinden"
+   },
+   {
+    "q": "2. Sadakayıcariye ile ilgili verilenlerden hangisi doğrudur?",
+    "a": "E) Kesintisiz iyilik ve güzelliktir."
+   }
+  ],
+  "65": [
+   {
+    "q": "Aşağıdaki hadislerden hangisi parçada anlatılan konuyu desteklemez?",
+    "a": "B) “Allah güzeldir, güzelliği ister, sever. Kibir ise hakkı kabul etmemek ve halkı aşağılamaktır.” (Tirmizî, “Birr”, 61)"
+   }
+  ],
+  "66": [],
+  "67": [
+   {
+    "q": "\"Temizlik imanın yarısıdır.\" hadisi sizce temizlik kültürünün yerleşmesine nasıl katkı sağlamıştır?",
+    "a": "Temizliği imanın parçası sayarak onu sevap ve sorumluluk haline getirmiş, toplumda temizlik alışkanlığının benimsenmesini teşvik etmiştir."
+   },
+   {
+    "q": "İbadetleri eda etmek insanın manevi temizliğine nasıl katkı sağlar?",
+    "a": "İnsanı günahlardan arındırır, kalbi kötü duygulardan temizler, Allah'a yaklaştırır ve huzur verir."
+   },
+   {
+    "q": "Salih amel işlemenin topluma ne gibi faydaları olabilir?",
+    "a": "Yardımlaşmayı, güveni, adaleti ve dayanışmayı artırır; toplumda huzur ve iyilik yayılır."
+   },
+   {
+    "q": "Okumaktan hoşlandığınız dua içerikli ayet ve hadisler var mı? Sınıfta arkadaşlarınızla paylaşınız.",
+    "a": "Evet; \"Rabbi zidnî ilmâ\" (Tâhâ 114) ayeti ile \"Allah'ım! Senden hidayet, takva, iffet ve gönül zenginliği dilerim.\" hadisi paylaşılabilir."
+   },
+   {
+    "q": "Abdullah bin Ömer (ra) hadisleri rivayet etme hususunda sizce neden çok titiz davranmıştır?",
+    "a": "Hadislerin Peygamber'e ait olduğundan emin olmak, yanlış aktarımı önlemek ve sorumluluk bilinciyle hareket etmek için titiz davranmıştır."
+   }
+  ],
+  "68": [
+   {
+    "q": "Namazın şartlarından olan hadesten taharet ve necasetten taharet terimlerinin içeriklerini hatırlıyor musunuz?",
+    "a": "Hadesten taharet, abdestsizlik ve cünüplük gibi manevi kirlilikten abdest veya gusülle temizlenmektir; necasetten taharet ise beden, elbise ve namaz kılınacak yeri maddi pislikten (necasetten) temizlemektir."
+   }
+  ],
+  "71": [],
+  "80": [],
+  "87": [],
+  "89": [],
+  "90": [],
+  "91": [],
+  "92": [],
+  "100": [],
+  "101": [],
+  "102": [],
+  "103": [],
+  "104": [],
+  "105": [],
+  "106": [],
+  "107": [],
+  "112": [],
+  "113": [],
+  "114": [],
+  "115": [],
+  "123": [],
+  "124": []
+ }
+}
