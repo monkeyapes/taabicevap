@@ -1,0 +1,955 @@
+{
+ "bookId": 478,
+ "done": true,
+ "pages": {
+  "3": [],
+  "9": [
+   {
+    "q": "Tartışalım – Hadiste verilmek istenen mesaj nedir?",
+    "a": "İmanın olgunluğu güzel ahlakla, özellikle eşe iyi davranmakla ölçülür; mümin eşine en güzel şekilde davranmalıdır."
+   },
+   {
+    "q": "Değerlendirelim – Hadiste verilmek istenen mesaj nedir?",
+    "a": "Sorumluluğundaki aile fertlerini ihmal etmek kişiye günah olarak yeter; aile fertlerinin haklarını gözetmek gerekir."
+   },
+   {
+    "q": "Tamamlayalım – Talak çeşitlerini dönülebilirliğine ve sünnete uygunluğuna göre yazınız.",
+    "a": "Dönülebilirlik: ric'î talak (dönülebilir) ve bâin talak (dönülemez). Sünnete uygunluk: talâk-ı sünnî (sünnete uygun) ve talâk-ı bid'î (sünnete aykırı)."
+   }
+  ],
+  "10": [
+   {
+    "q": "Bu sayfadaki sorular ve etkinlikler nelerdir?",
+    "a": "Sayfada soru veya etkinlik bulunmamaktadır; yalnızca kaynakça ve bilgilendirici metin yer alıyor."
+   }
+  ],
+  "11": [
+   {
+    "q": "Fıkhi konulardaki ihtilafın sebepleri nelerdir?",
+    "a": "Nasların farklı yorumlanması, hadislerin sıhhat farkları, dilsel anlam çeşitliliği, kıyas ve içtihat yöntemlerinin farklılığı, maslahat, örf ve coğrafi şartlardır."
+   },
+   {
+    "q": "Günlük fıkhi meselelerinizi nasıl çözersiniz?",
+    "a": "Kur'an ve sünnete başvurur, hüküm bulamazsam içtihat ve kıyasla çözer, ehil kişilere danışır ve ilmihal/fetva kaynaklarından yararlanırım."
+   },
+   {
+    "q": "Dinî metinlerin farklı şekillerde yorumlanmasının nedenleri nelerdir?",
+    "a": "Lafızların çok anlamlı olması, bağlam, rivayet farkları, yorumcunun bilgisi, mezhep ve ekoller ile tarihsel-kültürel şartlardır."
+   },
+   {
+    "q": "Fıkıh, içtihat, kıyas, maslahat ve beyan kelimeleri ne çağrıştırır?",
+    "a": "Fıkıh dinî hükümleri anlama, içtihat hüküm çıkarma, kıyas benzer meseleye hüküm uygulama, maslahat kamu yararı, beyan ise açıklama demektir."
+   }
+  ],
+  "12": [
+   {
+    "q": "Sizce dinimizin kurallarını bilerek yaşamak niçin önemlidir?",
+    "a": "Bilerek yaşamak, ibadet ve sorumlulukları doğru yerine getirmeyi, helal-haramı ayırt etmeyi ve Allah'ın rızasına uygun bir hayat sürmeyi sağlar; bilgisizlik ise hatalı davranışlara yol açar."
+   }
+  ],
+  "13": [
+   {
+    "q": "Fıkhi kurallar şartların değişmesiyle değişir mi? Niçin?",
+    "a": "İbadet ve ahlak gibi temel hükümler değişmez; ancak örf, adet ve muamelata dair hükümler şartların değişmesiyle içtihat yoluyla değişebilir. Çünkü fıkıh, yeni gelişmelere ve hayat şartlarına çözüm üretmek zorundadır."
+   }
+  ],
+  "14": [
+   {
+    "q": "Sizce dinî sorulara cevap verebilmek için ne gibi özelliklere sahip olunmalıdır?",
+    "a": "Arapçayı bilmek, Kur'an ilmine sahip olmak, tefsir ilmine sahip olmak, sünneti bilmek, üzerinde icma veya görüş ayrılığı olan konuları bilmek."
+   }
+  ],
+  "16": [
+   {
+    "q": "\"Gittiğin yerde ne ile hükmedeceksin?\"",
+    "a": "Allah'ın Kitabı ve Peygamber'inin sünnetiyle; bu ikisinde cevap bulamadığı konularda içtihat ederek."
+   }
+  ],
+  "17": [
+   {
+    "q": "Bu sayfadaki sorular ve etkinlikler nelerdir?",
+    "a": "Sayfa metninde yanıtlanacak soru veya etkinlik bulunmamaktadır."
+   }
+  ],
+  "21": [],
+  "26": [
+   {
+    "q": "Dinî konularda fetva almak istediğinizde kimlere danışırsınız?",
+    "a": "Müftüye (fetva verebilecek bilgi düzeyindeki din âlimlerine) danışırım."
+   }
+  ],
+  "27": [
+   {
+    "q": "A.1. İçtihat ne demektir? İçtihada niçin ihtiyaç vardır?",
+    "a": "İçtihat, fıkhi bir meselede hükme ulaşmak için müçtehidin tüm çabasını harcamasıdır. Açık nass bulunmayan yeni meselelere çözüm bulmak, nasları yorumlamak ve toplumsal ihtiyaçlara cevap vermek için gereklidir."
+   },
+   {
+    "q": "A.2. Sahabenin yaptığı içtihatlara örnekler veriniz.",
+    "a": "Hz. Ebu Bekir’in zekât vermeyenlerle savaşması, Hz. Ömer’in Sevad arazisini ganimet olarak dağıtmaması ve içki cezasını 80 sopaya çıkarması."
+   },
+   {
+    "q": "A.3. Fakihlerin ihtilaf etmelerinin sebepleri nelerdir?",
+    "a": "Nasları anlama ve yorumlama farklılığı, hadislerin sübutu ve kabulü, nesh, kıyas ve diğer fer’i deliller, örf, maslahat ve içinde bulunulan şartlar."
+   },
+   {
+    "q": "A.4. Fetva ile kaza arasındaki temel farklar nelerdir?",
+    "a": "Fetva, müftünün sorulan meseleye verdiği bağlayıcı olmayan şer’i cevaptır; kaza ise hâkimin davayı karara bağlayan, devlet gücüyle uygulanan bağlayıcı hükmüdür."
+   },
+   {
+    "q": "A.5. Müçtehit olabilmek için hangi bilgilere sahip olmak gerekir?",
+    "a": "Kur’an ve sünneti, Arapçayı, fıkıh usulünü, icma ve kıyası, nesh ve hadis ilimlerini bilmeli; adalet, akıl ve ehliyet sahibi olmalıdır."
+   },
+   {
+    "q": "A.6. Fıkıh ilminin fert ve toplum hayatı için önemi nedir? Açıklayınız.",
+    "a": "Fıkıh, fert ve toplumun dinî, ahlaki ve hukuki hayatını düzenler; helal-haram sınırlarını, hak ve sorumlulukları, adaleti ve toplumsal düzeni sağlar."
+   },
+   {
+    "q": "A.7. Dört fıkıh mezhebinin dünya coğrafyasında yaygın olduğu yerler hakkında bilgi veriniz.",
+    "a": "Hanefi: Türkiye, Balkanlar, Orta Asya, Hindistan-Pakistan; Maliki: Kuzey ve Batı Afrika; Şafii: Endonezya, Malezya, Doğu Afrika, Yemen; Hanbeli: Suudi Arabistan ve Körfez ülkeleri."
+   },
+   {
+    "q": "B.1. Resulullah’ın (sav) içtihadını diğer müçtehitlerin içtihadından ayıran temel fark ........................... olmasıdır.",
+    "a": "vahyin kontrolünde"
+   },
+   {
+    "q": "B.2. Hz. Ebu Bekir ve Hz. Ömer en doğru hükme ulaşabilmek için sahabe ile istişareye dayanan ........................... başvuruyorlardı.",
+    "a": "şûra"
+   },
+   {
+    "q": "B.3. Tâbiin Dönemi’nde Kufe’de rey ağırlıklı ........................... Hicaz bölgesinde ise eser ağırlıklı ........................... oluşmuştur.",
+    "a": "Irak ekolü; Hicaz ekolü"
+   },
+   {
+    "q": "B.4. Hüküm verirken dayandığı delili bilerek bir kişinin içtihadı ile hareket etmeye ........................... denir.",
+    "a": "İttiba"
+   },
+   {
+    "q": "B.5. Fıkhi bir mesele hakkında İslam fıkıh âlimlerince verilen şeri hüküm veya karara ........................... denir.",
+    "a": "Fetva"
+   },
+   {
+    "q": "B.6. İmam Şafii, mezhep imamlarından ........................... öğrencisi ve mezhep imamlarından ........................... hocasıdır.",
+    "a": "İmam Malik’in; İmam Ahmed bin Hanbel’in"
+   },
+   {
+    "q": "C.1. Günümüze kadar ulaşan ilk fıkıh usulü kitabı hangisidir?",
+    "a": "C) er-Risâle"
+   },
+   {
+    "q": "C.2. Hangi mezhepte hüküm verirken Medine halkının uygulamalarına (Amelü ehli’l-medine) ayrı bir önem verilmiştir?",
+    "a": "B) Maliki mezhebi"
+   }
+  ],
+  "28": [
+   {
+    "q": "3. Bir fakihe başvurup ondan fetva isteyen kişiye ne denir?",
+    "a": "D) Müstefti"
+   },
+   {
+    "q": "4. Aşağıdakilerden hangisi Tâbiin Dönemi'nin fıkhi özelliklerinden değildir?",
+    "a": "A) Fıkıh sahasında eser yazma hareketi başlamıştır."
+   },
+   {
+    "q": "5. Mezheb-i kadîm, mezheb-i cedîd kavramları hangi mezhepte bulunmaktadır?",
+    "a": "C) Şafii mezhebi"
+   },
+   {
+    "q": "D1. Hz. Peygamber, sahabenin içtihat etmesine izin vermemiştir.",
+    "a": "Y (Yanlış)"
+   },
+   {
+    "q": "D2. Maliki fıkhı Kufe'de Abdullah bin Mesud'un attığı ilmî temele dayanmaktadır.",
+    "a": "Y (Yanlış)"
+   },
+   {
+    "q": "D3. Mezhep kavramı, kendi içinde tutarlı bir düşünce sistemine sahip, içtihat ehliyeti olan âlimlerin ortaya koydukları fıkhi görüşleri ifade eder.",
+    "a": "D (Doğru)"
+   },
+   {
+    "q": "D4. Fetva verebilmek için resmî bir görevlendirme gerekli değildir.",
+    "a": "D (Doğru)"
+   },
+   {
+    "q": "D5. Mütevatir hadisler dışındaki meşhur ve ahad hadisler sübut bakımından zannilik taşımaktadır.",
+    "a": "D (Doğru)"
+   },
+   {
+    "q": "D6. İbni Teymiyye ve öğrencisi İbni Kayyım'ın eserleri, Hanefi mezhebinin gelişimini ve geniş halk kitlelerine yayılmasını sağlanmıştır.",
+    "a": "Y (Yanlış)"
+   }
+  ],
+  "29": [
+   {
+    "q": "Günlük hayatınızdan örneklerle “Temiz ve düzgün bir kıyafet iyi bir tavsiye mektubudur.” sözünü değerlendiriniz.",
+    "a": "Temiz ve düzgün giyim, kişinin özenini ve saygısını yansıtır; çevresine güven verir ve olumlu ilk izlenim oluşturur. Örneğin iş görüşmesine özenli ve temiz giden biri daha güvenilir görünür, toplu taşımada temiz giyinen kişi çevresini rahatsız etmez."
+   },
+   {
+    "q": "Sizce temizlik uygulamalarından hangileri sünnet olarak kabul edilebilir? Bu konu hakkındaki bilgilerinizi paylaşınız.",
+    "a": "Misvak kullanmak, abdest almak, yemekten önce ve sonra el yıkamak, tırnak kesmek, saç ve sakal bakımı yapmak, güzel koku sürünmek, gusül abdesti almak gibi uygulamalar sünnettir; beden, elbise ve mekân temizliği ise farzdır."
+   },
+   {
+    "q": "Namazların birleştirilmesi konusunda mezheplerin farklı uygulamalarını konuşunuz.",
+    "a": "Şafii, Maliki ve Hanbeli mezheplerinde sefer, hastalık, yağmur gibi mazeretlerle öğle-ikindi ve akşam-yatsı namazları cem edilebilir (cem-i takdim veya cem-i tehir). Hanefi mezhebinde ise cem caiz görülmez; yalnızca Arafat ve Müzdelife'de hac menasiki kapsamında istisna vardır, seferde ise kısaltma (kasr) yapılır."
+   },
+   {
+    "q": "İslam’da “seferilik” kavramı hakkındaki bilgilerinizi arkadaşlarınızla paylaşınız.",
+    "a": "Seferilik, belirli bir mesafeye (Hanefi'de yaklaşık 90 km) gitmeyi amaçlayan yolcunun hükmüdür. Seferi kişi dört rekâtlı farzları iki rekât kılar (kasr), orucu erteleyebilir, cuma ve bayram namazı farz olmaz; yolculuk bitince veya memlekete dönünce seferilik sona erer."
+   }
+  ],
+  "30": [
+   {
+    "q": "Yüce Allah'ın inananlardan temiz olmalarını istemesinin sebebi nedir?",
+    "a": "İnsanların dünya ve ahiret hayatında mutlu olmalarını arzulamış olmasıdır."
+   }
+  ],
+  "34": [
+   {
+    "q": "Size göre \"Namaz dinin direğidir.\" hadisi ile anlatılmak istenen nedir?",
+    "a": "Namaz, dinin ayakta durmasını sağlayan temel unsur ve direğidir; onsuz din sağlam kalamaz, imanın hayata yansıması ve kulun Allah ile bağı namazla güçlenir."
+   }
+  ],
+  "37": [
+   {
+    "q": "Bu sayfada yanıtlanacak soru veya etkinlik var mı?",
+    "a": "Hayır, sayfa metninde soru ya da etkinlik bulunmamaktadır; yalnızca bilgilendirici metin yer almaktadır."
+   }
+  ],
+  "38": [],
+  "39": [
+   {
+    "q": "Cuma vakti alışverişin dinen yasaklanmasının nedeni nedir? (Tartışalım)",
+    "a": "Cuma ezanı okunduğunda alışveriş gibi kişiyi ibadetten alıkoyan işler yasaklanır; amaç Müslümanların cemaatle cuma namazına odaklanmasını sağlamaktır. Yasak namaz bitinceye kadar sürer; buna rağmen yapılan alışveriş mekruh olmakla birlikte geçerlidir, fakat tam anlamıyla helal bir kazanç sayılmaz."
+   }
+  ],
+  "44": [
+   {
+    "q": "Verilen sayfa metninde soru veya etkinlik var mı?",
+    "a": "Hayır, metinde soru veya etkinlik bulunmamaktadır."
+   }
+  ],
+  "46": [
+   {
+    "q": "Cemisuri nedir?",
+    "a": "Öğleyi son vaktinde, ikindiyi ilk vaktinde; akşamı son vaktinde, yatsıyı ilk vaktinde kılmaktır."
+   },
+   {
+    "q": "Hanefiler cemi hangi durumda caiz görür?",
+    "a": "Sadece hac esnasında Arafat ve Müzdelife'de."
+   },
+   {
+    "q": "Şafiilere göre cem hangi mazeretlerle caizdir?",
+    "a": "Hac, yolculuk, korku, aşırı yağmur ve benzeri mazeretlerle."
+   },
+   {
+    "q": "Cem etme ruhsatı nasıl kullanılmalıdır?",
+    "a": "Amacına uygun kullanılmalı, namazın beş vakit oluşundaki hikmetten uzaklaştıran davranışlardan kaçınılmalıdır."
+   },
+   {
+    "q": "Cemetmenin bir mazerete dayanması neden gerekir?",
+    "a": "Namaz vakitli bir ibadet olduğu için."
+   },
+   {
+    "q": "Yolculuğa çıkarken öğle vakti girmiş ve ikindi vakti kılınmayacaksa ne yapılır?",
+    "a": "Önce öğlenin farzı, hemen ardından ikindinin farzı kılınır ve yola çıkılır."
+   },
+   {
+    "q": "Ameliyata giren doktor namazını nasıl kılabilir?",
+    "a": "Normal vakitlerde kılması mümkün değilse namazlarını birleştirerek kılabilir."
+   },
+   {
+    "q": "Müdrik kime denir?",
+    "a": "Namazın başından sonuna kadar imama uyup bütün rekâtları onunla kılan kimsedir."
+   },
+   {
+    "q": "Namazın ilk rekâtında imama rükûda yetişen kimseye ne denir?",
+    "a": "Müdrik denir."
+   },
+   {
+    "q": "Lahik kime denir?",
+    "a": "Namaza imamla başladığı hâlde bir mazeretten dolayı tamamını veya bir kısmını imamla kılamayan kimsedir."
+   },
+   {
+    "q": "Lahik'in mazeretleri nelerdir?",
+    "a": "Uyku, dalgınlık, aşırı kalabalık sıkıntısı, abdestin bozulması gibi durumlar."
+   },
+   {
+    "q": "Lahik kaçırdığı rekâtları nasıl kılar?",
+    "a": "İmamın arkasında imama uyuyormuş gibi kılar; kıraat yapmaz, bir müddet bekleyerek rükû ve secdeleri yapar."
+   },
+   {
+    "q": "Lahik uygulaması zor geldiğinde ne yapılır?",
+    "a": "Usulünü biliyorsa abdest alıp gelir ve namazına imama uyarak devam eder; bilmiyorsa namazı baştan kılar."
+   }
+  ],
+  "47": [
+   {
+    "q": "Mesbuk nedir?",
+    "a": "Namazın ikinci, üçüncü veya dördüncü rekâtında imama yetişen kişidir."
+   },
+   {
+    "q": "Mesbuk imam selam verdikten sonra ne yapar?",
+    "a": "“Allahüekber” diyerek ayağa kalkar ve imamla kılamadığı rekâtları tek başına kılar."
+   },
+   {
+    "q": "Zelletü’l-kârî nedir?",
+    "a": "Kur’an-ı Kerim’i okumadaki hatadır."
+   },
+   {
+    "q": "Namazda kasıtlı olarak bir kelimeyi anlamı değiştirecek şekilde okumak namazı bozar mı?",
+    "a": "Evet, bozar."
+   },
+   {
+    "q": "Kur’an lafızlarından olmayan bir lafız okunursa namaz bozulur mu?",
+    "a": "Evet, bozulur."
+   },
+   {
+    "q": "Mahreç yakınlığı bulunan harflerin birbiri yerine okunması namazı bozar mı?",
+    "a": "Hayır, bozmaz."
+   },
+   {
+    "q": "Şedde, uzunluk-kısalık veya idgam hatası namazı bozar mı?",
+    "a": "Hayır, bozmaz."
+   },
+   {
+    "q": "“Allahüekber” ifadesinin başına “e” harfi eklenirse namaz bozulur mu?",
+    "a": "Evet, anlam değiştiği için bozulur."
+   },
+   {
+    "q": "Fahiş hatadan sonra dönüp düzgün okumak namazı caiz kılar mı?",
+    "a": "Evet, caiz olur."
+   },
+   {
+    "q": "Kıraat esnasında ayet atlamak namazı bozar mı?",
+    "a": "Hayır, bozmaz."
+   },
+   {
+    "q": "Şafiilere göre Fatiha dışındaki okuyuşlarda kasıtsız hata namazı bozar mı?",
+    "a": "Hayır, bozmaz."
+   },
+   {
+    "q": "Farz namazın vaktinde kılınmasına ne denir?",
+    "a": "Eda."
+   },
+   {
+    "q": "Farz namazın vaktinin çıkmasından sonra kılınmasına ne denir?",
+    "a": "Kaza."
+   },
+   {
+    "q": "Özürsüz olarak farz namazı geciktirmek doğru mudur?",
+    "a": "Hayır, günahtır."
+   },
+   {
+    "q": "Unutma, uyuma veya bilinç kaybı gibi özürle kılınamayan namaz ne yapılır?",
+    "a": "Daha sonra kaza edilir ve tövbe edilir."
+   }
+  ],
+  "49": [
+   {
+    "q": "A1. Hükmi kirlilik nedir? Bilgi veriniz.",
+    "a": "Maddede pislik olmadığı hâlde kişinin ibadetine engel olan manevi kirlilik hâlidir; abdestsizlik, cünüplük, hayız ve nifas buna örnektir."
+   },
+   {
+    "q": "A2. Dinen pis sayılan maddeler nelerdir? Maddeler hâlinde sıralayınız.",
+    "a": "1) Kan, 2) İdrar ve dışkı, 3) Meni, mezi ve vedi, 4) Kusmuk ve irin, 5) Hayız-nifas kanı, 6) Ölü hayvan eti, 7) Domuz eti ve yağı, 8) Şarap ve sarhoş edici içecekler."
+   },
+   {
+    "q": "A3. Namaz vakitleri hakkında bilgi veriniz.",
+    "a": "Sabah fecr-i sadıktan güneş doğuşuna; öğle zevalden gölge bir misli oluncaya; ikindi öğle çıkışından güneş batışına; akşam güneş batışından kızıllığın kayboluşuna; yatsı şafak kayboluşundan fecr-i sadıka kadar sürer."
+   },
+   {
+    "q": "A4. Başlıca nafile namazlar hangileridir?",
+    "a": "Sünnet namazlar, vitir, teravih, teheccüd, duhâ, evvâbîn, tahiyyetü’l-mescid, istihâre, istiskâ, küsûf, husûf, hâcet ve tesbih namazları."
+   },
+   {
+    "q": "A5. Namazlar hangi durumlarda cemedilebilir? Açıklayınız.",
+    "a": "Mezheplere göre değişmekle birlikte seferilik, hastalık, yağmur, korku, Arafat’ta öğle-ikindi ve Müzdelife’de akşam-yatsı gibi durumlarda iki namaz bir vakitte cem edilebilir."
+   },
+   {
+    "q": "B1. Aslen veya geçici olarak temiz olmayan şeyler için kullanılan fıkhi kavram nedir?",
+    "a": "B) Necis"
+   },
+   {
+    "q": "B2. Büyük abdestten sonra bağırsaklarda kalan dışkı, idrar, kan ve meni gibi pislikleri temizleme işlemi nedir?",
+    "a": "C) İstinca"
+   },
+   {
+    "q": "B3. “Öğle namazının vakti cisimlerin gölgesi bir misli uzayıncaya kadar devam eder.” görüşünü benimseyen fakih kimdir?",
+    "a": "A) Ebu Hanife"
+   },
+   {
+    "q": "B4. İmamla birlikte başlasa da mazereti nedeniyle namazı tamamlayamayan kime denir?",
+    "a": "E) Lahik"
+   }
+  ],
+  "50": [
+   {
+    "q": "5. Aşağıdakilerden hangisi Cuma namazının vücub şartlarından biri değildir?",
+    "a": "E) En az üç kişi olmak"
+   },
+   {
+    "q": "C-1. İlmihâl dilinde “kadınların özel hâlleri” denilince kastedilen üç özel durum nedir?",
+    "a": "Hayız, nifas ve istihaze"
+   },
+   {
+    "q": "C-2. İki namazı bir vakitte kılmaya ne denir?",
+    "a": "Cemussalateyn"
+   },
+   {
+    "q": "C-3. Namazın başından sonuna kadar imama uyup bütün rekâtları onunla birlikte kılan kimseye ne denir?",
+    "a": "Müdrik"
+   },
+   {
+    "q": "C-4. Cuma namazı için Ebu Hanife, Ebu Yusuf ve İmam Şafii’ye göre imam dışında kaç kişilik cemaat gerekir?",
+    "a": "Ebu Hanife’ye göre 3, Ebu Yusuf’a göre 2, İmam Şafii’ye göre 40 kişi"
+   },
+   {
+    "q": "C-5. Güneş tutulmasına ve Ay tutulmasına ne denir?",
+    "a": "Güneş tutulmasına küsuf, Ay tutulmasına husuf denir"
+   },
+   {
+    "q": "D-1. İkindi namazının vakti, öğle vaktinin çıktığı andan itibaren başlar ve güneşin batması ile son bulur.",
+    "a": "D"
+   },
+   {
+    "q": "D-2. Namazların kısaltılarak kılınmasına “cem‘u’s-salâteyn” denir.",
+    "a": "Y"
+   },
+   {
+    "q": "D-3. Cemaatle namazda kendisine uyulan kişiye \"imam\", imama uymaya \"iktida\", uyan kimseye \"muktedi\" denir.",
+    "a": "D"
+   },
+   {
+    "q": "D-4. Mahreçleri yakın olan \"sin, sad\" ve \"zel, zı\" gibi harfleri birbirinin yerine okumak namazı bozmaz.",
+    "a": "D"
+   },
+   {
+    "q": "D-5. Güneş doğup kerahet vakti çıktıktan sonra güneş tepe noktasına gelinceye kadar iki, dört, sekiz veya on iki rekât olarak kılınan namaza ''evvabin namazı'' denir.",
+    "a": "Y"
+   }
+  ],
+  "51": [
+   {
+    "q": "Kefaret, fidye, nisap, öşür ve ihram kavramları hakkında neler biliyorsunuz?",
+    "a": "Kefaret: Bozulan bir ibadetin telafisi için yapılması gereken şey. Fidye: Oruç tutamayanın gün başına verdiği bedel. Nisap: Zekât ve hac gibi ibadetlerde aranan asgari mal/para miktarı. Öşür: Tarım ürünlerinden verilen zekât. İhram: Hac ve umreye niyetlenip belirli yasaklara girmek."
+   },
+   {
+    "q": "Orucun bireysel ve toplumsal faydaları konusunda bildiklerinizi arkadaşlarınızla paylaşınız.",
+    "a": "Bireysel: Sabır, irade, öz denetim, manevi arınma ve sağlık. Toplumsal: Empati, dayanışma, yardımlaşma ve birlik duygusunu güçlendirir."
+   },
+   {
+    "q": "Zekât konusunda Kur’an’dan hatırladığınız bir ayeti sınıfta paylaşınız.",
+    "a": "“Namazı dosdoğru kılın, zekâtı verin.” (Bakara 43)"
+   },
+   {
+    "q": "Haccın Müslümanlar açısından önemi nedir?",
+    "a": "Hac, İslam’ın beş şartından biridir; Müslümanlarda birlik, kardeşlik, eşitlik ve manevi arınma bilincini güçlendirir."
+   }
+  ],
+  "52": [
+   {
+    "q": "Sizce sabır ve iradenin insan hayatındaki önemi nedir?",
+    "a": "Sabır ve irade, kişinin zorluklar karşısında yılmamasını, arzularını kontrol etmesini ve hedeflerine kararlılıkla ulaşmasını sağlar; ahlakı güzelleştirir ve sorumluluk bilinci kazandırır."
+   }
+  ],
+  "56": [
+   {
+    "q": "Gelişen ulaşım araçlarının seferîlik ile ilgili hükümlere etkisini tartışınız.",
+    "a": "Hükümler kişiye değil cins/örfe göre verildiğinden, yolculuk artık hızlı ve konforlu olsa da seferîlik hükümleri (oruç erteleme, namaz kısaltma vb.) geçerliliğini korur; çünkü asıl ölçü mesafe ve yolculuk hâlinin varlığıdır, süre veya meşakkat değişse de hüküm değişmez."
+   }
+  ],
+  "59": [
+   {
+    "q": "Rüyetihilal ile ilgili görüşleri tartışınız.",
+    "a": "Kimi görüşe göre ramazan hilali çıplak gözle görülmelidir; kimi görüşe göre astronomik hesaplar esas alınmalıdır. Bir görüşe göre her ülke kendi görmesine (ihtilâf-ı metâli) uymalıdır; diğerine göre ise bir yerde görülmesi tüm Müslümanlar için yeterlidir. Günümüzde iletişim ve birlik ihtiyacı sebebiyle uygulamada birlik tercih edilmektedir."
+   }
+  ],
+  "61": [
+   {
+    "q": "Orucu bozan durumlara örnekler bulunuz.",
+    "a": "Sigara dumanı gibi keyif verici maddelerin içe çekilmesi, ilaç yutulması, ağız dışı yoldan ilaç alınması, cinsel haz sağlayacak hareketlerle meni gelmesi, kendi isteğiyle ağız dolusu kusmak ve kusmuğu isteyerek mideye geri göndermek."
+   }
+  ],
+  "62": [],
+  "64": [],
+  "68": [],
+  "71": [],
+  "81": [],
+  "87": [],
+  "88": [],
+  "89": [],
+  "90": [],
+  "91": [],
+  "92": [],
+  "93": [],
+  "94": [],
+  "95": [],
+  "96": [],
+  "97": [],
+  "104": [],
+  "107": [],
+  "109": [],
+  "111": [
+   {
+    "q": "“Müminlerin iman bakımından en mükemmeli, ahlak yönünden en güzel olanlarıdır. En iyileri de eşlerine karşı en iyi şekilde davrananlarıdır.” hadisinde verilmek istenen mesaj nedir?",
+    "a": "İmanın olgunluğu güzel ahlakla, özellikle eşe iyi davranmakla ölçülür; en hayırlı mümin ailesine en güzel davranandır."
+   },
+   {
+    "q": "“Kişiye günah olarak sorumluluğunda olan aile fertlerini ihmal etmesi yeter.” hadisinde verilmek istenen mesaj nedir?",
+    "a": "Aile fertlerinin bakımını, geçimini sağlamak ve haklarını gözetmek kişinin sorumluluğudur; onları ihmal etmek günahtır."
+   },
+   {
+    "q": "Kadının kocasına karşı görevleri nelerdir?",
+    "a": "Birbirlerinin hakkını gözetmek, aile birliğine sadık kalmak, huzuru bozacak davranışlardan kaçınmak, çocukların bakımını üstlenmek, ev içi görevleri yapmak, eşine güler yüzlü ve anlayışlı olmak, eşinin akrabalarına saygılı davranmak, istişare etmek ve aile kültürüne uygun davranmaktır."
+   }
+  ],
+  "112": [
+   {
+    "q": "Bu sayfada soru veya etkinlik var mı? C: Hayır, sayfada yalnızca okuma metni bulunmaktadır.",
+    "a": ""
+   }
+  ],
+  "113": [
+   {
+    "q": "Aile kurumunun toplum açısından önemi nedir? Belirtiniz.",
+    "a": "Toplumun temel yapı taşı olup neslin devamını sağlar; çocuklara bakım, eğitim, sevgi ve değer aktarımı yapar, bireyleri toplumsal hayata hazırlar ve toplumsal dayanışma ile düzeni güçlendirir."
+   },
+   {
+    "q": "Aile içinde görev ve sorumluluklarımızı nasıl yerine getirebiliriz?",
+    "a": "Sevgi, saygı, iletişim ve iş birliği içinde; aile içi kurallara uyarak, ev işlerine yardım ederek, kararlara katılarak ve büyüklere saygı, küçüklere sevgi göstererek."
+   },
+   {
+    "q": "Boşanmanın hukuki sonuçlarını açıklayınız.",
+    "a": "Evlilik birliği sona erer; taraflar arasındaki karşılıklı hak ve yükümlülükler kalkar; iddet, mehir, nafaka, mal paylaşımı, velayet ve çocukların bakımına ilişkin hükümler uygulanır; tarafların mirasçılığı sona erer."
+   },
+   {
+    "q": "Aşağıdakilerden hangisi İslam dininin evlilikle ulaşmak istediği sonuçlardan biridir?",
+    "a": "A) Nesli korumak"
+   },
+   {
+    "q": "Erkeğin evlenirken kadına verdiği veya vermeyi taahhüt ettiği mal veya parayı ifade eden kavram aşağıdakilerden hangisidir?",
+    "a": "A) Mehir"
+   },
+   {
+    "q": "Yeniden nikâh ve mehire gerek olmaksızın kocaya, boşadığı eşine iddet süresince dönme imkânı veren boşamaya ne ad verilir?",
+    "a": "D) Ricî talak"
+   },
+   {
+    "q": "Aşağıdakilerden hangisi geçici evlenme engellerinden biri değildir?",
+    "a": "D) Süt emme"
+   }
+  ],
+  "114": [
+   {
+    "q": "C1. İrade beyanı, klasik fıkıh kitaplarımızda hangi terimlerle ifade edilir?",
+    "a": "icap ve kabul"
+   },
+   {
+    "q": "C2. Bir akdin kurulabilmesi için gereken şartlara ne denir?",
+    "a": "inikad şartları"
+   },
+   {
+    "q": "C3. Evlilik sırasında belirlenen mehir miktarına ne denir?",
+    "a": "mehr-i müsemma"
+   },
+   {
+    "q": "C4. Kocanın talak hakkını evlilik sırasında veya sonra eşine vermesine ne denir?",
+    "a": "tefvîz-i talak"
+   },
+   {
+    "q": "C5. Kocanın boşanma yetkisini sorumsuzca kullanmasını önlemek için alınan müeyyideye halk arasında ne denir?",
+    "a": "hülle"
+   },
+   {
+    "q": "C6. Evliliği sona eren kadının yeniden evlenebilmek için beklemesi gereken süreye ne denir?",
+    "a": "iddet"
+   },
+   {
+    "q": "D1. Evlenme, toplumsal bir görev olarak tüm insanlara farz-ı kifayedir. (D/Y)",
+    "a": "Y"
+   },
+   {
+    "q": "D2. İnikad şartlarından birinin bulunmaması durumunda akit batıl olur. (D/Y)",
+    "a": "D"
+   },
+   {
+    "q": "D3. Evlilik sırasında mehrin miktarı belirlenmemişse kadın mehir hakkını kaybeder. (D/Y)",
+    "a": "Y"
+   },
+   {
+    "q": "D4. Kur’an’da geçimsizlikte hemen boşanma yerine önce anlaşma yollarına başvurulması istenmiştir. (D/Y)",
+    "a": "D"
+   },
+   {
+    "q": "D5. Koca talak hakkını bizzat veya vekil/elçi aracılığıyla kullanabilir. (D/Y)",
+    "a": "D"
+   },
+   {
+    "q": "D6. Aile reisliği bir hak değil, kocaya yüklenmiş bir sorumluluktur. (D/Y)",
+    "a": "D"
+   }
+  ],
+  "115": [
+   {
+    "q": "İslam'da haram olan yiyecek ve içecekler hakkında neler biliyorsunuz?",
+    "a": "Domuz eti, kan, ölmüş hayvan eti (leş), Allah'tan başkası adına kesilen hayvanlar ve sarhoş edici içecekler (alkol) haramdır."
+   },
+   {
+    "q": "Sigara içmenin bireysel ve toplumsal zararlarının neler olabileceği hakkında arkadaşlarınızla konuşunuz.",
+    "a": "Sigara; kanser, kalp ve solunum hastalıklarına yol açar, bağımlılık yapar, çevreye ve başkalarına zarar verir, ekonomiye ve toplumsal sağlığa yük oluşturur."
+   },
+   {
+    "q": "Giyim ve tesettür hakkında Kur'an'dan bildiğiniz ayetler nelerdir? Sınıfta paylayınız.",
+    "a": "Nur suresi 31. ayet (bakışları korumak ve örtünmek), Ahzab suresi 59. ayet (cilbabla örtünmek), A'raf suresi 26. ayet (elbisenin takva elbisesi olduğu)."
+   },
+   {
+    "q": "Haksız kazanç kapsamına giren davranışlar sizce neler olabilir?",
+    "a": "Faiz, kumar, hırsızlık, dolandırıcılık, rüşvet, gasp, hileli ölçü-tartı, konut ve mal hırsızlığı, sömürü ve aldatma gibi davranışlar haksız kazançtır."
+   }
+  ],
+  "116": [
+   {
+    "q": "Günlük yaşamda tükettiğimiz gıdaların helal kazançla alınması yaşamımızı nasıl etkiler?",
+    "a": "Helal kazançla alınan gıda beden ve ruh sağlığını korur, vicdanı rahatlatır; kazanç bereketlenir, ibadetler ve dualar daha huzurlu yapılır, aile ve toplum düzeni güçlenir. Haram kazanç ise manevi huzursuzluğa ve ahirette sorumluluğa yol açar."
+   }
+  ],
+  "118": [
+   {
+    "q": "Sayfadaki soru ve etkinlikler nelerdir?",
+    "a": "Verilen sayfa metninde soru veya etkinlik bulunmamaktadır; yalnızca bilgilendirici metin yer almaktadır."
+   }
+  ],
+  "119": [
+   {
+    "q": "Hayvan kesilirken besmele çekmenin hükmüyle ilgili mezheplerin görüşlerindeki benzerlikler ve farklılıklar nelerdir? Tartışınız.",
+    "a": "Benzerlik: Tüm mezhepler besmelenin önemli olduğunu, usulüne uygun kesimde Allah'ın adının anılması gerektiğini kabul eder. Farklılık: Şafiilere göre besmele şart değildir; Hanefilere göre unutma hâli dışında besmele çekilmeden kesilen hayvanın eti yenmez; Zahiriler ve bazı âlimlere göre ise mutlaka besmele çekilmesi gerekir. Hac suresi ayetlerinde besmele, kurban gibi ibadet maksadıyla kesilen hayvanlarda şart kılınmıştır."
+   }
+  ],
+  "120": [
+   {
+    "q": "Sayfada soru veya etkinlik var mı?",
+    "a": "Hayır, sayfada soru veya etkinlik bulunmamaktadır."
+   }
+  ],
+  "121": [
+   {
+    "q": "İslam'ın tesettür hususundaki ilkelerini listeleyiniz. (1. Sadelik, 2. ..., 3. ..., 4. ...)",
+    "a": "1. Sadelik, 2. Doğallık, 3. Temizlik, 4. Hayâ (israf ve gösterişten uzak, örfe uygun giyim)"
+   },
+   {
+    "q": "Giyinmekle hayâ arasında sizce ne gibi bir ilişki vardır?",
+    "a": "Giyinmek hayânın gereğidir; avret yerlerini örterek utanma duygusunu korur ve insanı kötülükten sakındırır."
+   }
+  ],
+  "122": [
+   {
+    "q": "Resimle ilgili İslam dininin yaklaşımını değerlendiriniz.",
+    "a": "İslam'da resim (suret/timsal) konusunda ihtilaf vardır; canlı varlıkların resmedilmesi hadislere dayanarak hoş görülmemiş, gölgesi olmayan resimler ve zaruret hâlleri için sınırlı izin verilmiştir."
+   },
+   {
+    "q": "Bir Müslüman için sanat, spor ve eğlencenin sınırları ne olmalıdır?",
+    "a": "Tevhit ilkesine ve helal-haram sınırlarına uygun olmalı; ibadetleri engellememeli, israf, kumar, alkol, müstehcenlik ve başkasına zarar içermemeli, ölçülü olmalıdır."
+   },
+   {
+    "q": "Setriavret ile ilgili mezheplerin görüşlerini karşılaştırınız.",
+    "a": "Erkekte avret göbek ile diz kapağı arasıdır (ittifak). Kadının yabancı erkekler karşısında avreti Hanefi'ye göre yüz, eller ve ayaklar hariç; Şafii ve diğerlerine göre ayaklar da dâhil bütün vücuttur. Kadının kadınlara ve mahremlerine karşı avreti Hanefi ve Şafii'ye göre erkeğin erkeğe karşı avreti gibidir."
+   }
+  ],
+  "123": [
+   {
+    "q": "Sayfada soru veya etkinlik var mı?",
+    "a": "Hayır; sayfada yalnızca bilgilendirici metin ve âlim görüşleri yer alıyor."
+   }
+  ],
+  "127": [
+   {
+    "q": "\"De ki: 'Ey mülkün sahibi olan Allah'ım! Sen mülkü dilediğine verirsin. Dilediğinden de mülkü çeker alırsın...' (Al-i İmran suresi, 26. ayet.)\" ayetinden ne anlıyorsunuz?",
+    "a": "Mülkün gerçek sahibinin Allah olduğunu, mülkü dilediğine verip dilediğinden çektiğini, insanın mülk üzerinde mutlak değil sınırlı bir tasarruf yetkisine sahip olduğunu anlıyorum."
+   }
+  ],
+  "128": [
+   {
+    "q": "(Sayfada soru/etkinlik bulunmuyor)",
+    "a": "Bu sayfada yalnızca okuma metni ve bilgi kutusu yer almaktadır."
+   }
+  ],
+  "130": [
+   {
+    "q": "Sizce hırsızlık niçin haramdır?",
+    "a": "Başkasının hakkına izinsiz el uzatmak emeğe saygısızlıktır; mülkiyet hakkını, toplumsal güveni ve adaleti bozar."
+   },
+   {
+    "q": "\"Hiç kimse elinin emeğinden daha hayırlı bir şey yemiş değildir.\" hadisini helal kazanç edinme açısından yorumlayınız.",
+    "a": "Kişinin kendi emeğiyle helal yoldan kazandığı rızık en hayırlı ve bereketli olandır; çalışıp üretmek, başkasına muhtaç olmadan kazanmak teşvik edilmiştir."
+   }
+  ],
+  "131": [
+   {
+    "q": "Sizce dinimizde helal kazanç niçin önemlidir?",
+    "a": "Helal kazanç emeğe ve karşılıklı rızaya dayanır; kul hakkını korur, mal güvenliğini sağlar, ibadetlerin kabulüne vesile olur ve toplumda adaleti pekiştirir."
+   },
+   {
+    "q": "En temiz kazanç hangisidir?",
+    "a": "El emeği ve helal olan bütün alışveriş yöntemlerinden elde edilen kazançtır."
+   }
+  ],
+  "133": [
+   {
+    "q": "Günümüzde yaygın olan şans oyunlarının kumar ile ilişkisini tartışınız.",
+    "a": "Piyango, loto, toto, iddia, at yarışı gibi şans oyunları; malın bahse konu edilip sonucun şansa bırakılması ve bir tarafın kâr edip diğerinin zarar görmesi nedeniyle kumar kapsamına girer; bu yüzden dinen haramdır ve yasaktır."
+   }
+  ],
+  "135": [
+   {
+    "q": "Bu sayfada yanıtlanacak soru veya etkinlik var mı?",
+    "a": "Hayır; sayfa yalnızca ölçü-tartıda doğruluk ve karaborsacılık hakkında bilgilendirici metinden oluşmaktadır."
+   }
+  ],
+  "136": [
+   {
+    "q": "Yiyecek ve içeceklerdeki temel İslami ilkeler nelerdir? Açıklayınız.",
+    "a": "Helal ve temiz olmaları, sağlığa zararlı ve sarhoş edici olmamaları, israf edilmemeleri, helal yolla kazanılmaları ve başkasının hakkına tecavüz etmemeleridir."
+   },
+   {
+    "q": "Hayvansal gıdalardan haram olanlar nelerdir?",
+    "a": "Domuz eti, leş, akan kan, Allah’tan başkası adına kesilen hayvanlar; boğulmuş, vurulmuş, düşmüş, boynuzlanmış ve yırtıcı hayvanın yediği hayvanlar; yırtıcı kuşlar, pençeli yırtıcı hayvanlar, evcil eşek ve haşereler."
+   },
+   {
+    "q": "İslam’ın müzik konusundaki yaklaşımı genel olarak nedir? Açıklayınız.",
+    "a": "Müzik mutlak haram değildir; haram söz içermeyen, ibadeti engellemeyen ve ahlaka aykırı olmayan müzik caiz, bu şartları taşımayan müzik haramdır."
+   },
+   {
+    "q": "Mütekavvim ve gayrimütekavvim mal nedir? Örneklerle açıklayınız.",
+    "a": "Mütekavvim mal hukuken değerli ve mülkiyete konu olabilen maldır (para, ev, araba). Gayrimütekavvim mal ise hukuken değerli sayılmayan, mülkiyete ve ticarete konu olamayan maldır (şarap, domuz eti, leş, kan)."
+   },
+   {
+    "q": "Karaborsacılığın yasaklanmasının sebebi nedir? Açıklayınız.",
+    "a": "Malları stoklayıp suni kıtlık oluşturarak fiyatları yükseltmek, halka zarar vermek, piyasa dengesini bozmak ve kul hakkına girmektir."
+   },
+   {
+    "q": "“İhtikar” kavramı ile aşağıdakilerden hangisi kastedilir?",
+    "a": "A) Karaborsacılık"
+   },
+   {
+    "q": "Bakara suresi 188. ayet kapsamında aşağıdakilerden hangisi değerlendirilemez?",
+    "a": "E) Ticaret"
+   },
+   {
+    "q": "“Kendi cinsinden bir mal ile fazlasıyla geri almak üzere vadeli olarak borç vermek” şeklinde tanımlanan kavram hangisidir?",
+    "a": "C) Ribe’n-nesie"
+   },
+   {
+    "q": "Aşağıdakilerden hangisinin Kur’an’da haram olduğu belirtilmemiştir?",
+    "a": "D) Yırtıcı deniz hayvanları"
+   }
+  ],
+  "137": [
+   {
+    "q": "Aşağıdakilerden hangisi İslam âlimlerine göre mübah bir eğlencede bulunması gereken şartlardan biri değildir?",
+    "a": "B"
+   },
+   {
+    "q": "İslam fıkhında iyi ve temiz hâller için ... kavramı kullanılıyorken pis (necis) ve kötü hâller için ... kavramı kullanılmaktadır.",
+    "a": "tayyibat – habâis"
+   },
+   {
+    "q": "Eşyada aslolan ... olmasıdır.",
+    "a": "mübah"
+   },
+   {
+    "q": "İçki aklı örttüğünden ... olarak adlandırılır.",
+    "a": "hamr"
+   },
+   {
+    "q": "Vücutta açılması ve bakılması dinen haram olan yer ve organlara ..., bunların örtülmesine ise ... denmiştir.",
+    "a": "avret – setriavret"
+   },
+   {
+    "q": "İnsan ihtiyaçlarını karşılayan ve iktisadi değeri olan meşru nitelikli nesnelere ... denir.",
+    "a": "mal"
+   },
+   {
+    "q": "İhtikar, yiyecek maddeleri satın alıp fiyatları yükselsin diye saklamak demektir. (D/Y)",
+    "a": "D"
+   },
+   {
+    "q": "Şafii mezhebi âlimlerine göre hayvan kesilirken besmele çekmek şarttır. (D/Y)",
+    "a": "D"
+   },
+   {
+    "q": "Gölgesi olmayan resim ve çizgiler için suret, gölgeli olanlar için timsal (heykel) kelimeleri kullanılır. (D/Y)",
+    "a": "D"
+   },
+   {
+    "q": "Ribe’l-nesîe, aynı riba illetini taşıyan iki malın değişiminde bedellerden birinde fazlalık olan işleme denir. (D/Y)",
+    "a": "Y"
+   },
+   {
+    "q": "Yenilmesi, içilmesi veya kullanılması dinen meşru olup iktisadi değeri olan mallara mütekavvim mal denir. (D/Y)",
+    "a": "D"
+   }
+  ],
+  "138": [
+   {
+    "q": "İslam dininin çevreye verdiği değer hakkında neler biliyorsunuz?",
+    "a": "İslam, doğayı Allah'ın emaneti sayar; israf, kirlilik ve doğaya zararı yasaklar, çevreyi korumayı ve israf etmemeyi öğütler."
+   },
+   {
+    "q": "İslam fıkhında hükümlerin değişebilirliği konusunda bildiklerinizi sınıfta paylaşınız.",
+    "a": "Fıkhî hükümlerin bir kısmı zaman, yer ve şartlara göre değişebilir; ibadetlerin temel esasları ise sabittir. Değişim, içtihat ve maslahat esasına dayanır."
+   },
+   {
+    "q": "Teknolojinin gelişmesiyle tıp alanında ortaya çıkan güncel dinî sorunlar neler olabilir?",
+    "a": "Organ nakli, tüp bebek, taşıyıcı annelik, gen tedavisi, klonlama, hayat destek cihazları, aşı ve kan bağışı gibi konular güncel dinî sorunlar arasındadır."
+   }
+  ],
+  "139": [
+   {
+    "q": "Çevre temizliği veya çevre sorunları dendiğinde aklınıza neler geliyor?",
+    "a": "Çöplerin ayrıştırılması, su ve hava kirliliği, ormanların yok olması, iklim değişikliği, geri dönüşüm ve doğanın korunması gelir."
+   },
+   {
+    "q": "Casiye suresi 13. ayet mealini çevremizdeki varlıklara saygı açısından yorumlayınız.",
+    "a": "Göklerde ve yerdeki her şey insanın hizmetine verilmiştir; bu nimetler Allah'ın lütfudur. İnsan onlara saygı göstermeli, emanet bilinciyle korumalı ve israf etmemelidir."
+   }
+  ],
+  "141": [
+   {
+    "q": "Yukarıdaki ayeti göz önünde bulundurarak çevre sorunlarının ortaya çıkış nedenleri üzerinde konuşalım.",
+    "a": "Çevre sorunlarının nedeni insanların kendi işledikleri kötülüklerdir; yani bilinçsiz tüketim, sanayi atıkları, ormanların tahribi, su ve havanın kirletilmesi gibi insan kaynaklı bozulmalardır."
+   },
+   {
+    "q": "\"Ve biz her şeyi size belirli bir ölçüye göre indiririz.\" (Hicr suresi, 21. ayet.) ayetini çevre ve denge açısından değerlendirelim.",
+    "a": "Evrendeki her şey belirli bir ölçü ve denge içinde yaratılmıştır; insan bu ekolojik düzeni korumalı, bozacak davranışlardan kaçınmalıdır."
+   }
+  ],
+  "143": [
+   {
+    "q": "Sayfadaki sorular ve etkinlikler nelerdir?",
+    "a": "Verilen sayfa metninde soru veya etkinlik bulunmamaktadır; yalnızca hadislerden oluşan okuma parçası yer almaktadır."
+   }
+  ],
+  "144": [
+   {
+    "q": "Sizce teknolojinin hayatımıza olumlu ve olumsuz etkileri nelerdir?",
+    "a": "Olumlu: Haberleşme, ulaşım, sağlık, eğitim ve ibadet kolaylığı sağlar; bilgiye hızlı erişim ve iş gücünü artırır. Olumsuz: Bağımlılık oluşturur, aile ve sosyal ilişkileri zayıflatır, yalnızlaştırır, asosyalleşmeye, zaman ve mahremiyet kaybına, sağlık sorunlarına ve ahlaki değerlerin yozlaşmasına yol açabilir."
+   },
+   {
+    "q": "Teknolojik gelişmeler sonucu ortaya çıkan güncel dinî sorunları sıralayınız.",
+    "a": "İnternette dinî bilginin kaynağı belirsiz kişilerce yanlış sunulması, fetva ve Dinî sorulara ehli olmayanların cevap vermesi, dijital ortamda mahremiyet ihlali, sosyal medyada iftira ve gıybet, görüntü ve seslerin izinsiz kullanımı, yapay zekâ ve robotlarla ilgili dinî hükümler, tıbbi genetik ve organ nakli gibi biyoetik konular, sanal ortamda ibadet ve dindarlıkta gösteriş (riya)."
+   }
+  ],
+  "145": [
+   {
+    "q": "Sizce tedavi olmak için yapılan her şey mübah sayılabilir mi? Niçin?",
+    "a": "Hayır. Tedavide ancak helal ve tıbben meşru yollar kullanılabilir; haram maddelerle tedavi caiz değildir. Din, canı ve sağlığı korumayı emreder, haramı kullanmayı yasaklar. Hz. Peygamber \"Tedavi olun, ancak tedavide haramı kullanmayın\" buyurmuştur."
+   },
+   {
+    "q": "İLGİLİ AYET: Tekasür suresi 1-8. ayetleri ne anlatmaktadır, nasıl yorumlanır?",
+    "a": "Çokluk ve mal ile övünmenin insanı ölünceye kadar oyaladığını, gerçeğin ancak kabirde anlaşılacağını ve o gün her nimetten hesaba çekileceğimizi bildirir. Bu yüzden nimetlere şükretmeli, onları dengeli kullanmalı ve ahireti unutmamalıyız."
+   }
+  ],
+  "149": [],
+  "152": [
+   {
+    "q": "Bunu biliyor muydunuz?",
+    "a": "Evet; dinî, ilmî, tıbbi ve hukuki şartlar yerine geldikten sonra organ bağışlamak, candan cana giden en büyük sadakadır."
+   }
+  ],
+  "160": [
+   {
+    "q": "A1. Çevre bilinci ne demektir? Açıklayınız.",
+    "a": "İnsanın içinde yaşadığı doğal çevreyi tanıyıp koruması, kirletmemesi ve kaynakları bilinçli kullanması konusundaki farkındalık ve sorumluluktur."
+   },
+   {
+    "q": "A2. Teknolojik gelişmelerin ibadetlerimizi yerine getirmede nasıl katkısı olduğunu açıklayınız.",
+    "a": "Namaz vakitleri ve kıble yönünün kolayca belirlenmesi, Kur'an ve ilmihal bilgilerine erişim, ezanın yayılması, hac-umre işlemlerinin kolaylaşması gibi imkânlar sağlar."
+   },
+   {
+    "q": "A3. Koruyucu hekimlik neden önemlidir? Açıklayınız.",
+    "a": "Hastalıkları ortaya çıkmadan önleyerek bireyin ve toplumun sağlığını korur, tedavi masraflarını ve acıları azaltır; sağlığı korumak dinen de esastır."
+   },
+   {
+    "q": "A4. İnsan bedeninin mükerrem oluşuyla organ naklinin caiz olması nasıl bağdaştırılır? Açıklayınız.",
+    "a": "Bedene saygı, onu yok etmeyi değil yaşatmayı gerektirir; organ nakli de bir canı kurtarmak ve bedenin işlevini sürdürmek amacıyla zaruret hâlinde yapıldığından caizdir."
+   },
+   {
+    "q": "A5. Canlılar arasında organ nakli hangi şartlarla caizdir? Açıklayınız.",
+    "a": "Tıbben zaruri olması, başka çaresinin bulunmaması, vericinin rızası, ölümün kesin tespiti, organın ücretsiz bağışlanması ve ölüye saygının korunması şartlarıyla caizdir."
+   },
+   {
+    "q": "A6. Organ bağışlamak neden \"candan cana giden en büyük sadaka\" olarak kabul edilmiştir? Açıklayınız.",
+    "a": "Bir insanın hayatını kurtardığı ve sürekli sevap kazandırdığı için sadakaların en büyüğü sayılmıştır."
+   },
+   {
+    "q": "B1. İçinde yaşadığımız hava, su, toprak, bitki, hayvan gibi canlı ve cansız varlıkların oluşturduğu ortama ................................. denir.",
+    "a": "çevre"
+   },
+   {
+    "q": "B2. Yüce Allah, insanın da içinde bulunduğu çevreyi canlı ve cansız varlıklarıyla birlikte bir ................................. ve ................................. içinde yaratmıştır.",
+    "a": "düzen ve denge"
+   },
+   {
+    "q": "B3. ... Bu dengeye biz ................................. diyoruz.",
+    "a": "ekolojik düzen"
+   },
+   {
+    "q": "B4. Hz. Peygamber: \"İki nimet vardır ki insanların çoğu aldanmıştır: ................................. ve boş vakit.\"",
+    "a": "sağlık"
+   },
+   {
+    "q": "B5. Allah'ın bunca nimeti emrine verdiği insan elde ettikleri karşısında .................................",
+    "a": "şükretmelidir"
+   },
+   {
+    "q": "B6. Kaybedilen ya da görevini yapamayan bir organın yerine canlı veya ölü bir kişiden alınan sağlam organın nakledilmesiyle yapılan tedavi yöntemine ................................. denir.",
+    "a": "organ nakli"
+   },
+   {
+    "q": "C1. Ölümcül bir hastalığa yakalanan ve iyileşme imkânı kalmayan bir kimsenin hayatını kendi veya kanuni temsilcilerinin isteği üzerine acı vermeyen bir metotla sona erdirmesine ne denir?",
+    "a": "B) Ötanazi"
+   }
+  ],
+  "161": [
+   {
+    "q": "2. Hangi durum estetik müdahalenin tedavi kapsamında değerlendirilemez?",
+    "a": "E) Yaşlılık sebebiyle yüzde kırışıklıkların oluşması"
+   },
+   {
+    "q": "3. Tıp ve sağlık alanındaki çalışmaların ahlaki açıdan değerlendirilmesini hedefleyen bilim dalı nedir?",
+    "a": "C) Biyoetik"
+   },
+   {
+    "q": "4. Ayette çevremizle ilgili hangi gerçeğe dikkat çekilmektedir?",
+    "a": "C) Ekolojik dengenin bozulmasına"
+   },
+   {
+    "q": "D.1. Çevremizdeki varlıkların sahibi değil, emanetçisiyiz.",
+    "a": "D"
+   },
+   {
+    "q": "D.2. Tabiatın tahrip edilmesi, çevrenin kirletilmesi, kaynakların israfı insanlar için telafisi mümkün sorunlardır.",
+    "a": "Y"
+   },
+   {
+    "q": "D.3. İslam, hastalık, sakatlık, fakirlik, deprem gibi durumlarla mücadele etmemeyi, kadere teslim olup işleri oluruna bırakmayı telkin eder.",
+    "a": "Y"
+   },
+   {
+    "q": "D.4. Hastalıkların koruyucu hekimlik yöntemleriyle önlenmesi önemli değildir; önemli olan hastalık çıkınca tedavi ettirmektir.",
+    "a": "Y"
+   },
+   {
+    "q": "D.5. Organ nakli, organını bağışlayan kişi açısından onurlu ve özverili bir davranıştır.",
+    "a": "D"
+   },
+   {
+    "q": "D.6. Dinimiz, iyileşmesi tıbben imkânsız görülen hastanın acı ve ıstırabını dindirmek için hayatına son verecek ilaçların kullanılmasını caiz kabul etmiştir.",
+    "a": "Y"
+   },
+   {
+    "q": "D.7. İnsanların bazı organlarını çirkin kabul edip daha güzel görünmek amacıyla estetik ameliyatla değiştirmesi dinimizce fıtratı bozma olarak kabul edilip yasaklanmıştır.",
+    "a": "D"
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 {
  "bookId": 476,
- "done": false,
+ "done": true,
  "pages": {
   "3": [
    {
@@ -534,6 +534,463 @@
   "122": [],
   "123": [],
   "124": [],
-  "125": []
+  "125": [],
+  "126": [
+   {
+    "q": "Performans görevinin amacı nedir?",
+    "a": "Battal ile başlanan ebru türlerini karşılaştırabilmek."
+   },
+   {
+    "q": "Performans görevinin ürünü nedir?",
+    "a": "Kartpostal."
+   },
+   {
+    "q": "Kartpostal için hangi malzemeler hazırlanır?",
+    "a": "Battal ile başlanan ebru örnekleri, A5 kâğıt, şekilli makas, kalem ve zarf."
+   },
+   {
+    "q": "Ebrular hangi ölçüde kesilir?",
+    "a": "Yaklaşık A5 ebatında."
+   },
+   {
+    "q": "Kartpostalın ebrulanmamış yüzüne ne yazılır?",
+    "a": "En yakın özel gün gözetilerek gönderilecek kişiye iyi dilekler."
+   },
+   {
+    "q": "Hazırlık aşamasında kaç örnek seçilir?",
+    "a": "Her battal ile başlanan ebru türünden en az bir örnek."
+   },
+   {
+    "q": "Battal ile başlanan ebru türleri hangi unsurlar bakımından karşılaştırılır?",
+    "a": "Renkler, boya damlalarının büyüklükleri, renklerin oluşturduğu hatlar ve desenler."
+   },
+   {
+    "q": "Değerlendirme ölçütleri nelerdir?",
+    "a": "Karşılaştırma ve tasarım."
+   },
+   {
+    "q": "Tasarım ölçütünde kartpostal nasıl olmalıdır?",
+    "a": "Özgün, dikkat çekici, görsel açıdan zengin, temiz ve kendi yapılan ebrularla desteklenmiş."
+   },
+   {
+    "q": "Hazırlık ve sınıf içi performans süreleri nedir?",
+    "a": "Hazırlık 1 hafta, sınıf içi performans 20 dakika."
+   }
+  ],
+  "127": [
+   {
+    "q": "Battal ile başlanan ebru türlerinde biz hangi amaçla kullanılır?",
+    "a": "Battal olarak atılan boyalara gelgit taraması, S kıvrımı ve spiral gibi desenler vermek; ayrıca kâğıdın altındaki havayı kontrol edip ucunu kaldırmak için kullanılır."
+   },
+   {
+    "q": "Battal ile başlanan ebru türleri ve yapım aşamaları nelerdir?",
+    "a": "Gelgit: battal atılır, bizle önce uzun sonra kısa kenara paralel taranır. Şal: gelgit üzerine ince bizle S kıvrımları yapılır. Bülbülyuvası: battal üzerine bizle dıştan içe spiraller ve aralara küçük spiraller yapılır. Taraklı: gelgit üzerine tarak, son gelgit yönüne dik olarak çekilir; serpme yapılmaz."
+   },
+   {
+    "q": "Battal ile başlanan ebru türlerini değerlendirirken dikkat edilmesi gereken unsurlar nelerdir?",
+    "a": "Renk uyumu ve iki koyu renk arasına açık renk konması; damlaların sırayla küçülmesi; gelgit çizgilerinin eşit kalınlıkta, paralel ve ayırt edilebilir olması; desenlerin düzenli ve estetik olması; renk dağılımının dengeli olması; kâğıdın doğru yatırılıp boyaların akmadan geçmesi."
+   },
+   {
+    "q": "Aşağıdakilerden hangisi battal ile başlanan ebru çeşitlerinden biri değildir?",
+    "a": "C) Zemin ebrusu"
+   },
+   {
+    "q": "Aşağıdakilerden hangisi bülbülyuvası ebrusu ile ilgili özelliklerdendir?",
+    "a": "A) Teknenin uzun kenarı boyunca 5, kısa kenarı boyunca 4 spiral deseni oluşturulması"
+   },
+   {
+    "q": "Numaralandırılmış ebru çeşitlerinden hangilerinde tekneye boyalar serpildikten sonra yapılan ilk işlem aynıdır?",
+    "a": "D) I, II ve IV"
+   }
+  ],
+  "128": [
+   {
+    "q": "7. Gelgit ebrusu yapmak için tekneye atılan boyalar biz yardımı ile önce teknenin .......................................... boyunca sonra kısa kenar boyunca belirli .......................................... ile taranır.",
+    "a": "uzun kenarı; aralıklarla"
+   },
+   {
+    "q": "8. Gelgit ebrusuna .......................................... da denir.",
+    "a": "tarama ebrusu"
+   },
+   {
+    "q": "9. Bülbülyuvası ebrusu yapmak için tekne üzerindeki boyalara .......................................... yardımı ile .......................................... deseni verilir.",
+    "a": "biz; spiral (helezonik)"
+   },
+   {
+    "q": "10. Bülbülyuvası ebrusuna .......................................... da denilmektedir.",
+    "a": "mutaf ebrusu"
+   },
+   {
+    "q": "11. Diğerlerinden farklı olarak .......................................... serpme atılması estetik kabul edilmez.",
+    "a": "taraklı ebruya"
+   },
+   {
+    "q": "12. Bülbülyuvası ebrusu yapmak için tekneye atılan boyalara önce gelgit deseni verilir. Doğru ( ) Yanlış ( )",
+    "a": "Yanlış. Önce gelgit deseni verilmesi zorunlu değildir; battal zemine doğrudan bizle spiral çizilerek de yapılır."
+   },
+   {
+    "q": "13. Battal ile başlanan ebru çeşitlerini yaparken bütün renklerin teknedeki dağılımı dengeli olmalıdır. Doğru ( ) Yanlış ( )",
+    "a": "Doğru. Boyalar dengeli dağılmazsa biz veya tarakla verilen desende renkler bir yerde yoğun, bir yerde seyrek görünür ve estetik bozulur."
+   },
+   {
+    "q": "14. Taraklı ebruda serpme yapılır. Doğru ( ) Yanlış ( )",
+    "a": "Yanlış. Taraklı ebruda tek yönlü hareket hâkimdir; serpme bu düzeni bozacağından yapılmaz."
+   }
+  ],
+  "132": [
+   {
+    "q": "1. Size göre ebrunun bir türü olan hatip ebrusunun motifleri ile Kur'an-ı Kerim'in ayet duraklarında yer alan süslemeler arasında bir benzerlik var mıdır?",
+    "a": "Evet, benzerlik vardır; her ikisinde de simetrik, bitkisel (rumi, hatayi) ve geometrik süsleme motifleri kullanılır."
+   },
+   {
+    "q": "Etkinlik 1 - \"Pervaz\" kavramının çağrıştırdığı kelimeler nelerdir?",
+    "a": "Kenar, şerit, çerçeve."
+   },
+   {
+    "q": "Etkinlik 1 - \"Hatip\" kavramının çağrıştırdığı kelimeler nelerdir?",
+    "a": "Vaaz, kürsü, hutbe."
+   },
+   {
+    "q": "Etkinlik 1 - \"Pervaz\" kavramıyla ilgili cümle yazınız.",
+    "a": "Ebru kâğıdının kenarına ince bir pervaz yapıldı."
+   },
+   {
+    "q": "Etkinlik 1 - \"Hatip\" kavramıyla ilgili cümle yazınız.",
+    "a": "Hatip, camide kürsüde vaaz verdi."
+   }
+  ],
+  "141": [
+   {
+    "q": "2. İncelediğiniz hatip ebrularının dikkatinizi çeken özelliklerini yazınız.",
+    "a": "İç içe boya halkalarına ince bizle şekil verilmesi, simetrik ve tekrar eden motifler oluşması, canlı renklerin kat kat görünmesi."
+   },
+   {
+    "q": "3. Not aldığınız özellikleri sınıf arkadaşlarınızla paylaşınız ve diğer arkadaşlarınızın paylaşımlarını sabırla dinleyiniz.",
+    "a": "Özellikler arkadaşlarla paylaşılır, onların paylaşımları sabırla dinlenir."
+   },
+   {
+    "q": "4. Hatip ebrularının ayırt edici özelliklerini tablodaki ilgili alanlara yazınız.",
+    "a": "Yürek: Halkanın tepe noktasının hafif sağından girilip merkezden geçen yayla çizilir. Yonca: Üst-alt ve sağ-sol ortalarından içe doğru karşılıklı çizilir. Çarkıfelek: Saat sekiz yönünden dar, on bir yönünden ters ve daha geniş bir “Z” çizilir."
+   },
+   {
+    "q": "Boya halkalarının ince bir bizle tepe noktasının hafif sağından girilerek merkezden geçen bir yay çizip sol taraftan yukarıya doğru çıkılmasıyla oluşturulur.",
+    "a": "Yürek (X)"
+   },
+   {
+    "q": "Boya halkalarının ince bir bizle üst-alt ve sağ-sol ortalardan içe doğru karşılıklı olarak çizilmesiyle oluşturulur.",
+    "a": "Yonca (X)"
+   },
+   {
+    "q": "İnce bir bizle önce saat sekiz yönünden girilerek boya halkasının içinde dar bir “Z” sonra da saat on bir yönünden girilerek ters ama daha geniş bir “Z” çizilmesiyle oluşturulur.",
+    "a": "Çarkıfelek (X)"
+   }
+  ],
+  "142": [
+   {
+    "q": "Çıkış kartı – Hatip ebrusu ile ilgili öğrendiğiniz üç önemli bilgi nedir?",
+    "a": "1) Zemin ebrusu üzerine boyalar eşit aralıklarla sıra hâlinde damlatılıp bizle şekil verilerek yapılır. 2) Genellikle teknenin uzun kenarı boyunca beş, kısa kenarı boyunca dört sıra hâlinde düzenlenir. 3) Levha pervazı için dört kenar olduğundan dört sıra yapılır; defter kabı için bu düzene gerek yoktur."
+   },
+   {
+    "q": "Çıkış kartı – Hatip ebrularının benzer ve farklı yönlerine dair iki önemli detay nedir?",
+    "a": "Benzer yön: Diğer ebru türleri gibi su üzerine boya damlatılıp bizle şekillendirilir. Farklı yön: Desenler düzenli sıralar hâlinde dizilir ve gelincik, karanfil, sümbül, lale gibi belirgin çiçek motifleri kullanılır."
+   },
+   {
+    "q": "Çıkış kartı – Hatip ebruları ile ilgili daha fazla araştırmak istediğiniz bir konu nedir?",
+    "a": "Hatip ebrusunda kullanılan klasik motiflerin yapım teknikleri ve Hatip Mehmed Efendi'nin bu sanata katkıları."
+   },
+   {
+    "q": "Hatip ebrusunun yapım aşamaları hakkında ne gibi tahminlerde bulunabilirsiniz?",
+    "a": "Önce zemin ebrusu hazırlanır; teknenin kenarları boyunca eşit aralıklarla sıra sıra boya damlatılır; bizle boyalara çiçek/şekil verilir; desen tamamlanınca kâğıt üzerine alınır."
+   },
+   {
+    "q": "Tabloda verilen klasik hatip motiflerine ait görselleri inceleyiniz. Verilen hatip örneklerinin desenlerini yorumlayınız.",
+    "a": "Görsellerde düzenli sıralar hâlinde tekrarlanan çiçek ve yaprak biçimleri görülür; gelincik, karanfil, sümbül, lale gibi motifler simetrik ve uyumlu bir kompozisyon oluşturur."
+   },
+   {
+    "q": "İncelediğiniz hatip örneklerinin isimleri ile benzedikleri şekiller arasında nasıl bir ilişki olabileceğine dair düşüncelerinizi paylaşınız.",
+    "a": "Motif isimleri benzedikleri çiçek veya şekillerden gelir; gelincik motifi gelincik çiçeğine, lale motifi lale biçimine, sümbül motifi sümbül salkımına benzer."
+   }
+  ],
+  "144": [
+   {
+    "q": "1. Hatip ebrusunu yaparken bir ustanın/hocanın uygulamasını takip ettiniz mi?",
+    "a": "Evet, öğretmen rehberliğinde usta uygulaması takip edildi."
+   },
+   {
+    "q": "2. Hatip ebrusunda renkleri iki koyu renk arasına ışık verecek açık bir renk gelecek şekilde tasarladınız mı?",
+    "a": "Evet, iki koyu renk arasına açık renk gelecek şekilde tasarlandı."
+   },
+   {
+    "q": "3. Boya halkalarını eşit kalınlıkta ve büyüklükte oluşturabildiniz mi?",
+    "a": "Evet, halkalar eşit kalınlık ve büyüklükte oluşturuldu."
+   },
+   {
+    "q": "4. Boya halkalarını tekneye dizerken kullanım amacına uygun olarak dikkati yazıdan uzaklaştırmayacak şekilde halkaların dizilimlerinin ve her bir halka arasındaki mesafenin eşit olmasını sağlayabildiniz mi?",
+    "a": "Evet, dizilimler düz sıra üzerinde ve aralıklar eşit tutuldu."
+   },
+   {
+    "q": "5. Türk ebrusunda yer alan hatip ebrusu motiflerini doğru ve estetik bir şekilde uygulayabildiniz mi?",
+    "a": "Evet, motifler doğru ve estetik biçimde uygulandı."
+   },
+   {
+    "q": "6. Boyaları akmadan kâğıda tespit edebildiniz mi?",
+    "a": "Evet, boyalar akmadan kâğıda tespit edildi."
+   }
+  ],
+  "146": [
+   {
+    "q": "1. Verilen karekodu okutarak çarkıfelek motifli hatip ebrusu için hazırlanan video kaydını seyrediniz.",
+    "a": "Karekod okutuldu ve video izlendi."
+   },
+   {
+    "q": "2. Öğretmeninizin yaptığı çarkıfelek motifli hatip ebrusu uygulamasını dikkatlice takip ediniz.",
+    "a": "Uygulama adım adım izlendi."
+   },
+   {
+    "q": "1. Teknenizin ayarını daha önce öğrendiğiniz gibi yapınız.",
+    "a": "Tekne ayarı (su, öd, boya) yapıldı."
+   },
+   {
+    "q": "2. Tablodan oluşturacağınız zemin ebrusu ile hatip ebrusu için renkleri tasarlayınız, boyaları hazırlayınız; zemin ebrusunu açık tonlarda hazırlayınız.",
+    "a": "Zemin ebrusu açık tonlarda (mavi, turkuaz, yeşil), hatip ebrusunda iki koyu renk (kırmızı, siyah) arasına açık renk gelecek şekilde renkler seçilip boyalar hazırlandı."
+   },
+   {
+    "q": "1. Hatip ebrusunu yaparken bir ustanın/hocanın uygulamasını takip ettiniz mi?",
+    "a": "Evet, ustanın uygulaması takip edildi."
+   },
+   {
+    "q": "2. Hatip ebrusunda renkleri iki koyu renk arasına ışık verecek açık bir renk gelecek şekilde tasarladınız mı?",
+    "a": "Evet, iki koyu renk arasına açık renk yerleştirildi."
+   },
+   {
+    "q": "3. Boya halkalarını eşit kalınlıkta ve büyüklükte oluşturabildiniz mi?",
+    "a": "Evet, eşit kalınlık ve büyüklükte halkalar oluşturuldu."
+   },
+   {
+    "q": "4. Boya halkalarını tekneye dizerken kullanım amacına uygun olarak dikkati yazıdan uzaklaştırmayacak şekilde halkaların dizilimlerinin ve her bir halka arasındaki mesafenin eşit olmasını sağlayabildiniz mi?",
+    "a": "Evet, halkalar eşit aralıkla ve yazıdan uzak olacak şekilde dizildi."
+   },
+   {
+    "q": "5. Türk ebrusunda yer alan hatip ebrusu motiflerini doğru ve estetik bir şekilde uygulayabildiniz mi?",
+    "a": "Evet, çarkıfelek motifli hatip ebrusu doğru ve estetik uygulandı."
+   },
+   {
+    "q": "6. Boyaları akmadan kâğıda tespit edebildiniz mi?",
+    "a": "Evet, boyalar akmadan kâğıda tespit edildi."
+   }
+  ],
+  "147": [
+   {
+    "q": "3. Hatip motifiniz için tasarlayacağınız renkleri iki koyu renk ve bu iki rengin arasına ışık verecek açık bir renk olarak tercih etmeniz, hatip motiflerini oluşturan renklerin daha net anlaşılmasını sağlayacaktır.",
+    "a": "İki koyu rengin arasına ışık verecek açık bir renk seçilir."
+   },
+   {
+    "q": "4. Teknenin yüzeyinde oluşan yüzey geriliminin fazlasını ve yüzeyde kalan boyaları temizleme kâğıdı ile alınız.",
+    "a": "Fazla yüzey gerilimi ve artık boyalar temizleme kâğıdıyla alınır."
+   },
+   {
+    "q": "5. Teknenin üzerine zemin ebrusu atınız.",
+    "a": "Tekneye zemin ebrusu atılır."
+   },
+   {
+    "q": "6. Attığınız zemin ebrusunun üzerine uygun bir biz ile hatip boyalarını damlatarak boyaların açılımını gözlemleyiniz.",
+    "a": "Uygun bizle hatip boyaları damlatılır ve açılımı gözlemlenir."
+   },
+   {
+    "q": "7. Öğretmeninizin yönlendirmesiyle gerekiyorsa kavanozlardaki boyalarınıza tedbirli olarak boya ve/veya su ve/veya öd ekleyiniz.",
+    "a": "Gerekiyorsa öğretmen yönlendirmesiyle boyaya boya, su veya öd eklenir."
+   },
+   {
+    "q": "8. Boyalarınızı ayarladıktan sonra teknenizi tekrar temizleyerek zemin ebrunuzu atınız ve hatip ebrusu boyalarınızı öğrendiğiniz şekilde damlatınız.",
+    "a": "Tekne temizlenir, zemin ebrusu atılır, hatip boyaları öğrenildiği gibi damlatılır."
+   },
+   {
+    "q": "9. Öğretmeninizin örnek uygulamasını takip ederek en ince bizle oluşturmuş olduğunuz boya halkalarına çarkı felek formunu uygulayınız.",
+    "a": "En ince bizle yapılan halkalara öğretmen takip edilerek çarkı felek formu uygulanır."
+   },
+   {
+    "q": "10. Kâğıdı teknenin sol veya sağ üst köşesinden başlayarak hava boşluğu bırakmamaya özen göstererek tekneye yatırınız.",
+    "a": "Kâğıt sol veya sağ üst köşeden başlanıp hava boşluğu bırakılmadan tekneye yatırılır."
+   },
+   {
+    "q": "11. Hava boşluğu kalmışsa hava boşluğunu parmağınızı kâğıdın üzerinde gezdirerek biraz bekleyiniz. Kâğıdın alt uçlarından birini bizle kaldırınız, ardından diğer ucunu tutup kâğıdı teknenin alt kenarına sıyırarak kendinize doğru çekiniz.",
+    "a": "Hava boşluğu parmakla giderilir; kâğıt bir uçtan bizle kaldırılıp alt kenara sıyrılarak çekilir."
+   },
+   {
+    "q": "12. Ebrunuzu kurutmak için uygun bir yere seriniz, kuruduktan sonra ürün dosyasına yerleştiriniz.",
+    "a": "Ebru uygun yere serilip kurutulur, sonra ürün dosyasına yerleştirilir."
+   },
+   {
+    "q": "13. Ebrunuzu verilen forma göre değerlendiriniz.",
+    "a": "Ebru verilen forma göre değerlendirilir."
+   },
+   {
+    "q": "1. Hatip ebrusunu yaparken bir ustanın/hocanın uygulamasını takip ettiniz mi?",
+    "a": "Evet."
+   },
+   {
+    "q": "2. Hatip ebrusunda renkleri iki koyu renk arasına ışık verecek açık bir renk gelecek şekilde tasarladınız mı?",
+    "a": "Evet."
+   },
+   {
+    "q": "3. Boya halkalarını eşit kalınlıkta ve büyüklükte oluşturabildiniz mi?",
+    "a": "Evet."
+   },
+   {
+    "q": "4. Boya halkalarını tekneye dizerken, kullanım amacına uygun olarak dikkati yazıdan uzaklaştırmayacak şekilde halkaların dizilimlerinin ve her bir halka arasındaki mesafenin eşit olmasını sağlayabildiniz mi?",
+    "a": "Evet."
+   },
+   {
+    "q": "5. Türk ebrusunda yer alan hatip ebrusu motiflerini doğru ve estetik bir şekilde uygulayabildiniz mi?",
+    "a": "Evet."
+   },
+   {
+    "q": "6. Boyaları akmadan kâğıda tespit edebildiniz mi?",
+    "a": "Evet."
+   }
+  ],
+  "148": [
+   {
+    "q": "1. Hatip ebrusu yapma süreci ile ilgili öğrendiklerim",
+    "a": "Önce suya kitre eklenip yüzeyin hazırlandığını, boyaların sığır ödü ile hazırlanıp toprak/at kılı fırçalarla serpildiğini ve sonra desenin kâğıda aktarıldığını öğrendim."
+   },
+   {
+    "q": "2. Hatip ebrusu yaparken zorlandığım noktalar",
+    "a": "Boya damlalarının büyüklüğünü ayarlamak ve deseni bozmadan kitap kapağına aktarmakta zorlandım."
+   },
+   {
+    "q": "3. Hatip ebrusu yapımında ilgimi çeken noktalar",
+    "a": "Boyaların su üzerinde çökmeden durması ve her seferinde farklı, tekrarlanamayan desenlerin oluşması ilgimi çekti."
+   },
+   {
+    "q": "4. Hatip ebrusu yaparken dikkat etmem gereken hususlar",
+    "a": "Suyun kıvamına, boyaların öd ile dengelenmesine, fırçaların temizliğine ve işlem sırasına dikkat etmeliyim."
+   }
+  ],
+  "149": [
+   {
+    "q": "PERFORMANS GÖREVİNİN amacı nedir?",
+    "a": "Hatip ebrularını yapabilmek."
+   },
+   {
+    "q": "PERFORMANS GÖREVİNİN görevi nedir?",
+    "a": "Eski hattatların meşhur yazılarından birinin örneğini alıp yapılan hatip ebrularıyla yazının etrafını süslemek."
+   },
+   {
+    "q": "PERFORMANS GÖREVİNİN becerileri nelerdir?",
+    "a": "Hatip ebrularını karşılaştırabilme ve sanatsal üretim yapabilme."
+   },
+   {
+    "q": "PERFORMANS GÖREVİNİN ürünü nedir?",
+    "a": "Yazı süsleme."
+   },
+   {
+    "q": "PERFORMANS GÖREVİNİN süresi nedir?",
+    "a": "Hazırlık 1 hafta, sınıf içi performans 40 dakika."
+   },
+   {
+    "q": "Hazırlık aşamasının 1. adımı nedir?",
+    "a": "Ürünün değerlendirilmesinde kullanılacak ölçütleri ve dereceli puanlama anahtarını incelemek."
+   },
+   {
+    "q": "Hazırlık aşamasının 2. adımı nedir?",
+    "a": "Bilinen hattatların meşhur yazılarını araştırıp beğenilen bir hat eserinin kopyasını çıkarmak."
+   },
+   {
+    "q": "Hazırlık aşamasının 3. adımı nedir?",
+    "a": "Ürün dosyasındaki hatip ebrularından süslemede kullanılabilecekleri seçmek."
+   },
+   {
+    "q": "Hazırlık aşamasının 4. adımı nedir?",
+    "a": "Kesme ve yapıştırma için gerekli malzemeleri öğretmenin yönlendirmesiyle hazırlamak."
+   },
+   {
+    "q": "Seçilen hatip ebrularında nelere dikkat edilmelidir?",
+    "a": "Boya halkalarının kalınlıklarının ve hatip motiflerinin büyüklüklerinin aynı olmasına, dört sıra arasındaki ve motifler arasındaki mesafenin eşit olmasına dikkat edilmelidir."
+   },
+   {
+    "q": "Tasarım açısından yazının kenarları için ne yapılmalıdır?",
+    "a": "Yazının dört kenar ölçüleri hesaplanıp hatip ebruları dört sıra boyunca eşit büyüklükte şeritler hâlinde kesilmelidir."
+   },
+   {
+    "q": "Kesilen şeritler yazının etrafına nasıl yapıştırılır?",
+    "a": "Öğretmenin önereceği uygun bir yapıştırıcı kullanılarak."
+   },
+   {
+    "q": "Tasarımda kullanılan hatip ebruları için ayrıca ne hazırlanır?",
+    "a": "Her birinin diğer hatip ebrularıyla benzer ve farklı yönlerini açıklayan bilgi notları."
+   },
+   {
+    "q": "İçerik ölçütü nedir?",
+    "a": "Süsleme için belirlenen meşhur hattatın yazısının/eserinin doğru ve güvenilir kaynaklardan elde edilmiş olması."
+   },
+   {
+    "q": "Sanatsal üretim yapabilme ölçütü nedir?",
+    "a": "Hatip ebrularının form ve nispetlerine dikkat edilerek yapılması ve kurallarına uygun kullanılması."
+   },
+   {
+    "q": "Çalışma nasıl değerlendirilecektir?",
+    "a": "Karekodda verilen dereceli puanlama anahtarı ve öz değerlendirme formu ile."
+   }
+  ],
+  "150": [
+   {
+    "q": "1. Hatip ebrusu kim tarafından geliştirilip Türk ebrusuna kazandırılmıştır?",
+    "a": "Ayasofya Camii hatibi Hatip Mehmed Efendi."
+   },
+   {
+    "q": "2. Hatip ebrusunun kullanım amacı nedir?",
+    "a": "Ayet, hadis ve özlü sözlerin yazıldığı hat levhalarının pervazlarını süslemek ve cilt kabında kullanmak."
+   },
+   {
+    "q": "3. Hatip ebrularını yaparken nelere dikkat etmek gerekir?",
+    "a": "Renkler koyu-açık-koyu uyumlu seçilmeli; boyalar yeterince toparlanmalı; motifler aynı büyüklükte, halkalar aynı kalınlıkta ve eşit aralıklı olmalı; motif doğru uygulanıp boyalar akmadan kâğıda alınmalıdır."
+   },
+   {
+    "q": "4. Çarkıfelek motifli hatip ebrusunun nasıl yapıldığını açıklayınız.",
+    "a": "Zemin ebrusu üzerine iç içe damlatılan halkalara iki aşamada “Z” şekli verilir: Saat 8 yönünden dar, saat 11 yönünden ters yönde ve daha geniş."
+   },
+   {
+    "q": "5. Hatip ebrusu türlerinin benzer ve farklı yönleri nelerdir? Açıklayınız.",
+    "a": "Benzer yönleri, zemin üzerine iç içe damlatılan halkalardan ince bizle yapılmaları, eşit sıralanmaları ve aynı amaçla kullanılmalarıdır. Farklı yönleri, bizin giriş yönü ve hareketinin değişmesiyle yürek, yonca ve çarkıfelek gibi farklı şekillerin oluşmasıdır."
+   },
+   {
+    "q": "6. Aşağıdakilerden hangisi hatip ebrusu türlerinden değildir?",
+    "a": "E) Taraklı ebru"
+   },
+   {
+    "q": "7. Verilen cümlede yapımı anlatılan hatip ebrusu türü hangisidir?",
+    "a": "E) Yürek"
+   }
+  ],
+  "151": [
+   {
+    "q": "8. Hatip ebrusu ile ilgili numaralandırılmış bilgilerden hangileri doğrudur?",
+    "a": "C) II ve IV"
+   },
+   {
+    "q": "9. Akış şemasındaki c) boşluğu",
+    "a": "Zemin ebrusunun atılması"
+   },
+   {
+    "q": "9. Akış şemasındaki ç) boşluğu",
+    "a": "Teknenin uzun kenarı boyunca beş, kısa kenarı boyunca dört sıra olacak şekilde eşit aralıklarla boyaların iç içe damlatılması"
+   },
+   {
+    "q": "9. Akış şemasındaki d) boşluğu",
+    "a": "İnce bizle yapılmak istenen hatip motifinin uygulanması"
+   },
+   {
+    "q": "9. Akış şemasındaki g) boşluğu",
+    "a": "Kâğıdın sıyrılarak tekneden alınması"
+   }
+  ],
+  "152": [],
+  "159": [
+   {
+    "q": "(Bu sayfada soru veya etkinlik var mı?)",
+    "a": "Hayır, sayfa yalnızca kaynakçadan oluşmaktadır; soru veya etkinlik içermemektedir."
+   }
+  ]
  }
 }
